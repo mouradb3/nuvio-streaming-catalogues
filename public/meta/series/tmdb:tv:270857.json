@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:tv:270857",
+    "type": "series",
+    "name": "隐身的名字",
+    "poster": "https://image.tmdb.org/t/p/w500/1ZWhG04PRpqaLbHj0oIpnTVZMmu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7eVMRGq6CLYvszBrhPGteRBtzWA.jpg",
+    "description": "Disponibilité Canada : Tencent Video.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "6.8",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/270857"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/270857-yin-shen-de-ming-zi/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:270857",
+      "hasScheduledVideos": true
+    }
+  }
+}
