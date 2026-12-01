@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1773042",
+    "type": "movie",
+    "name": "Return to Santa",
+    "poster": "https://image.tmdb.org/t/p/w500/70yi4LfdrJHnwA6lte8cNmsoWrD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zzZEIjchkmolknh1oNQ9Cqv1lyY.jpg",
+    "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1773042"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1773042-return-to-santa/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1773042",
+      "hasScheduledVideos": false
+    }
+  }
+}
