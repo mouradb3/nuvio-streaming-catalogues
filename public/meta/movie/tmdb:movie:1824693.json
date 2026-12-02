@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1824693",
+    "type": "movie",
+    "name": "Bobby Lee: Finally",
+    "poster": "https://image.tmdb.org/t/p/w500/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg",
+    "description": "Disponibilité France : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "2",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1824693"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1824693-bobby-lee-finally/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1824693",
+      "hasScheduledVideos": false
+    }
+  }
+}

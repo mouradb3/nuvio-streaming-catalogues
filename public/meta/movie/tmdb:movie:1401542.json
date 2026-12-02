@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1401542",
+    "type": "movie",
+    "name": "프로젝트 Y",
+    "poster": "https://image.tmdb.org/t/p/w500/s4z1ek0vRtIa5ZOcK4EpdU6qen9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8yzfrJQRt90oBjSnKoziXl0A42l.jpg",
+    "description": "Disponibilité Canada : Rakuten Viki.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2025",
+    "imdbRating": "6",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1401542"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1401542-y/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1401542",
+      "hasScheduledVideos": false
+    }
+  }
+}
