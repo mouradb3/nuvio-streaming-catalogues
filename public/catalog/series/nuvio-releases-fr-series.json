@@ -60,7 +60,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
       "description": "Une officière de marine héroïque entame une relation avec le charismatique ministre de la Défense, avant de découvrir qu'il pourrait être au cœur d’une dangereuse conspiration.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "5.7",
+      "imdbRating": "5.9",
       "links": [
         {
           "name": "TMDB",
@@ -208,32 +208,6 @@
       }
     },
     {
-      "id": "tmdb:tv:338930",
-      "type": "series",
-      "name": "Toujours sur la brèche",
-      "poster": "https://image.tmdb.org/t/p/w500/lGOtqZchpjsJNM0SkUfyUSud4y4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
-      "description": "Une équipe de soignants dévoués jongle entre problèmes personnels, pressions politiques et arrivée d'une recrue imprévisible dans un service d'urgences débordé à Oslo.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/338930"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/338930-legevakta/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:338930",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:302837",
       "type": "series",
       "name": "L'Enlèvement de Toos van der Valk",
@@ -256,6 +230,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:302837",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:338930",
+      "type": "series",
+      "name": "Toujours sur la brèche",
+      "poster": "https://image.tmdb.org/t/p/w500/lGOtqZchpjsJNM0SkUfyUSud4y4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
+      "description": "Une équipe de soignants dévoués jongle entre problèmes personnels, pressions politiques et arrivée d'une recrue imprévisible dans un service d'urgences débordé à Oslo.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/338930"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/338930-legevakta/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:338930",
         "hasScheduledVideos": true
       }
     },
@@ -468,32 +468,6 @@
       }
     },
     {
-      "id": "tmdb:tv:340280",
-      "type": "series",
-      "name": "Gordon",
-      "poster": "https://image.tmdb.org/t/p/w500/xZc768ZmCQ4JBDmZzGgoz25Kz9p.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sSTv1oOdqCwS4txvPyqnx9M8qqY.jpg",
-      "description": "Aníbal Gordon passe de petit délinquant à criminel condamné pour meurtre en Argentine dans les années 70. Une série dramatique adaptée du livre de Marcelo Larraquy.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/340280"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/340280-gordon/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:340280",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:332839",
       "type": "series",
       "name": "La loi de la bête",
@@ -516,6 +490,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:332839",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:340280",
+      "type": "series",
+      "name": "Gordon",
+      "poster": "https://image.tmdb.org/t/p/w500/xZc768ZmCQ4JBDmZzGgoz25Kz9p.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sSTv1oOdqCwS4txvPyqnx9M8qqY.jpg",
+      "description": "Aníbal Gordon passe de petit délinquant à criminel condamné pour meurtre en Argentine dans les années 70. Une série dramatique adaptée du livre de Marcelo Larraquy.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/340280"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/340280-gordon/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:340280",
         "hasScheduledVideos": true
       }
     },
@@ -890,7 +890,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "description": "Le soir d'Halloween, un rite d'initiation vire au cauchemar, faisant basculer une troupe de danseuses dans la culpabilité catholique, les désirs impies et les visions étranges.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "8",
+      "imdbRating": "8.1",
       "links": [
         {
           "name": "TMDB",
@@ -1514,7 +1514,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/tJSM9kwCWHXgoYbrfmJ2vwiizWq.jpg",
       "description": "Des ados tentent de gérer une petite pizzeria en jonglant entre le lycée, une boss survoltée et un salaire minimum. Une série inspirée de vidéos populaires sur les réseaux sociaux.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "7.5",
       "links": [
         {
           "name": "TMDB",
@@ -1592,7 +1592,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
       "description": "Alors qu’un détective privé enquête sur la disparition du jeune héritier d’une puissante entreprise de pêche, il se retrouve en désaccord avec un détective local méfiant, un charismatique professeur d’université qui aime les hommes plus jeunes, et un labyrinthe de suspects énigmatiques, de vies secrètes et de magie ancienne.\n\nDisponibilité France : HBO Max, HBO Max Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.7",
       "links": [
         {
           "name": "TMDB",
@@ -2216,7 +2216,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
       "description": "En quête de liberté, la meilleure pickpocket de Séoul infiltre le gouvernement colonial japonais pour lui dérober des secrets, mais tombe amoureuse du fils de sa cible.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "9.1",
+      "imdbRating": "9",
       "links": [
         {
           "name": "TMDB",
@@ -2346,7 +2346,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
       "description": "Durant l'ère Meiji, Satoko Kirigaya n’a qu’un seul souhait : se marier pour l'honneur de sa famille et ce, même si ses jours sont comptés. Mais alors qu'un assassin tente de la tuer, elle lui offre de l’épouser ! Une proposition que Shinpei Goto accepte, mais qui pourrait bien se retourner contre elle…\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "8.8",
+      "imdbRating": "8.9",
       "links": [
         {
           "name": "TMDB",
@@ -2361,32 +2361,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:320909",
-        "hasScheduledVideos": true
-      }
-    },
-    {
-      "id": "tmdb:tv:293610",
-      "type": "series",
-      "name": "Doctor X : Mafia en blouse blanche",
-      "poster": "https://image.tmdb.org/t/p/w500/8i864F141l4HNZa1IqXgPg1qzns.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
-      "description": "Kye Su-Jeong, une brillante chirurgienne, est affectée à l'hôpital universitaire de Guseo pour pourvoir un poste vacant en chirurgie. Elle y fait ses preuves grâce à son talent et met en lumière les absurdités du milieu médical. Elle se lie d'amitié avec Bu Seung-Kwon, le directeur de l'hôpital, et l'interne Park Tae-Kyeong\n\nDisponibilité France : Netflix.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.5",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/293610"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/293610-x/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:293610",
         "hasScheduledVideos": true
       }
     },
@@ -2413,6 +2387,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:284833",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:293610",
+      "type": "series",
+      "name": "Doctor X : Mafia en blouse blanche",
+      "poster": "https://image.tmdb.org/t/p/w500/8i864F141l4HNZa1IqXgPg1qzns.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
+      "description": "Kye Su-Jeong, une brillante chirurgienne, est affectée à l'hôpital universitaire de Guseo pour pourvoir un poste vacant en chirurgie. Elle y fait ses preuves grâce à son talent et met en lumière les absurdités du milieu médical. Elle se lie d'amitié avec Bu Seung-Kwon, le directeur de l'hôpital, et l'interne Park Tae-Kyeong\n\nDisponibilité France : Netflix.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/293610"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/293610-x/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:293610",
         "hasScheduledVideos": true
       }
     },
@@ -2833,6 +2833,32 @@
       }
     },
     {
+      "id": "tmdb:tv:313068",
+      "type": "series",
+      "name": "Love Potion, la sorcière mal-aimée",
+      "poster": "https://image.tmdb.org/t/p/w500/7VjZRZD5sHjsIaoNiUiXzO0qC10.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
+      "description": "Rose, une sorcière solitaire vivant recluse au bord d'un lac, est sollicitée par le chevalier qu’elle aime en secret. Mais ce dernier lui demande de concocter un philtre d’amour ! Le cœur brisé, elle ne peut pourtant lui refuser cette faveur. En attendant le jour fatidique où le philtre sera prêt, elle profite de passer du temps avec lui en l'envoyant chercher toutes sortes d'ingrédients.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/313068"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/313068-doumo-hao-kina-ren-ni-hu-re-yao-o-yi-lai-sareta-mo-nu-desu/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:313068",
+        "hasScheduledVideos": true
+      }
+    },
+    {
       "id": "tmdb:tv:336654",
       "type": "series",
       "name": "My Girlfriend's Friend",
@@ -2859,28 +2885,28 @@
       }
     },
     {
-      "id": "tmdb:tv:313068",
+      "id": "tmdb:tv:316694",
       "type": "series",
-      "name": "Love Potion, la sorcière mal-aimée",
-      "poster": "https://image.tmdb.org/t/p/w500/7VjZRZD5sHjsIaoNiUiXzO0qC10.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
-      "description": "Rose, une sorcière solitaire vivant recluse au bord d'un lac, est sollicitée par le chevalier qu’elle aime en secret. Mais ce dernier lui demande de concocter un philtre d’amour ! Le cœur brisé, elle ne peut pourtant lui refuser cette faveur. En attendant le jour fatidique où le philtre sera prêt, elle profite de passer du temps avec lui en l'envoyant chercher toutes sortes d'ingrédients.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "name": "Reborn Goblin",
+      "poster": "https://image.tmdb.org/t/p/w500/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
+      "description": "Les gentils finissent toujours derniers : personne ne le sait mieux qu'Akira Yagami, un employé de bureau qui perd la vie après avoir sauvé un enfant. Mais il se réincarne dans un autre monde en tant que gobelin ! Normalement, ces créatures ne vivent que sept jours, mais Akira possède un pouvoir lui offrant quatre-vingts ans pour laisser son empreinte sur ce monde !\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "8.8",
+      "imdbRating": "9.1",
       "links": [
         {
           "name": "TMDB",
           "category": "source",
-          "url": "https://www.themoviedb.org/tv/313068"
+          "url": "https://www.themoviedb.org/tv/316694"
         },
         {
           "name": "JustWatch",
           "category": "watch",
-          "url": "https://www.themoviedb.org/tv/313068-doumo-hao-kina-ren-ni-hu-re-yao-o-yi-lai-sareta-mo-nu-desu/watch?locale=FR"
+          "url": "https://www.themoviedb.org/tv/316694-zhuan-sheng-goburindakedo-zhi-wen-aru/watch?locale=FR"
         }
       ],
       "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:313068",
+        "defaultVideoId": "tmdb:tv:316694",
         "hasScheduledVideos": true
       }
     },
@@ -2933,32 +2959,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:329096",
-        "hasScheduledVideos": true
-      }
-    },
-    {
-      "id": "tmdb:tv:316694",
-      "type": "series",
-      "name": "Reborn Goblin",
-      "poster": "https://image.tmdb.org/t/p/w500/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
-      "description": "Les gentils finissent toujours derniers : personne ne le sait mieux qu'Akira Yagami, un employé de bureau qui perd la vie après avoir sauvé un enfant. Mais il se réincarne dans un autre monde en tant que gobelin ! Normalement, ces créatures ne vivent que sept jours, mais Akira possède un pouvoir lui offrant quatre-vingts ans pour laisser son empreinte sur ce monde !\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.1",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/316694"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/316694-zhuan-sheng-goburindakedo-zhi-wen-aru/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:316694",
         "hasScheduledVideos": true
       }
     },
@@ -3171,32 +3171,6 @@
       }
     },
     {
-      "id": "tmdb:tv:285899",
-      "type": "series",
-      "name": "A Tale of the Secret Saint",
-      "poster": "https://image.tmdb.org/t/p/w500/4WfTtcDLBycYQzryGYwZRpyxBvZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wpNi39uaat5A1VhaVpdcQlKuMB5.jpg",
-      "description": "Fia a toujours rêvé de devenir une grande chevalière, même si elle ne manie pas très bien l'épée. Mais tandis qu'elle est à l'article de la mort, un combat réveille en elle des souvenirs de sa vie antérieure : celle de la sainte légendaire qui avait vaincu le roi des démons. Ses pouvoirs lui reviennent, mais ses anciens ennemis refont également surface.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/285899"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/285899-zhuan-sheng-shita-da-sheng-nu-ha-sheng-nu-dearukotoohita-yin-su/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:285899",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:324326",
       "type": "series",
       "name": "Les 7 Chevaliers du Royaume des Marronniers",
@@ -3219,6 +3193,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:324326",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:285899",
+      "type": "series",
+      "name": "A Tale of the Secret Saint",
+      "poster": "https://image.tmdb.org/t/p/w500/4WfTtcDLBycYQzryGYwZRpyxBvZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wpNi39uaat5A1VhaVpdcQlKuMB5.jpg",
+      "description": "Fia a toujours rêvé de devenir une grande chevalière, même si elle ne manie pas très bien l'épée. Mais tandis qu'elle est à l'article de la mort, un combat réveille en elle des souvenirs de sa vie antérieure : celle de la sainte légendaire qui avait vaincu le roi des démons. Ses pouvoirs lui reviennent, mais ses anciens ennemis refont également surface.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/285899"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/285899-zhuan-sheng-shita-da-sheng-nu-ha-sheng-nu-dearukotoohita-yin-su/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:285899",
         "hasScheduledVideos": true
       }
     },
@@ -3612,32 +3612,6 @@
       }
     },
     {
-      "id": "tmdb:tv:288385",
-      "type": "series",
-      "name": "Paolo",
-      "poster": "https://image.tmdb.org/t/p/w500/4EGhg689jbAO865qWs8AznalyWl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mjje2ajzDEpT3wDgc28RtjIq3WD.jpg",
-      "description": "La vie ordinaire de Paolo bascule lorsqu’il recroise la route de Téophane, un ancien camarade d’école, qui brigue aujourd’hui la mairie de sa ville et qui a semble-t-il tout pour lui. Ce qui commence par une simple admiration et une volonté de soutenir la campagne se transforme en une obsession dévorante…\n\nDisponibilité France : HBO Max, HBO Max Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/288385"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/288385-paolo/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:288385",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:290720",
       "type": "series",
       "name": "Le Problème final",
@@ -3660,6 +3634,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:290720",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:288385",
+      "type": "series",
+      "name": "Paolo",
+      "poster": "https://image.tmdb.org/t/p/w500/4EGhg689jbAO865qWs8AznalyWl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mjje2ajzDEpT3wDgc28RtjIq3WD.jpg",
+      "description": "La vie ordinaire de Paolo bascule lorsqu’il recroise la route de Téophane, un ancien camarade d’école, qui brigue aujourd’hui la mairie de sa ville et qui a semble-t-il tout pour lui. Ce qui commence par une simple admiration et une volonté de soutenir la campagne se transforme en une obsession dévorante…\n\nDisponibilité France : HBO Max, HBO Max Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/288385"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/288385-paolo/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:288385",
         "hasScheduledVideos": true
       }
     },
@@ -4581,7 +4581,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/fYL4I6cezb06BHhQlrNjNhy7jhf.jpg",
       "description": "Quand deux jeunes pianistes issus de mondes radicalement opposés se rencontrent dans un prestigieux lycée spécialisé en musique, les mélodies de leurs vies s'accordent intimement.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "9.2",
+      "imdbRating": "9.1",
       "links": [
         {
           "name": "TMDB",
@@ -5075,7 +5075,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/1BosXOwTUudCrE77ayEJSROW8sL.jpg",
       "description": "Au moyen d'images de caméras corporelles, de SMS et de mots de leurs proches, ce documentaire enquête sur le meurtre effroyable de quatre étudiants de l'Université de l'Idaho.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.7",
       "links": [
         {
           "name": "TMDB",
@@ -5770,32 +5770,6 @@
       }
     },
     {
-      "id": "tmdb:tv:98865",
-      "type": "series",
-      "name": "Mebius Dust",
-      "poster": "https://image.tmdb.org/t/p/w500/2wvrWWiOzLstupoRkSgNdvShPGn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zWXRjJFEfwQnMqqeyvjTLWkRenH.jpg",
-      "description": "Araki, Stella et Olga sont lycéennes et vivent dans une ville marquée par la mystérieuse « poussière de Mebius ». Entre jeux vidéo, sorties aux bains et promenades pour rentrer chez elles, leurs journées s'écoulent paisiblement. Mais une étrange technologie va bouleverser discrètement leur quotidien.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "5",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/98865"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/98865-mebiusu-dasuto/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:98865",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:326119",
       "type": "series",
       "name": "Thunder 3",
@@ -5818,6 +5792,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:326119",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:98865",
+      "type": "series",
+      "name": "Mebius Dust",
+      "poster": "https://image.tmdb.org/t/p/w500/2wvrWWiOzLstupoRkSgNdvShPGn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zWXRjJFEfwQnMqqeyvjTLWkRenH.jpg",
+      "description": "Araki, Stella et Olga sont lycéennes et vivent dans une ville marquée par la mystérieuse « poussière de Mebius ». Entre jeux vidéo, sorties aux bains et promenades pour rentrer chez elles, leurs journées s'écoulent paisiblement. Mais une étrange technologie va bouleverser discrètement leur quotidien.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/98865"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/98865-mebiusu-dasuto/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:98865",
         "hasScheduledVideos": true
       }
     },
@@ -6056,32 +6056,6 @@
       }
     },
     {
-      "id": "tmdb:tv:284581",
-      "type": "series",
-      "name": "The Insipid Prince's Furtive Grab for the Throne",
-      "poster": "https://image.tmdb.org/t/p/w500/etpSosywRvOO8mds61uv3aSjhDF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rbxKqzKkw9zrO9lKgqvXHOo4sZo.jpg",
-      "description": "Arnold est un prince mollasson que tout l'empire ridiculise en le qualifiant d' « insipide ». En réalité, il est le prince le plus puissant du royaume. Il officie secrètement sous le nom de Silver, un aventurier de rang SS capable de manier une magie ancienne interdite ! À présent, il s'intéresse à l'accession au trône et se sent prêt à sortir de l'ombre…\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/284581"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/284581-zui-qiang-chu-he-rashi-huang-zi-no-an-yue-di-wei-zheng-i/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:284581",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:250008",
       "type": "series",
       "name": "Oh Boy, Was I Wrong About Her",
@@ -6108,6 +6082,32 @@
       }
     },
     {
+      "id": "tmdb:tv:284581",
+      "type": "series",
+      "name": "The Insipid Prince's Furtive Grab for the Throne",
+      "poster": "https://image.tmdb.org/t/p/w500/etpSosywRvOO8mds61uv3aSjhDF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rbxKqzKkw9zrO9lKgqvXHOo4sZo.jpg",
+      "description": "Arnold est un prince mollasson que tout l'empire ridiculise en le qualifiant d' « insipide ». En réalité, il est le prince le plus puissant du royaume. Il officie secrètement sous le nom de Silver, un aventurier de rang SS capable de manier une magie ancienne interdite ! À présent, il s'intéresse à l'accession au trône et se sent prêt à sortir de l'ombre…\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/284581"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/284581-zui-qiang-chu-he-rashi-huang-zi-no-an-yue-di-wei-zheng-i/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:284581",
+        "hasScheduledVideos": true
+      }
+    },
+    {
       "id": "tmdb:tv:325158",
       "type": "series",
       "name": "The Forsaken Saintess and Her Foodie Road Trip in Another World",
@@ -6130,6 +6130,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:325158",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:293489",
+      "type": "series",
+      "name": "The Ogre's Bride",
+      "poster": "https://image.tmdb.org/t/p/w500/nV8jHPc2sObbCfSTXjSmiq6C65t.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o2BUR8LQAVu7oRp76v7jH7ZWpOk.jpg",
+      "description": "Au Japon, ayakashi et humains cohabitent en harmonie. Dotés de pouvoirs supérieurs et d’une grande beauté, les ayakashi trouvent parfois leur partenaire parmi les femmes humaines qu’ils prennent pour « épouse ». En échange de la prospérité qu’elle apporte, cette dernière reçoit l’amour inconditionnel de l’ayakashi.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/293489"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/293489-gui-no-hua-jia/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:293489",
         "hasScheduledVideos": true
       }
     },
@@ -6186,32 +6212,6 @@
       }
     },
     {
-      "id": "tmdb:tv:293489",
-      "type": "series",
-      "name": "The Ogre's Bride",
-      "poster": "https://image.tmdb.org/t/p/w500/nV8jHPc2sObbCfSTXjSmiq6C65t.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o2BUR8LQAVu7oRp76v7jH7ZWpOk.jpg",
-      "description": "Au Japon, ayakashi et humains cohabitent en harmonie. Dotés de pouvoirs supérieurs et d’une grande beauté, les ayakashi trouvent parfois leur partenaire parmi les femmes humaines qu’ils prennent pour « épouse ». En échange de la prospérité qu’elle apporte, cette dernière reçoit l’amour inconditionnel de l’ayakashi.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/293489"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/293489-gui-no-hua-jia/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:293489",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:287075",
       "type": "series",
       "name": "Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance",
@@ -6238,32 +6238,6 @@
       }
     },
     {
-      "id": "tmdb:tv:308403",
-      "type": "series",
-      "name": "Iron Wok Jan!",
-      "poster": "https://image.tmdb.org/t/p/w500/du37GaThbc824q4wjfdSRtjEuJA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/egAGdTC9aR8YJG4dU1OTPf950UP.jpg",
-      "description": "Jan Akiyama, un adolescent arrogant et plein d'assurance, veut exaucer le souhait de son grand-père : vaincre son ennemi juré, Mutsuju Gobancho. Lorsqu'il arrive au restaurant Gobancho, il rencontre sa petite-fille, Kiriko Gobancho. Leur rivalité est facilement comparable à celle de leurs grands-pères respectifs, car Jan pense que la cuisine est avant tout une question de compétition, tandis que Kiriko croit que la cuisine est une affaire de cœur.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/308403"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/308403-zhi-guo-nojiyan/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:308403",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:312849",
       "type": "series",
       "name": "Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School",
@@ -6286,6 +6260,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:312849",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:308403",
+      "type": "series",
+      "name": "Iron Wok Jan!",
+      "poster": "https://image.tmdb.org/t/p/w500/du37GaThbc824q4wjfdSRtjEuJA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/egAGdTC9aR8YJG4dU1OTPf950UP.jpg",
+      "description": "Jan Akiyama, un adolescent arrogant et plein d'assurance, veut exaucer le souhait de son grand-père : vaincre son ennemi juré, Mutsuju Gobancho. Lorsqu'il arrive au restaurant Gobancho, il rencontre sa petite-fille, Kiriko Gobancho. Leur rivalité est facilement comparable à celle de leurs grands-pères respectifs, car Jan pense que la cuisine est avant tout une question de compétition, tandis que Kiriko croit que la cuisine est une affaire de cœur.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/308403"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/308403-zhi-guo-nojiyan/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:308403",
         "hasScheduledVideos": true
       }
     },
@@ -6342,32 +6342,6 @@
       }
     },
     {
-      "id": "tmdb:tv:288971",
-      "type": "series",
-      "name": "Jaadugar, la légende de Fatima",
-      "poster": "https://image.tmdb.org/t/p/w500/A62nNZKHo1Ee8AjXHFAu6ykM66F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6AoGMlKo2DUsYWiF5zzjdRERCVi.jpg",
-      "description": "Unies par la vengeance, deux femmes déclenchent une tempête sur le plus puissant empire au monde. Arrachée à sa ville natale après la perte de sa mère, Sitara entre au service de dame Fatima, l'épouse d’un érudit. Le fils de cette dernière, Mohammed, lui enseigne alors la force et l’importance du savoir. Mais un jour, sa nouvelle cité est balayée par le puissant Empire mongol mené par Gengis Khan.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/288971"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/288971-tian-mu-nojiyadougaru/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:288971",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:285993",
       "type": "series",
       "name": "BLACK TORCH",
@@ -6390,6 +6364,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:285993",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:288971",
+      "type": "series",
+      "name": "Jaadugar, la légende de Fatima",
+      "poster": "https://image.tmdb.org/t/p/w500/A62nNZKHo1Ee8AjXHFAu6ykM66F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6AoGMlKo2DUsYWiF5zzjdRERCVi.jpg",
+      "description": "Unies par la vengeance, deux femmes déclenchent une tempête sur le plus puissant empire au monde. Arrachée à sa ville natale après la perte de sa mère, Sitara entre au service de dame Fatima, l'épouse d’un érudit. Le fils de cette dernière, Mohammed, lui enseigne alors la force et l’importance du savoir. Mais un jour, sa nouvelle cité est balayée par le puissant Empire mongol mené par Gengis Khan.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/288971"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/288971-tian-mu-nojiyadougaru/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:288971",
         "hasScheduledVideos": true
       }
     },
@@ -6680,32 +6680,6 @@
       }
     },
     {
-      "id": "tmdb:tv:314554",
-      "type": "series",
-      "name": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
-      "poster": "https://image.tmdb.org/t/p/w500/b2FoMcfgBuCYvRUbZ1zjNNbGAa6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/44cpdAd87SSmOVew1Y4LsEWjqPf.jpg",
-      "description": "Le grand sage Ephtal meurt désespéré après avoir échoué à atteindre les sommets de la magie. Mais 400 ans plus tard, il renaît avec tous ses souvenirs et ses pouvoirs intacts ! Dans un monde où la magie est en déclin et où les sorts anciens sont considérés comme des miracles, Ephtal fait irruption dans une prestigieuse académie de magie pour rétablir le véritable art de la sorcellerie.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/314554"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/314554/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:314554",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:298994",
       "type": "series",
       "name": "Villageois LVL 999",
@@ -6728,6 +6702,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:298994",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:314554",
+      "type": "series",
+      "name": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
+      "poster": "https://image.tmdb.org/t/p/w500/b2FoMcfgBuCYvRUbZ1zjNNbGAa6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/44cpdAd87SSmOVew1Y4LsEWjqPf.jpg",
+      "description": "Le grand sage Ephtal meurt désespéré après avoir échoué à atteindre les sommets de la magie. Mais 400 ans plus tard, il renaît avec tous ses souvenirs et ses pouvoirs intacts ! Dans un monde où la magie est en déclin et où les sorts anciens sont considérés comme des miracles, Ephtal fait irruption dans une prestigieuse académie de magie pour rétablir le véritable art de la sorcellerie.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/314554"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/314554/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:314554",
         "hasScheduledVideos": true
       }
     },
@@ -7485,6 +7485,32 @@
       }
     },
     {
+      "id": "tmdb:tv:292532",
+      "type": "series",
+      "name": "Brasil 70 : Le troisième sacre",
+      "poster": "https://image.tmdb.org/t/p/w500/3e38aGXTduH0mmMW5q7FuR8wBcE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jccQakK5TaHYzi7IA0pPDEskl7P.jpg",
+      "description": "En 1970, la Seleção pénètre sur le terrain avec de grands rêves et un défi immense : devenir la première équipe à être trois fois couronnée championne du monde de football.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/292532"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/292532-brasil-70-a-saga-do-tri/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:292532",
+        "hasScheduledVideos": true
+      }
+    },
+    {
       "id": "tmdb:tv:252107",
       "type": "series",
       "name": "Star City",
@@ -7648,7 +7674,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/iftYIh1OjJb99EOTHIrDcx59zWb.jpg",
       "description": "Dans une communauté de retraités en apparence parfaite, des héros improbables doivent empêcher une menace d'un autre monde de leur voler la seule chose qu'ils n'ont pas : le temps.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "7.2",
       "links": [
         {
           "name": "TMDB",
@@ -8168,7 +8194,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/voRcBEjydt5dJNgXuqtobIsZIbJ.jpg",
       "description": "Niall et Ruben sont comme des frères. Pas de lien de sang, mais une proximité totale. L’un est fougueux et loyal, l’autre doux et réservé. Deux jeunesses qui se croisent, unies par la mort et les circonstances, ne comptant que l’un sur l’autre… Trente ans plus tard, Ruben débarque au mariage de Niall. Il est nerveux, agité, différent de d’habitude. Et bientôt, une explosion de violence secoue leur vie, des années 80 à aujourd’hui. Capturant trois décennies de ces hommes brisés, HALF MAN explore la fraternité, la violence et la fragilité intense des relations masculines. Quand tout s’effondre… ce sont parfois les liens les plus proches qui se brisent le plus fort.\n\nDisponibilité France : HBO Max, HBO Max Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "8",
+      "imdbRating": "7.9",
       "links": [
         {
           "name": "TMDB",
@@ -8707,32 +8733,6 @@
       }
     },
     {
-      "id": "tmdb:tv:295357",
-      "type": "series",
-      "name": "Fist of the North Star: HOKUTO NO KEN",
-      "poster": "https://image.tmdb.org/t/p/w500/fATbOEh4CYUm2i7gSD7kZx7cjfL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mVH9xKyA0ETdejTrCLKQI0mGJay.jpg",
-      "description": "En l'an 199X, le feu nucléaire a englouti le monde ! On ne sait comment, l'Humanité a survécu. Un homme solitaire avec sept cicatrices sur la poitrine apparaît. C'est Kenshiro, héritier du Hokuto Shinken. Dans un monde où seuls les forts survivent, Kenshiro se fraie un chemin avec ses poings en fer !\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/295357"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/295357-fist-of-the-north-star/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:295357",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:300131",
       "type": "series",
       "name": "KILL BLUE",
@@ -8755,6 +8755,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:300131",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:295357",
+      "type": "series",
+      "name": "Fist of the North Star: HOKUTO NO KEN",
+      "poster": "https://image.tmdb.org/t/p/w500/fATbOEh4CYUm2i7gSD7kZx7cjfL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mVH9xKyA0ETdejTrCLKQI0mGJay.jpg",
+      "description": "En l'an 199X, le feu nucléaire a englouti le monde ! On ne sait comment, l'Humanité a survécu. Un homme solitaire avec sept cicatrices sur la poitrine apparaît. C'est Kenshiro, héritier du Hokuto Shinken. Dans un monde où seuls les forts survivent, Kenshiro se fraie un chemin avec ses poings en fer !\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/295357"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/295357-fist-of-the-north-star/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:295357",
         "hasScheduledVideos": true
       }
     },
@@ -9487,32 +9513,6 @@
       }
     },
     {
-      "id": "tmdb:tv:296870",
-      "type": "series",
-      "name": "Kusunoki's Garden of Gods",
-      "poster": "https://image.tmdb.org/t/p/w500/cvuNkbVcGwvZyRmeIqmePO9nxwV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cXPaWWolacjHHKYvLlpOQ0j8o0X.jpg",
-      "description": "Au fin fond de la campagne japonaise, Minato Kusunoki doit s’occuper d’une maison terrifiante envahie par les esprits maléfiques… Enfin, jusqu’à ce que son extraordinaire pouvoir les chasse tous ! Attirés par le confort de la résidence Kusunoki désormais purifiée, des esprits excentriques se succèdent dans ce lieu.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/296870"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/296870-shen-no-ting-fu-ki-nan-mu-di/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:296870",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:305329",
       "type": "series",
       "name": "NEEDY GIRL OVERDOSE",
@@ -9535,6 +9535,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:305329",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:296870",
+      "type": "series",
+      "name": "Kusunoki's Garden of Gods",
+      "poster": "https://image.tmdb.org/t/p/w500/cvuNkbVcGwvZyRmeIqmePO9nxwV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cXPaWWolacjHHKYvLlpOQ0j8o0X.jpg",
+      "description": "Au fin fond de la campagne japonaise, Minato Kusunoki doit s’occuper d’une maison terrifiante envahie par les esprits maléfiques… Enfin, jusqu’à ce que son extraordinaire pouvoir les chasse tous ! Attirés par le confort de la résidence Kusunoki désormais purifiée, des esprits excentriques se succèdent dans ce lieu.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/296870"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/296870-shen-no-ting-fu-ki-nan-mu-di/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:296870",
         "hasScheduledVideos": true
       }
     },
@@ -11099,32 +11125,6 @@
       }
     },
     {
-      "id": "tmdb:tv:310198",
-      "type": "series",
-      "name": "Hermanas, un amor compartido",
-      "poster": "https://image.tmdb.org/t/p/w500/wyumt3DAtHs9X8siZsopH7FjKLl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oY5dUyULOThagoH11ZHHFLAQLQv.jpg",
-      "description": "Disponibilité France : SFR Play.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/310198"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/310198-hermanas-un-amor-compartido/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:310198",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:262262",
       "type": "series",
       "name": "Sous le marais salé",
@@ -11147,6 +11147,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:262262",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:310198",
+      "type": "series",
+      "name": "Hermanas, un amor compartido",
+      "poster": "https://image.tmdb.org/t/p/w500/wyumt3DAtHs9X8siZsopH7FjKLl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oY5dUyULOThagoH11ZHHFLAQLQv.jpg",
+      "description": "Disponibilité France : SFR Play.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/310198"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/310198-hermanas-un-amor-compartido/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:310198",
         "hasScheduledVideos": true
       }
     },
@@ -11697,32 +11723,6 @@
       }
     },
     {
-      "id": "tmdb:tv:284432",
-      "type": "series",
-      "name": "Scum of the Brave",
-      "poster": "https://image.tmdb.org/t/p/w500/zUdByBz1zWn4Prgw5nkVmgfFzfI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1hS9huDDGeirdy1Regli71wo9ot.jpg",
-      "description": "Dans un 21ᵉ siècle où l'élite utilise la chirurgie à l'éther pour devenir des « rois démons », des chasseurs de prime appelés les « Braves » sont chargés de les traquer. Yashiro, satisfait d'une vie simple composée de pizza, de bière et de jeux de cartes, accepte une offre lucrative pour former trois jeunes Braves, sans se douter des dangers qui l'attendent.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/284432"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/284432-yong-zhe-nokuzu/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:284432",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:295483",
       "type": "series",
       "name": "The Villainess Is Adored by the Prince of the Neighbor Kingdom",
@@ -11749,32 +11749,6 @@
       }
     },
     {
-      "id": "tmdb:tv:284969",
-      "type": "series",
-      "name": "Oedo Fire Slayer -The Legend of Phoenix-",
-      "poster": "https://image.tmdb.org/t/p/w500/a6h3VxKHQy6YHgwlb2O90wPGq81.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5MzPjgDGy2m0tSrIQL2LXJOdu3.jpg",
-      "description": "Des pompiers de l'époque Edo forment une brigade insolite pour sauver des vies des flammes féroces !\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/284969"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/284969-huo-can-niao-yu-zhou-boro-yuan-zu/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:284969",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:275902",
       "type": "series",
       "name": "Kaya-chan Isn't Scary",
@@ -11797,6 +11771,58 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:275902",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:284432",
+      "type": "series",
+      "name": "Scum of the Brave",
+      "poster": "https://image.tmdb.org/t/p/w500/zUdByBz1zWn4Prgw5nkVmgfFzfI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1hS9huDDGeirdy1Regli71wo9ot.jpg",
+      "description": "Dans un 21ᵉ siècle où l'élite utilise la chirurgie à l'éther pour devenir des « rois démons », des chasseurs de prime appelés les « Braves » sont chargés de les traquer. Yashiro, satisfait d'une vie simple composée de pizza, de bière et de jeux de cartes, accepte une offre lucrative pour former trois jeunes Braves, sans se douter des dangers qui l'attendent.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/284432"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/284432-yong-zhe-nokuzu/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:284432",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:284969",
+      "type": "series",
+      "name": "Oedo Fire Slayer -The Legend of Phoenix-",
+      "poster": "https://image.tmdb.org/t/p/w500/a6h3VxKHQy6YHgwlb2O90wPGq81.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5MzPjgDGy2m0tSrIQL2LXJOdu3.jpg",
+      "description": "Des pompiers de l'époque Edo forment une brigade insolite pour sauver des vies des flammes féroces !\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/284969"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/284969-huo-can-niao-yu-zhou-boro-yuan-zu/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:284969",
         "hasScheduledVideos": true
       }
     },
@@ -12087,32 +12113,6 @@
       }
     },
     {
-      "id": "tmdb:tv:283891",
-      "type": "series",
-      "name": "The Holy Grail of Eris",
-      "poster": "https://image.tmdb.org/t/p/w500/vJ8nhBdsxImahootP1wM5iG3Bzs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jK9HlovnISpiraw75B0o6qxlMbw.jpg",
-      "description": "Trahie par la maîtresse de son fiancé, Constance Grail, fille de vicomte réputée pour son honnêteté, va être exécutée jusqu'à ce qu'une voix mystérieuse lui offre le salut. Scarlett Castiel, une noble femme que l'on croyait morte pourrait bien être son seul espoir. Ensemble, ces deux alliées improbables découvrent qu'une une sombre conspiration se trame au cœur de la haute société.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/283891"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/283891-erisuno-sheng-bei/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:283891",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:281161",
       "type": "series",
       "name": "Noble Reincarnation: Born Blessed, So I'll Obtain Ultimate Power",
@@ -12135,6 +12135,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:281161",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:283891",
+      "type": "series",
+      "name": "The Holy Grail of Eris",
+      "poster": "https://image.tmdb.org/t/p/w500/vJ8nhBdsxImahootP1wM5iG3Bzs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jK9HlovnISpiraw75B0o6qxlMbw.jpg",
+      "description": "Trahie par la maîtresse de son fiancé, Constance Grail, fille de vicomte réputée pour son honnêteté, va être exécutée jusqu'à ce qu'une voix mystérieuse lui offre le salut. Scarlett Castiel, une noble femme que l'on croyait morte pourrait bien être son seul espoir. Ensemble, ces deux alliées improbables découvrent qu'une une sombre conspiration se trame au cœur de la haute société.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/283891"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/283891-erisuno-sheng-bei/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:283891",
         "hasScheduledVideos": true
       }
     },
@@ -12191,28 +12217,28 @@
       }
     },
     {
-      "id": "tmdb:tv:263330",
+      "id": "tmdb:tv:290667",
       "type": "series",
-      "name": "SHIBOYUGI: Playing Death Games to Put Food on the Table",
-      "poster": "https://image.tmdb.org/t/p/w500/4EswDHj9GVcSNmKwWcxvQDynTVJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rcwfBh8gPBL4sKUEPqu0lEKreha.jpg",
-      "description": "Yuuki se réveille dans un étrange manoir, vêtue d'un uniforme de maid. Après s'être aventurée dans la salle à manger, elle rencontre cinq autres filles, chacune portant exactement la même tenue. Rapidement, les filles apprennent que le manoir regorge d'armes mortelles et de pièges redoutables et qu'elles ne peuvent s'échapper qu'en jouant à des jeux plus horribles les uns que les autres. Au fur et à mesure qu'elles découvrent la situation dans laquelle elles se trouvent, le visage de chacune des filles se décompose, sauf celui de Yuuki. Pourquoi ? Parce qu'elle n'en est pas à son premier coup d'essai. En effet, elle est une joueuse professionnelle de ces jeux mortels qui vit de l'argent qu'elle gagne en remportant ces tueries et elle ne compte pas s'arrêter là.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel, Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "name": "An Adventurer's Daily Grind at Age 29",
+      "poster": "https://image.tmdb.org/t/p/w500/rnwq4Z17xEV29QiT5Kwy9Sh6R8y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oQg6qvYrdTMitw3AD8IyiUDkfRm.jpg",
+      "description": "Hajime Shinonome est un aventurier qui fait partie d'une guilde nommée la Silver Range. Un jour, alors qu'il part en mission pour récupérer de la viande de monstre, il fait la rencontre d'une jeune fille nommée Lily qu'il sauve de sa prison dans un donjon. Attendri par cette petite, qui lui rappelle l'histoire qu'il a lui-même vécu, il décide de la prendre sous son aile et de l'emmener dans son aventure.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.9",
+      "imdbRating": "7.5",
       "links": [
         {
           "name": "TMDB",
           "category": "source",
-          "url": "https://www.themoviedb.org/tv/263330"
+          "url": "https://www.themoviedb.org/tv/290667"
         },
         {
           "name": "JustWatch",
           "category": "watch",
-          "url": "https://www.themoviedb.org/tv/263330-si-wang-you-hu-de-fan-o-shi-u/watch?locale=FR"
+          "url": "https://www.themoviedb.org/tv/290667-29-sui-du-shen-zhong-jian-mao-xian-zhe-no-ri-chang/watch?locale=FR"
         }
       ],
       "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:263330",
+        "defaultVideoId": "tmdb:tv:290667",
         "hasScheduledVideos": true
       }
     },
@@ -12243,28 +12269,28 @@
       }
     },
     {
-      "id": "tmdb:tv:290667",
+      "id": "tmdb:tv:263330",
       "type": "series",
-      "name": "An Adventurer's Daily Grind at Age 29",
-      "poster": "https://image.tmdb.org/t/p/w500/rnwq4Z17xEV29QiT5Kwy9Sh6R8y.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oQg6qvYrdTMitw3AD8IyiUDkfRm.jpg",
-      "description": "Hajime Shinonome est un aventurier qui fait partie d'une guilde nommée la Silver Range. Un jour, alors qu'il part en mission pour récupérer de la viande de monstre, il fait la rencontre d'une jeune fille nommée Lily qu'il sauve de sa prison dans un donjon. Attendri par cette petite, qui lui rappelle l'histoire qu'il a lui-même vécu, il décide de la prendre sous son aile et de l'emmener dans son aventure.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "name": "SHIBOYUGI: Playing Death Games to Put Food on the Table",
+      "poster": "https://image.tmdb.org/t/p/w500/4EswDHj9GVcSNmKwWcxvQDynTVJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rcwfBh8gPBL4sKUEPqu0lEKreha.jpg",
+      "description": "Yuuki se réveille dans un étrange manoir, vêtue d'un uniforme de maid. Après s'être aventurée dans la salle à manger, elle rencontre cinq autres filles, chacune portant exactement la même tenue. Rapidement, les filles apprennent que le manoir regorge d'armes mortelles et de pièges redoutables et qu'elles ne peuvent s'échapper qu'en jouant à des jeux plus horribles les uns que les autres. Au fur et à mesure qu'elles découvrent la situation dans laquelle elles se trouvent, le visage de chacune des filles se décompose, sauf celui de Yuuki. Pourquoi ? Parce qu'elle n'en est pas à son premier coup d'essai. En effet, elle est une joueuse professionnelle de ces jeux mortels qui vit de l'argent qu'elle gagne en remportant ces tueries et elle ne compte pas s'arrêter là.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel, Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "6.9",
       "links": [
         {
           "name": "TMDB",
           "category": "source",
-          "url": "https://www.themoviedb.org/tv/290667"
+          "url": "https://www.themoviedb.org/tv/263330"
         },
         {
           "name": "JustWatch",
           "category": "watch",
-          "url": "https://www.themoviedb.org/tv/290667-29-sui-du-shen-zhong-jian-mao-xian-zhe-no-ri-chang/watch?locale=FR"
+          "url": "https://www.themoviedb.org/tv/263330-si-wang-you-hu-de-fan-o-shi-u/watch?locale=FR"
         }
       ],
       "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:290667",
+        "defaultVideoId": "tmdb:tv:263330",
         "hasScheduledVideos": true
       }
     },
