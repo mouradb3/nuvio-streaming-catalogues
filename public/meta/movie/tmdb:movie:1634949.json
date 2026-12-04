@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1634949",
+    "type": "movie",
+    "name": "Lorne",
+    "poster": "https://image.tmdb.org/t/p/w500/3n3mGGQI1HkmzUlcPubMZ9QvcJA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/53EmA2lkBQrhbRHZcGHZnzswj6F.jpg",
+    "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "7",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1634949"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1634949-lorne/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1634949",
+      "hasScheduledVideos": false
+    }
+  }
+}
