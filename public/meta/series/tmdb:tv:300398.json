@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tmdb:tv:300398",
+    "type": "series",
+    "name": "Alice",
+    "poster": "https://image.tmdb.org/t/p/w500/oytDugo3QJg35XRmmJlABmeNotU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nkkZzghsZMTIZ4Uhozm38VRgoWj.jpg",
+    "description": "De Paris à New York, ALICE retrace le destin d’une femme aux multiples vies : artiste, féministe, épouse, mère, entrepreneuse audacieuse. Ses amours contrariées, ses combats professionnels et sa quête de reconnaissance traversent son histoire où s’invente le langage du cinéma.\n\nDisponibilité France : HBO Max.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/300398"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/300398-alice/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:300398",
+      "hasScheduledVideos": true
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1664264",
+    "type": "movie",
+    "name": "A Very Arctic Christmas",
+    "poster": "https://image.tmdb.org/t/p/w500/iyuVTpASpRy2FpsLbGbwF7T2PtI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zskxUdaCFkDNiS3slxQXFEDtL37.jpg",
+    "description": "Disponibilité Canada : Super Channel Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "6.7",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1664264"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1664264-a-very-arctic-christmas/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1664264",
+      "hasScheduledVideos": false
+    }
+  }
+}

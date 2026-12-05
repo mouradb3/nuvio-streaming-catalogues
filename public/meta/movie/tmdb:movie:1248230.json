@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1248230",
+    "type": "movie",
+    "name": "Splash City",
+    "poster": "https://image.tmdb.org/t/p/w500/pOdwaXV1w3vvTn1s7FTvqBQIDp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jOjOXwD8boH6ZRe6JzoVSrlAnEz.jpg",
+    "description": "Disponibilité Canada : Crave, Crave Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "7",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1248230"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1248230-splash-city/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1248230",
+      "hasScheduledVideos": false
+    }
+  }
+}
