@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:tv:280916",
+    "type": "series",
+    "name": "突然的喜欢",
+    "poster": "https://image.tmdb.org/t/p/w500/oxO7uBExa8fWe98joDVtjSm9zHo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4zwjfICGS556wXPyuj3vyk0OZmE.jpg",
+    "description": "Disponibilité Canada : Tencent Video.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "8",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/280916"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/280916-tu-ran-de-xi-huan/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:280916",
+      "hasScheduledVideos": true
+    }
+  }
+}
