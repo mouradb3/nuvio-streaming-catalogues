@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1254800",
+    "type": "movie",
+    "name": "Le Cri des gardes",
+    "poster": "https://image.tmdb.org/t/p/w500/h2Vd12ydme5C8ZfYoVp2q9TI0yK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jnYmYoRUruZBU9aNxAbAhYtqDnE.jpg",
+    "description": "Disponibilité Canada : AMC+, Sundance Now Amazon Channel, Sundance Now Apple TV channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2025",
+    "imdbRating": "6.2",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1254800"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1254800-le-cri-des-gardes/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1254800",
+      "hasScheduledVideos": false
+    }
+  }
+}
