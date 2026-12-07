@@ -528,7 +528,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/qsMSEZu00dtDPSylOPh2Bs7kZE9.jpg",
       "description": "Disponibilité Canada : Paramount Plus, Paramount Plus Basic with Ads, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "imdbRating": "8.2",
       "links": [
         {
           "name": "TMDB",
@@ -1334,7 +1334,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
       "description": "Disponibilité Canada : Netflix.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
+      "imdbRating": "7.5",
       "links": [
         {
           "name": "TMDB",
@@ -1843,6 +1843,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1798383",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1600653",
+      "type": "movie",
+      "name": "The 12 Dates of Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/f3nQXkU6LjdfXVfIAorm7gRrHwh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
+      "description": "Disponibilité Canada : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1600653"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1600653-the-12-dates-of-christmas/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1600653",
         "hasScheduledVideos": false
       }
     },
@@ -2504,7 +2530,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/h7gas4rrcaSitLgF2ODry3Wz9KZ.jpg",
       "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "5.6",
+      "imdbRating": "5.5",
       "links": [
         {
           "name": "TMDB",
@@ -5464,7 +5490,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/mwqxKmbW6ssqa5CKHrgocqbkL0C.jpg",
       "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7",
+      "imdbRating": "7.1",
       "links": [
         {
           "name": "TMDB",
@@ -8116,7 +8142,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/iWZy17VdWHSiiUy0GWLqMnMwuTw.jpg",
       "description": "Disponibilité Canada : ALLWAYSBLK Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.6",
       "links": [
         {
           "name": "TMDB",
@@ -8428,7 +8454,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/dVIm10SWH9drCmKO95ofv2BMVgD.jpg",
       "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.3",
+      "imdbRating": "6.4",
       "links": [
         {
           "name": "TMDB",
@@ -10395,32 +10421,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1242937",
-      "type": "movie",
-      "name": "The Dreadful",
-      "poster": "https://image.tmdb.org/t/p/w500/uHsZPMClnZpas1qiVqIgiRwoham.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fAF3VGFBpItWNROmiGob60n0y5.jpg",
-      "description": "Disponibilité Canada : Crave, Crave Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1242937"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1242937-the-dreadful/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1242937",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1125701",
       "type": "movie",
       "name": "Midwinter Break",
@@ -10443,6 +10443,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1125701",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1242937",
+      "type": "movie",
+      "name": "The Dreadful",
+      "poster": "https://image.tmdb.org/t/p/w500/uHsZPMClnZpas1qiVqIgiRwoham.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fAF3VGFBpItWNROmiGob60n0y5.jpg",
+      "description": "Disponibilité Canada : Crave, Crave Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1242937"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1242937-the-dreadful/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1242937",
         "hasScheduledVideos": false
       }
     },
@@ -13001,7 +13027,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/dydvEc82Z6ptEx3aAubzJawesiQ.jpg",
       "description": "Disponibilité Canada : Crave, Crave Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2025",
-      "imdbRating": "5.7",
+      "imdbRating": "5.8",
       "links": [
         {
           "name": "TMDB",
