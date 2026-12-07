@@ -1,6 +1,57 @@
 {
   "metas": [
     {
+      "id": "tmdb:movie:1600653",
+      "type": "movie",
+      "name": "The 12 Dates of Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/f3nQXkU6LjdfXVfIAorm7gRrHwh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
+      "description": "Disponibilité Canada : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1600653"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1600653-the-12-dates-of-christmas/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1600653",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1602653",
+      "type": "movie",
+      "name": "A Grand Biltmore Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ssyMqGKTT6YXEuuuiDOvV2mPiYs.jpg",
+      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1602653"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1602653-a-grand-biltmore-christmas/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1602653",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1379537",
       "type": "movie",
       "name": "The Gallerist",
@@ -8,7 +59,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
       "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.4",
+      "imdbRating": "6.1",
       "links": [
         {
           "name": "TMDB",
@@ -157,6 +208,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1780359",
+      "type": "movie",
+      "name": "Jão: Memórias Póstumas",
+      "poster": "https://image.tmdb.org/t/p/w500/zlFKybFTTuQJVHClDfvX4BLbypi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xPUukLKoGhcV3zBWPKbBqtX9QuC.jpg",
+      "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.7",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1780359"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1780359-jao-memorias-postumas/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1780359",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1570217",
       "type": "movie",
       "name": "Snowbound for the Holidays",
@@ -179,32 +256,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1570217",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1780359",
-      "type": "movie",
-      "name": "Jão: Memórias Póstumas",
-      "poster": "https://image.tmdb.org/t/p/w500/zlFKybFTTuQJVHClDfvX4BLbypi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xPUukLKoGhcV3zBWPKbBqtX9QuC.jpg",
-      "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.5",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1780359"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1780359-jao-memorias-postumas/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1780359",
         "hasScheduledVideos": false
       }
     },
@@ -239,7 +290,7 @@
       "type": "movie",
       "name": "Opération Sac de Noël",
       "poster": "https://image.tmdb.org/t/p/w500/81Md4tPz51ijf3L5vcnVDscZzg1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
       "description": "Quand le grand sac rouge du Père Noël se fait voler par un elfe rebelle qui lui en veut, Noël se retrouve soudainement en danger. Alors que sa plus grande soirée de l'année approche à grands pas, le Père Noël recrute un voleur de sa liste des vilains, qui rassemble rapidement une équipe de marginaux aux talents criminels pour réussir le coup le plus inattendu de leur vie.\n\nDisponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "6.5",
@@ -268,7 +319,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
       "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "imdbRating": "6.4",
       "links": [
         {
           "name": "TMDB",
@@ -417,32 +468,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1773316",
-      "type": "movie",
-      "name": "The Most Wonderful Secret",
-      "poster": "https://image.tmdb.org/t/p/w500/mNMvG02DQaJ4cqcqIaVoGzPzEb3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6FuSIYFaIvOSWh8KpE8Iysr8EoB.jpg",
-      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.5",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1773316"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1773316-the-most-wonderful-secret/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1773316",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1810889",
       "type": "movie",
       "name": "Disney Adventure: Charting a New Course",
@@ -465,6 +490,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1810889",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1773316",
+      "type": "movie",
+      "name": "The Most Wonderful Secret",
+      "poster": "https://image.tmdb.org/t/p/w500/mNMvG02DQaJ4cqcqIaVoGzPzEb3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6FuSIYFaIvOSWh8KpE8Iysr8EoB.jpg",
+      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.5",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1773316"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1773316-the-most-wonderful-secret/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1773316",
         "hasScheduledVideos": false
       }
     },
@@ -502,7 +553,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
       "description": "Ce documentaire de la cinéaste citée aux Oscars Ava DuVernay raconte le long combat autour du 14e amendement de la Constitution des É.-U. et sa portée sur l'accès à la citoyenneté.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "5.8",
+      "imdbRating": "5.3",
       "links": [
         {
           "name": "TMDB",
@@ -580,7 +631,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg",
       "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "8.2",
+      "imdbRating": "8.5",
       "links": [
         {
           "name": "TMDB",
@@ -595,6 +646,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1841173",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1773042",
+      "type": "movie",
+      "name": "Return to Santa",
+      "poster": "https://image.tmdb.org/t/p/w500/70yi4LfdrJHnwA6lte8cNmsoWrD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zzZEIjchkmolknh1oNQ9Cqv1lyY.jpg",
+      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1773042"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1773042-return-to-santa/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1773042",
         "hasScheduledVideos": false
       }
     },
@@ -651,36 +728,10 @@
       }
     },
     {
-      "id": "tmdb:movie:1773042",
-      "type": "movie",
-      "name": "Return to Santa",
-      "poster": "https://image.tmdb.org/t/p/w500/70yi4LfdrJHnwA6lte8cNmsoWrD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zzZEIjchkmolknh1oNQ9Cqv1lyY.jpg",
-      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1773042"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1773042-return-to-santa/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1773042",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1715686",
       "type": "movie",
       "name": "Mickey's Home Alone",
-      "poster": "https://image.tmdb.org/t/p/w500/yHuELTZ89w4zeBK56KHCazb9xuz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tzsYZNwqSGsU2k26Cudv6pnAJ0r.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
       "description": "Mickey se réjouissait de passer Noël à la maison, mais ses plans changent lorsque Minnie lui fait, à lui et à sa bande, la surprise de billets pour passer les fêtes dans un célèbre palais de glace. Dans la cohue du matin pour sortir à temps, Mickey et Pluto sont laissés derrière et se retrouvent seuls à la maison. Ils doivent alors protéger leur domicile de deux vilains coriaces, un raton laveur et une belette, qui en veulent à leur souper de Noël, pendant que Minnie et la bande tentent désespérément de rentrer chez eux.\n\nDisponibilité Canada : Disney Plus, StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
@@ -762,7 +813,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
       "description": "Après l'attaque contre Pearl Harbor, quatre étoiles du football universitaire entrent dans les Marines et découvrent la force de la fraternité et le coût de la guerre.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.4",
       "links": [
         {
           "name": "TMDB",
@@ -859,32 +910,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1764131",
-      "type": "movie",
-      "name": "The Buffalo Miracle",
-      "poster": "https://image.tmdb.org/t/p/w500/lBc1li9qDpMetPGfYcVcWIHeywD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/65P2rjBi89U4qsFLdzUxeYecgS1.jpg",
-      "description": "Disponibilité Canada : Crave, Crave Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "3.2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1764131"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1764131-the-buffalo-miracle/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1764131",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1824177",
       "type": "movie",
       "name": "Nate Bargatze: Good for Nathan",
@@ -907,6 +932,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1824177",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1764131",
+      "type": "movie",
+      "name": "The Buffalo Miracle",
+      "poster": "https://image.tmdb.org/t/p/w500/lBc1li9qDpMetPGfYcVcWIHeywD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/65P2rjBi89U4qsFLdzUxeYecgS1.jpg",
+      "description": "Disponibilité Canada : Crave, Crave Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "3.2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1764131"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1764131-the-buffalo-miracle/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1764131",
         "hasScheduledVideos": false
       }
     },
@@ -1327,32 +1378,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1506401",
-      "type": "movie",
-      "name": "El niño",
-      "poster": "https://image.tmdb.org/t/p/w500/8Gcdl3XhM1CvEafZ9NBLdYaUk7t.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-      "description": "Disponibilité Canada : Netflix.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1506401"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1506401-el-nino/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1506401",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1543469",
       "type": "movie",
       "name": "Heartland",
@@ -1375,6 +1400,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1543469",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1506401",
+      "type": "movie",
+      "name": "El niño",
+      "poster": "https://image.tmdb.org/t/p/w500/8Gcdl3XhM1CvEafZ9NBLdYaUk7t.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+      "description": "Disponibilité Canada : Netflix.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1506401"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1506401-el-nino/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1506401",
         "hasScheduledVideos": false
       }
     },
@@ -1483,6 +1534,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1780407",
+      "type": "movie",
+      "name": "Snoopy présente : 12 jours de Snoopy",
+      "poster": "https://image.tmdb.org/t/p/w500/eT8QR7Mu5T140bu6H7cQyBqZ3Rz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
+      "description": "Afin de ne plus figurer sur la liste noire du père Noël, Snoopy fait de son mieux pour avoir une conduite irréprochable.\n\nDisponibilité Canada : Apple TV, Apple TV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1780407"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1780407-snoopy-presents-12-days-of-snoopy/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1780407",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1757174",
       "type": "movie",
       "name": "Noël dans ta peau",
@@ -1531,32 +1608,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1518204",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1780407",
-      "type": "movie",
-      "name": "Snoopy présente : 12 jours de Snoopy",
-      "poster": "https://image.tmdb.org/t/p/w500/eT8QR7Mu5T140bu6H7cQyBqZ3Rz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
-      "description": "Afin de ne plus figurer sur la liste noire du père Noël, Snoopy fait de son mieux pour avoir une conduite irréprochable.\n\nDisponibilité Canada : Apple TV, Apple TV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1780407"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1780407-snoopy-presents-12-days-of-snoopy/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1780407",
         "hasScheduledVideos": false
       }
     },
@@ -1843,32 +1894,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1798383",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1600653",
-      "type": "movie",
-      "name": "The 12 Dates of Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/f3nQXkU6LjdfXVfIAorm7gRrHwh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
-      "description": "Disponibilité Canada : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1600653"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1600653-the-12-dates-of-christmas/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1600653",
         "hasScheduledVideos": false
       }
     },
@@ -2181,6 +2206,30 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1571955",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1807303",
+      "type": "movie",
+      "name": "Pining for Douglas",
+      "poster": "https://image.tmdb.org/t/p/w500/bXKj4rQtcRbkdP8xqmgzXmTg3kc.jpg",
+      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1807303"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1807303-pining-for-douglas/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1807303",
         "hasScheduledVideos": false
       }
     },
@@ -2735,9 +2784,9 @@
       "name": "The Cycle",
       "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
-      "description": "Disponibilité Canada : AMC+ Amazon Channel, Shudder, Shudder Amazon Channel, Shudder Apple TV channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "description": "Disponibilité Canada : AMC Plus Apple TV channel, AMC+ Amazon Channel, Shudder, Shudder Amazon Channel, Shudder Apple TV channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.7",
       "links": [
         {
           "name": "TMDB",
@@ -2841,7 +2890,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
       "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "imdbRating": "6.1",
       "links": [
         {
           "name": "TMDB",
@@ -3304,7 +3353,7 @@
       "type": "movie",
       "name": "UNABOMBER",
       "poster": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fADahnU1BPuErlIcALx65eJdtQo.jpg",
       "description": "Dans ce drame basé sur de vrais événements, le passage de Ted Kaczynski de prodige de Harvard et cobaye au tristement célèbre Unabomber est dévoilé alors que le FBI le traque.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "6.6",
@@ -3348,6 +3397,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1322562",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1314122",
+      "type": "movie",
+      "name": "Bloody Tennis",
+      "poster": "https://image.tmdb.org/t/p/w500/3lc1DsvKGUEtAcd8Od0viYk327Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8dFWk2VWYKFnujoDWibTdFpnVmd.jpg",
+      "description": "Disponibilité Canada : AMC+, Shudder, Shudder Amazon Channel, Shudder Apple TV channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.1",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1314122"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1314122-bloody-tennis/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1314122",
         "hasScheduledVideos": false
       }
     },
@@ -3400,32 +3475,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1750432",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1314122",
-      "type": "movie",
-      "name": "Bloody Tennis",
-      "poster": "https://image.tmdb.org/t/p/w500/3lc1DsvKGUEtAcd8Od0viYk327Y.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8dFWk2VWYKFnujoDWibTdFpnVmd.jpg",
-      "description": "Disponibilité Canada : AMC+, Shudder, Shudder Amazon Channel, Shudder Apple TV channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.1",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1314122"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1314122-bloody-tennis/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1314122",
         "hasScheduledVideos": false
       }
     },
@@ -3530,6 +3579,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1514863",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1215921",
+      "type": "movie",
+      "name": "Last Train to Fortune",
+      "poster": "https://image.tmdb.org/t/p/w500/oqBHbggqRIPSD8VoezinVP26t0j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8utNndo8XwsjrvcwSjGTPbcbc4R.jpg",
+      "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "10",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1215921"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1215921-last-train-to-fortune/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1215921",
         "hasScheduledVideos": false
       }
     },
@@ -4137,7 +4212,7 @@
       "name": "Confinement",
       "poster": "https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xQbHmeJdT95pSDMzP92CrvjceBh.jpg",
-      "description": "Disponibilité Canada : Club Illico, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "description": "Disponibilité Canada : Club Illico, Paramount Plus, Paramount Plus Basic with Ads, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "5.8",
       "links": [
@@ -4262,32 +4337,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1478484",
-      "type": "movie",
-      "name": "Peluru Senja",
-      "poster": "https://image.tmdb.org/t/p/w500/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/noDuq333yXzB9TbgIi1Fi7U64nF.jpg",
-      "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1478484"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1478484-peluru-senja/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1478484",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1631807",
       "type": "movie",
       "name": "Den hemmelige kvinde",
@@ -4310,6 +4359,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1631807",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1478484",
+      "type": "movie",
+      "name": "The Ghost and the Gun",
+      "poster": "https://image.tmdb.org/t/p/w500/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/noDuq333yXzB9TbgIi1Fi7U64nF.jpg",
+      "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1478484"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1478484-the-ghost-and-the-gun/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1478484",
         "hasScheduledVideos": false
       }
     },
@@ -4470,6 +4545,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1688804",
+      "type": "movie",
+      "name": "Freefall: A Reckoning for Boeing",
+      "poster": "https://image.tmdb.org/t/p/w500/oadqt3V5c8j5ZIbYkdfQLcWzI4C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dYOH6BTxKmf1LTnQPZR3XxRvLrc.jpg",
+      "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1688804"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1688804-freefall-a-reckoning-for-boeing/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1688804",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1737129",
       "type": "movie",
       "name": "HB2Me",
@@ -4573,32 +4674,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1504358",
-      "type": "movie",
-      "name": "Ne dis pas bonne chance",
-      "poster": "https://image.tmdb.org/t/p/w500/dgTKahWonzVLeN8Lm22WR2S7D0A.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yzdMGn8IRHSGuV8AIzw19wkRU2W.jpg",
-      "description": "Sophie Birenbaum est prête à prendre la tête d'affiche de la comédie musicale de son école... jusqu'à ce qu'il y ait plus de mélodrames à la maison que sur scène.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1504358"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1504358-don-t-say-good-luck/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1504358",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1226699",
       "type": "movie",
       "name": "The Wrong Girls",
@@ -4621,6 +4696,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1226699",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1504358",
+      "type": "movie",
+      "name": "Ne dis pas bonne chance",
+      "poster": "https://image.tmdb.org/t/p/w500/dgTKahWonzVLeN8Lm22WR2S7D0A.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yzdMGn8IRHSGuV8AIzw19wkRU2W.jpg",
+      "description": "Sophie Birenbaum est prête à prendre la tête d'affiche de la comédie musicale de son école... jusqu'à ce qu'il y ait plus de mélodrames à la maison que sur scène.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1504358"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1504358-don-t-say-good-luck/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1504358",
         "hasScheduledVideos": false
       }
     },
@@ -5100,7 +5201,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/z1Z1vW3bu27UUXD70vyqAcCeXU1.jpg",
       "description": "Dusty Boyd, alias \"Le Marteau\", un joueur de tennis pro en déroute, a besoin de gagner. Pour sauver un country club en difficulté et gagner le respect de son père, il rompt un serment sacré et commet l’impensable : il joue au pickleball.\n\nDisponibilité Canada : Apple TV, Apple TV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.3",
+      "imdbRating": "6.2",
       "links": [
         {
           "name": "TMDB",
@@ -5932,7 +6033,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
       "description": "Hanté par son passé après une vie de crimes et de violence, Robin des Bois est laissé pour mort à l’issue d’un combat qu’il pensait être le dernier. Recueilli par une femme mystérieuse, il se voit offrir une ultime chance de rédemption…\n\nDisponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "imdbRating": "6.6",
       "links": [
         {
           "name": "TMDB",
@@ -6894,7 +6995,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
       "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "5.3",
+      "imdbRating": "5.4",
       "links": [
         {
           "name": "TMDB",
@@ -7611,6 +7712,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1409853",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1257868",
+      "type": "movie",
+      "name": "Couples Weekend",
+      "poster": "https://image.tmdb.org/t/p/w500/3wEQ846WIwGU5E0Nqgp3ZhaHHKG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vzAcTHSYy9cMwuZ73OrxwbqX5bB.jpg",
+      "description": "Disponibilité Canada : Paramount Plus, Paramount Plus Basic with Ads, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1257868"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1257868-couples-weekend/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1257868",
         "hasScheduledVideos": false
       }
     },
@@ -9487,6 +9614,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1481955",
+      "type": "movie",
+      "name": "陽光女子合唱團",
+      "poster": "https://image.tmdb.org/t/p/w500/ryCanTADyAo7bqRr1aca2ThuTeE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5K8zQhHIr6GiOIpM18DWsgy2COv.jpg",
+      "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1481955"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1481955-yang-guang-nu-zi-he-chang-tuan/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1481955",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1493859",
       "type": "movie",
       "name": "Mission Pizza",
@@ -9535,32 +9688,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1480387",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1481955",
-      "type": "movie",
-      "name": "陽光女子合唱團",
-      "poster": "https://image.tmdb.org/t/p/w500/ryCanTADyAo7bqRr1aca2ThuTeE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5K8zQhHIr6GiOIpM18DWsgy2COv.jpg",
-      "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1481955"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1481955-yang-guang-nu-zi-he-chang-tuan/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1481955",
         "hasScheduledVideos": false
       }
     },
@@ -10031,32 +10158,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1327690",
-      "type": "movie",
-      "name": "One Mile: Chapter Two",
-      "poster": "https://image.tmdb.org/t/p/w500/qcdByCdHgvdhiRuMccwvamkRblT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jxQIjkJBTyZSxN3yyilpR0ns6HA.jpg",
-      "description": "Un ancien agent des forces spéciales est forcé de regagner une île reculée quand la secte violente, recluse qu'il a affrontée jadis enlève sa fille pour se venger. Lancé dans une traque implacable, il affronte un ennemi qui se tient prêt et anticipe chacun de ses mouvements.\n\nDisponibilité Canada : Paramount Plus, Paramount Plus Basic with Ads, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1327690"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1327690-one-mile-chapter-two/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1327690",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1464883",
       "type": "movie",
       "name": "The President's Cake",
@@ -10079,6 +10180,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1464883",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1327690",
+      "type": "movie",
+      "name": "One Mile: Chapter Two",
+      "poster": "https://image.tmdb.org/t/p/w500/qcdByCdHgvdhiRuMccwvamkRblT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jxQIjkJBTyZSxN3yyilpR0ns6HA.jpg",
+      "description": "Un ancien agent des forces spéciales est forcé de regagner une île reculée quand la secte violente, recluse qu'il a affrontée jadis enlève sa fille pour se venger. Lancé dans une traque implacable, il affronte un ennemi qui se tient prêt et anticipe chacun de ses mouvements.\n\nDisponibilité Canada : Paramount Plus, Paramount Plus Basic with Ads, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1327690"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1327690-one-mile-chapter-two/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1327690",
         "hasScheduledVideos": false
       }
     },
@@ -10317,58 +10444,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1268609",
-      "type": "movie",
-      "name": "Pavane",
-      "poster": "https://image.tmdb.org/t/p/w500/22RlxpIT4u4psfIx9tmtbPvgAbm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/atWzbjlDkfbkh4mdY3uuiF9vr3r.jpg",
-      "description": "Trois inconnus souffrant de solitude se rencontrent en travaillant dans un grand magasin et se réconfortent mutuellement tout en explorant leurs liens et la nature de l'amour.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1268609"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1268609-pabanneu/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1268609",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1107166",
-      "type": "movie",
-      "name": "Psycho Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/5xgxxmLivJXL8aF0HdZfpx8aAIo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gOcgmSwbCFW7h1rmEqMvYPzvjh7.jpg",
-      "description": "Disponibilité Canada : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1107166"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1107166-psycho-killer/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1107166",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1445363",
       "type": "movie",
       "name": "EPiC: Elvis Presley in Concert",
@@ -10395,6 +10470,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1268609",
+      "type": "movie",
+      "name": "Pavane",
+      "poster": "https://image.tmdb.org/t/p/w500/22RlxpIT4u4psfIx9tmtbPvgAbm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/atWzbjlDkfbkh4mdY3uuiF9vr3r.jpg",
+      "description": "Trois inconnus souffrant de solitude se rencontrent en travaillant dans un grand magasin et se réconfortent mutuellement tout en explorant leurs liens et la nature de l'amour.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1268609"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1268609-pabanneu/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1268609",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1428862",
       "type": "movie",
       "name": "Coupe-feu",
@@ -10417,6 +10518,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1428862",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1107166",
+      "type": "movie",
+      "name": "Psycho Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/5xgxxmLivJXL8aF0HdZfpx8aAIo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gOcgmSwbCFW7h1rmEqMvYPzvjh7.jpg",
+      "description": "Disponibilité Canada : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1107166"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1107166-psycho-killer/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1107166",
         "hasScheduledVideos": false
       }
     },
@@ -11831,7 +11958,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/gIClklFGYBe0uiOoiP2vtocJbss.jpg",
       "description": "Dans un futur proche, la ville de Los Angeles est en proie à une montée de la violence. Le détective privé Chris Raven est accusé du meurtre de sa femme. Il est jugé par la juge Maddox, une intelligence artificielle avancée du tribunal expéditif de Mercy Capital, auquel Chris a grandement contribué. Il a 90 minutes pour prouver lui-même son innocence. Après ce délai, l'IA déterminera son sort et le condamnera à mort.\n\nDisponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "7",
       "links": [
         {
           "name": "TMDB",
@@ -11846,32 +11973,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1236153",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1272837",
-      "type": "movie",
-      "name": "28 ans plus tard : Le temple des morts",
-      "poster": "https://image.tmdb.org/t/p/w500/1SQVgXrkBVbwUWugj3ZZ6T26So2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hHDNOlATHhre4eZ7aYz5cdyJLik.jpg",
-      "description": "Le docteur Kelson noue une relation aussi troublante qu'inattendue dont les répercussions sont susceptibles de bouleverser le monde. De l'autre côté, la rencontre entre Spike et Jimmy Crystal tourne au cauchemar.\n\nDisponibilité Canada : Crave, Crave Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1272837"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1272837-28-years-later-the-bone-temple/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1272837",
         "hasScheduledVideos": false
       }
     },
@@ -11898,6 +11999,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1306368",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1272837",
+      "type": "movie",
+      "name": "28 ans plus tard : Le temple des morts",
+      "poster": "https://image.tmdb.org/t/p/w500/1SQVgXrkBVbwUWugj3ZZ6T26So2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hHDNOlATHhre4eZ7aYz5cdyJLik.jpg",
+      "description": "Le docteur Kelson noue une relation aussi troublante qu'inattendue dont les répercussions sont susceptibles de bouleverser le monde. De l'autre côté, la rencontre entre Spike et Jimmy Crystal tourne au cauchemar.\n\nDisponibilité Canada : Crave, Crave Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1272837"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1272837-28-years-later-the-bone-temple/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1272837",
         "hasScheduledVideos": false
       }
     },
@@ -12273,7 +12400,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/2xtajuwR5EGFQm4pXuykWoEu4u0.jpg",
       "description": "Disponibilité Canada : Rakuten Viki.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2025",
-      "imdbRating": "7.7",
+      "imdbRating": "7.4",
       "links": [
         {
           "name": "TMDB",
@@ -12474,32 +12601,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1580225",
-      "type": "movie",
-      "name": "A Firefighter's Christmas Calendar",
-      "poster": "https://image.tmdb.org/t/p/w500/rzfLTNnLaHtVGXQWQPJ8r7OwzmO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gZ84KYTHknBEVjMUFP4c2YcNlZJ.jpg",
-      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2025",
-      "imdbRating": "4.9",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1580225"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1580225-a-firefighter-s-christmas-calendar/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1580225",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:83533",
       "type": "movie",
       "name": "Avatar : Feu et cendre",
@@ -12533,7 +12634,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/pMxO1beNNFYMDM7RcDyKW5Wheuz.jpg",
       "description": "Prêt à tout pour devenir un grand garçon, Bob l'Éponge entreprend de prouver son courage à M. Krabs en suivant Le Hollandais Volant, un mystérieux pirate fantôme et fanfaron, dans une comédie-aventure maritime qui le mènera au plus profond des profondeurs marines, là où aucune éponge n'est jamais allée.\n\nDisponibilité Canada : Crave, Crave Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2025",
-      "imdbRating": "6.7",
+      "imdbRating": "6.8",
       "links": [
         {
           "name": "TMDB",
@@ -12916,6 +13017,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1580225",
+      "type": "movie",
+      "name": "A Firefighter's Christmas Calendar",
+      "poster": "https://image.tmdb.org/t/p/w500/rzfLTNnLaHtVGXQWQPJ8r7OwzmO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gZ84KYTHknBEVjMUFP4c2YcNlZJ.jpg",
+      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2025",
+      "imdbRating": "4.9",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1580225"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1580225-a-firefighter-s-christmas-calendar/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1580225",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1255775",
       "type": "movie",
       "name": "Merv",
@@ -13020,28 +13147,28 @@
       }
     },
     {
-      "id": "tmdb:movie:1428990",
+      "id": "tmdb:movie:1128377",
       "type": "movie",
-      "name": "This Is Not a Test",
-      "poster": "https://image.tmdb.org/t/p/w500/vOh6v3BaysP5Ipd89S1XAR3ZtJj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dydvEc82Z6ptEx3aAubzJawesiQ.jpg",
-      "description": "Disponibilité Canada : Crave, Crave Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "name": "À froid",
+      "poster": "https://image.tmdb.org/t/p/w500/rBmLDoovnhw36k9PXNgWhNSjpE2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9aJUVBiHkEa7a5qx3uU6r8g33ZQ.jpg",
+      "description": "Fraîchement sortie de prison, une ancienne trafiquante de drogue essaye de se refaire une vie. Mais ses espoirs sont compromis lorsqu’elle assiste à l’assassinat de son frère jumeau.\n\nDisponibilité Canada : Crave, Crave Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2025",
       "imdbRating": "5.8",
       "links": [
         {
           "name": "TMDB",
           "category": "source",
-          "url": "https://www.themoviedb.org/movie/1428990"
+          "url": "https://www.themoviedb.org/movie/1128377"
         },
         {
           "name": "JustWatch",
           "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1428990-this-is-not-a-test/watch?locale=CA"
+          "url": "https://www.themoviedb.org/movie/1128377-in-cold-light/watch?locale=CA"
         }
       ],
       "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1428990",
+        "defaultVideoId": "tmdb:movie:1128377",
         "hasScheduledVideos": false
       }
     },

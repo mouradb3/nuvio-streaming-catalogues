@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tmdb:tv:318422",
+    "type": "series",
+    "name": "Skip Intro",
+    "poster": "https://image.tmdb.org/t/p/w500/aH0GRZw0UU0pCcKKWO3JIzIdYVx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vuR4C2hW18tus6AqwaB4FmeQXBs.jpg",
+    "description": "À travers des conversations intimes avec des acteurs, des réalisateurs et bien d'autres, ce podcast dévoile les coulisses des succès incontournables de Netflix.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/318422"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/318422-skip-intro/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:318422",
+      "hasScheduledVideos": true
+    }
+  }
+}

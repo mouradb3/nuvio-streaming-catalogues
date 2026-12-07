@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1215921",
+    "type": "movie",
+    "name": "Last Train to Fortune",
+    "poster": "https://image.tmdb.org/t/p/w500/oqBHbggqRIPSD8VoezinVP26t0j.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8utNndo8XwsjrvcwSjGTPbcbc4R.jpg",
+    "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "10",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1215921"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1215921-last-train-to-fortune/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1215921",
+      "hasScheduledVideos": false
+    }
+  }
+}
