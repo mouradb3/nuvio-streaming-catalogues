@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:972232",
+    "type": "movie",
+    "name": "K-Pops!",
+    "poster": "https://image.tmdb.org/t/p/w500/72KQHN1xUO6gWHLRRPyJcCQXlve.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rroo5ANTOLr1JY1JArmpJNQfsEV.jpg",
+    "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "6.7",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/972232"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/972232-k-pops/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:972232",
+      "hasScheduledVideos": false
+    }
+  }
+}

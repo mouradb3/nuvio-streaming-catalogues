@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:tv:258492",
+    "type": "series",
+    "name": "人之初",
+    "poster": "https://image.tmdb.org/t/p/w500/vIf5ueGBbNBjUBlK2zMjQFLoAK3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rcKobqXN4yFaBzRqDQk3zBbssEJ.jpg",
+    "description": "Disponibilité Canada : Rakuten Viki.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2025",
+    "imdbRating": "7.2",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/258492"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/258492-ren-zhi-chu/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:258492",
+      "hasScheduledVideos": true
+    }
+  }
+}
