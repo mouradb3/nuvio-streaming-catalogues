@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1433367",
+    "type": "movie",
+    "name": "Une seule nuit",
+    "poster": "https://image.tmdb.org/t/p/w500/bpbQFncgw79SIGRPivx9cRQ9ysz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
+    "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "6.5",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1433367"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1433367-one-night-only/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1433367",
+      "hasScheduledVideos": false
+    }
+  }
+}

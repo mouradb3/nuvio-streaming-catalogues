@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1863144",
+    "type": "movie",
+    "name": "Hollywoods",
+    "poster": "https://image.tmdb.org/t/p/w500/fqa1cvsxgY950snlJJskoyuiOB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wjebjsZ1RKrZWOf4Y6DmqcY7ZC9.jpg",
+    "description": "Une ingénue naïve poursuit son rêve dans les bois pour affronter le pire cauchemar d'Hollywood : un acteur raté.\n\nDisponibilité France : Bloodstream.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1863144"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1863144-hollywoods/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1863144",
+      "hasScheduledVideos": false
+    }
+  }
+}
