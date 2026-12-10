@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1492252",
+    "type": "movie",
+    "name": "Cyber Protocol",
+    "poster": "https://image.tmdb.org/t/p/w500/btU6HHsmB90kSlrwaQRAPp01rGk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dwZVgEjLJwQ4KxsqMjhqiy9lgxn.jpg",
+    "description": "Disponibilité Canada : Bloodstream.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "7.5",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1492252"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1492252-cyber-protocol/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1492252",
+      "hasScheduledVideos": false
+    }
+  }
+}
