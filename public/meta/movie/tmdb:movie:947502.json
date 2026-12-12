@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:947502",
+    "type": "movie",
+    "name": "In Waves",
+    "poster": "https://image.tmdb.org/t/p/w500/3Tv7InnAULXTS76B7apoZ5oYJXD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
+    "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "7.4",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/947502"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/947502-in-waves/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:947502",
+      "hasScheduledVideos": false
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1623160",
+    "type": "movie",
+    "name": "Au nom d'un autre",
+    "poster": "https://image.tmdb.org/t/p/w500/25KobNlL95tUdQNxGSsKNybREYA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+    "description": "Un homme vient se dénoncer à la police, mais derrière ses aveux se cache une vaste machination qui plonge les enquêteurs dans un jeu tordu lié à un meurtre impossible.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "8.3",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1623160"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1623160",
+      "hasScheduledVideos": false
+    }
+  }
+}
