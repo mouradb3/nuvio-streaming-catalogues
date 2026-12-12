@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1705390",
+    "type": "movie",
+    "name": "Project Baby",
+    "poster": "https://image.tmdb.org/t/p/w500/oYFVMmrmAW46KYdCYqvDbxU6qgj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fIPpdk1QvQZhS2w694RXo7Pqc4s.jpg",
+    "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1705390"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1705390-project-baby/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1705390",
+      "hasScheduledVideos": false
+    }
+  }
+}
