@@ -8,7 +8,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
       "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "6.5",
       "links": [
         {
           "name": "TMDB",
@@ -60,7 +60,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
       "description": "Patsy et John Ramsey affrontent le deuil et les soupçons après le meurtre de leur fille – alors qu'une enquête bâclée déraille face aux conflits et à la frénésie médiatique.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.4",
       "links": [
         {
           "name": "TMDB",
@@ -75,6 +75,31 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:270596",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:343253",
+      "type": "series",
+      "name": "TIMBERLAKE",
+      "poster": "https://image.tmdb.org/t/p/w500/hJuKsrigX79HdvkCcRd0oUK0nqN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
+      "description": "Après 30 ans de succès inégalé et d’exposition médiatique incessante, Justin Timberlake fait le point sur sa vie actuelle, les scandales, les gros titres et les conséquences d’un rythme effréné.\n\nDisponibilité Canada : Apple TV, Apple TV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/343253"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/343253-timberlake/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:343253",
         "hasScheduledVideos": true
       }
     },
@@ -105,31 +130,6 @@
       }
     },
     {
-      "id": "tmdb:tv:343253",
-      "type": "series",
-      "name": "TIMBERLAKE",
-      "poster": "https://image.tmdb.org/t/p/w500/hJuKsrigX79HdvkCcRd0oUK0nqN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
-      "description": "Après 30 ans de succès inégalé et d’exposition médiatique incessante, Justin Timberlake fait le point sur sa vie actuelle, les scandales, les gros titres et les conséquences d’un rythme effréné.\n\nDisponibilité Canada : Apple TV, Apple TV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/343253"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/343253-timberlake/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:343253",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:336108",
       "type": "series",
       "name": "Rauls",
@@ -137,7 +137,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
       "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "4",
+      "imdbRating": "4.5",
       "links": [
         {
           "name": "TMDB",
@@ -160,7 +160,7 @@
       "type": "series",
       "name": "Bunt",
       "poster": "https://image.tmdb.org/t/p/w500/8AWSUBDWug7Tv0qKy1BVcdjYBmn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xQ3lWnRtFlrizPajc6R74IAy27V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g1Jcct4mkdxsTqmV93JcPeQGMJB.jpg",
       "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "7",
@@ -761,7 +761,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/apHJDHRa0LMtZlcMvKK74InRMfc.jpg",
       "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.3",
+      "imdbRating": "6.2",
       "links": [
         {
           "name": "TMDB",
@@ -1150,7 +1150,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
       "description": "Philomena Cunk revisite l'histoire du cinéma dans ce faux documentaire taquin, déroutant au passage les experts du septième art.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.6",
       "links": [
         {
           "name": "TMDB",
@@ -1696,7 +1696,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/ygjcwHWhhCaNPaPP965Du7eR2gO.jpg",
       "description": "Dans un Far West rétrofuturiste envahi par des hors-la-loi, des machines et des forces surnaturelles, un père devient juge, juré et bourreau afin de protéger sa famille.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "imdbRating": "7.9",
       "links": [
         {
           "name": "TMDB",
@@ -3643,7 +3643,7 @@
       "name": "GET JIRO",
       "poster": "https://image.tmdb.org/t/p/w500/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
-      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "description": "Disponibilité Canada : StackTV Amazon Channel, Viveo Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "8.2",
       "links": [
@@ -3957,7 +3957,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/twc2YYBXTjdv52TShVumB1voT3Q.jpg",
       "description": "Jackie Price, ancienne trafiquante de cocaïne, mène depuis vingt ans une vie luxueuse mais ennuyeuse. Lorsqu'une décision anodine déclenche une série d'événements inattendus, elle apprend que les Sept Démons, une équipe d'assassins d'élite, a été engagée pour la tuer. Jackie se lance alors dans une course-poursuite effrénée à travers l'Europe pour les traquer avant qu'ils ne la trouvent.\n\nDisponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.9",
+      "imdbRating": "7",
       "links": [
         {
           "name": "TMDB",
@@ -4893,7 +4893,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/oxJIuxIWiBEcIBRDdu48vTwQcJZ.jpg",
       "description": "Disponibilité Canada : Rakuten Viki.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "7.2",
       "links": [
         {
           "name": "TMDB",
@@ -5933,7 +5933,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/p9tpGftvG18M5y5wsBmPrQpVBsd.jpg",
       "description": "Lorsqu'un héritier capable de voir les fantômes et une procureure hors pair découvrent qu'un simple contact fait d'eux un duo étrangement efficace, ils unissent leurs forces pour résoudre des meurtres non élucidés.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "8.7",
+      "imdbRating": "8.6",
       "links": [
         {
           "name": "TMDB",
@@ -6914,32 +6914,6 @@
       }
     },
     {
-      "id": "tmdb:tv:300267",
-      "type": "series",
-      "name": "世界最強の後衛 ～迷宮国の新人探索者～",
-      "poster": "https://image.tmdb.org/t/p/w500/qHRIsZS6eikYpQBZGY5fqT7HlHQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/93G5xLkTan3fdkUzQVvCcf8IAMx.jpg",
-      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/300267"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/300267-shi-jie-zui-qiang-no-hou-wei-mi-gong-guo-no-xin-ren-tan-suo-zhe/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:300267",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:287075",
       "type": "series",
       "name": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
@@ -6962,6 +6936,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:287075",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:300267",
+      "type": "series",
+      "name": "世界最強の後衛 ～迷宮国の新人探索者～",
+      "poster": "https://image.tmdb.org/t/p/w500/qHRIsZS6eikYpQBZGY5fqT7HlHQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/93G5xLkTan3fdkUzQVvCcf8IAMx.jpg",
+      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/300267"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/300267-shi-jie-zui-qiang-no-hou-wei-mi-gong-guo-no-xin-ren-tan-suo-zhe/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:300267",
         "hasScheduledVideos": true
       }
     },
@@ -8428,7 +8428,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/zaDTnGcq3F5LocdmHJLP3Mf0kII.jpg",
       "description": "Des esprits tordus à l'origine de « Big Mouth » nous vient cette comédie d'animation pour adultes campée dans le monde animal qui porte sur l'amour, le sexe et les relations.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "8",
+      "imdbRating": "7.9",
       "links": [
         {
           "name": "TMDB",
@@ -8712,7 +8712,7 @@
       "name": "Regular Show: The Lost Tapes",
       "poster": "https://image.tmdb.org/t/p/w500/gZuwOtqQRPvLOhLV21qfaC3tIxS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
-      "description": "Disponibilité Canada : fuboTV, StackTV Amazon Channel, TELETOON+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "description": "Disponibilité Canada : fuboTV, StackTV Amazon Channel, TELETOON+ Amazon Channel, Viveo Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "9.6",
       "links": [
@@ -10219,7 +10219,7 @@
       "type": "series",
       "name": "とんがり帽子のアトリエ",
       "poster": "https://image.tmdb.org/t/p/w500/dH1ZLuGubotqtQbRSCSvYswb3HP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5NmmaK9dt38UXOwzPC2t9yR3HTv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y3dVSmz75MI4yX7Fyib8GY8aswB.jpg",
       "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "8.7",
@@ -11496,7 +11496,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/8mmDLb108DoFZlE8sfc64TRqLvm.jpg",
       "description": "De Guy Ritchie, découvrez cette série irrévérencieuse pleine de mystère et d'action, découvrez la genèse du légendaire Sherlock Holmes en suivant ses premières aventures.\n\nDisponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.7",
+      "imdbRating": "7.8",
       "links": [
         {
           "name": "TMDB",
@@ -13486,6 +13486,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:278271",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:296523",
+      "type": "series",
+      "name": "Girl Taken",
+      "poster": "https://image.tmdb.org/t/p/w500/upUOfPAMhjWDPu8R31r9YvYDfum.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pPA3PDOZgq55QXTSj5FlFC6KTpJ.jpg",
+      "description": "Disponibilité Canada : Paramount Plus, Paramount Plus Apple TV channel, Paramount Plus Basic with Ads, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/296523"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/296523-girl-taken/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:296523",
         "hasScheduledVideos": true
       }
     },
