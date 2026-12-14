@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tmdb:tv:228696",
+    "type": "series",
+    "name": "Karters",
+    "poster": "https://image.tmdb.org/t/p/w500/1thuuAnc8PPGzAeSmNfp49ON5ZU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rhu3mzOz2AEWiSkweNUi5q58xFv.jpg",
+    "description": "Disponibilité France : HBO Max, HBO Max Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/228696"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/228696-karters/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:228696",
+      "hasScheduledVideos": true
+    }
+  }
+}
