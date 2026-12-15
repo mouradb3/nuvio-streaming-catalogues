@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1733866",
+    "type": "movie",
+    "name": "Christmas in Canterbury",
+    "poster": "https://image.tmdb.org/t/p/w500/dvjDkxaXwXiZ9UjDJcZZ7kLlUDD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5WvfyGiYqKimgEF6kFBQeBnb1Qh.jpg",
+    "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "10",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1733866"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1733866-christmas-in-canterbury/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1733866",
+      "hasScheduledVideos": false
+    }
+  }
+}

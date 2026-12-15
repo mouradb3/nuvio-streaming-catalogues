@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1468447",
+    "type": "movie",
+    "name": "Oh Season",
+    "poster": "https://image.tmdb.org/t/p/w500/mwlRQ0ndCoCSBk7VrP9dYTsenRM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lG044Kio8s9ZHjkoz21gGT8B5oy.jpg",
+    "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1468447"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1468447-oh-season/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1468447",
+      "hasScheduledVideos": false
+    }
+  }
+}

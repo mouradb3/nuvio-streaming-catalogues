@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1773378",
+    "type": "movie",
+    "name": "Who's Coming for Christmas?",
+    "poster": "https://image.tmdb.org/t/p/w500/1KIkID5p5smDoR07BjI7mgaV2QQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xIVI0XJeuYLZCBvTT1lEvfjomI1.jpg",
+    "description": "Disponibilité Canada : Crave.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "7.7",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1773378"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1773378-who-s-coming-for-christmas/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1773378",
+      "hasScheduledVideos": false
+    }
+  }
+}
