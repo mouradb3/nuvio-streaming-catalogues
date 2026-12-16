@@ -1509,32 +1509,6 @@
       }
     },
     {
-      "id": "tmdb:tv:303076",
-      "type": "series",
-      "name": "첫 번째 남자",
-      "poster": "https://image.tmdb.org/t/p/w500/gWDDN4CurXWepCfrO6YvxBFESec.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mHp8UKRPwZNjBmt9rncemEzIa6O.jpg",
-      "description": "Disponibilité France : Kocowa.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2025",
-      "imdbRating": "3.8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/303076"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/303076-cheos-beonjjae-namja/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:303076",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:306129",
       "type": "series",
       "name": "Le Maître Soda",
@@ -1720,7 +1694,7 @@
       "id": "tmdb:tv:233732",
       "type": "series",
       "name": "Jo Bachay Hain Sang Samait Lo",
-      "poster": "https://image.tmdb.org/t/p/w500/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/4s67urgzQmFGt1h09m9slwLzdyc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg",
       "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
@@ -2761,7 +2735,7 @@
       "type": "series",
       "name": "Sterling Point",
       "poster": "https://image.tmdb.org/t/p/w500/mhqEXKwIv5wIlG1eih5OQB25vi8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hefI7YLI8SrMaXx5Omssoq3Sh3Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4qh7f5Rbg1wXUIeRNR0PdEaIvhu.jpg",
       "description": "Annie Jacobson, 17 ans, découvre qu'elle a hérité d'une île isolée au Canada de la part d'un grand-père qu'elle n'a jamais eu le droit de rencontrer. Quand Annie décide qu'elle veut en savoir plus, elle se retrouve plongée dans un monde de secrets, se forge une amitié inattendue et affronte une histoire familiale complexe qu'elle n'aurait jamais dû découvrir.\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "8",
@@ -2944,7 +2918,7 @@
       "name": "The Madison",
       "poster": "https://image.tmdb.org/t/p/w500/6P6As5HNzlvbbAmp6cXunl9aH5C.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lhQQE9vlNCKOYWamaHW8CBiI09B.jpg",
-      "description": "Après une tragédie familiale, Stacy Clyburn prend une décision radicale et décide de s'installer avec toute sa famille dans la vallée de la rivière Madison.\n\nDisponibilité France : Canal+, Canal+ Séries, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "description": "Après une tragédie familiale, Stacy Clyburn prend une décision radicale et décide de s'installer avec toute sa famille dans la vallée de la rivière Madison.\n\nDisponibilité France : Canal+, Canal+ Séries, Paramount Plus, Paramount Plus Apple TV channel, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "8.1",
       "links": [
@@ -3195,6 +3169,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:316702",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:331822",
+      "type": "series",
+      "name": "Sunshine Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mb69g84NcQDeUCZi1twkas3XLi3.jpg",
+      "description": "Fraîchement débarquée de New York, Olivia, une ado fonceuse, intègre Valley High, en Californie, où Riley l'influenceuse et Taylor la cavalière bousculent sa rentrée.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/331822"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/331822-sunshine-girls/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:331822",
         "hasScheduledVideos": true
       }
     },
@@ -4632,7 +4632,7 @@
       "id": "tmdb:tv:303272",
       "type": "series",
       "name": "Magic Knight Rayearth",
-      "poster": "https://image.tmdb.org/t/p/w500/5bw8QSid3tOutYxNjXespau07MS.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/mfTYbPbuxZkbJlmh0LpNegjPGw8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg",
       "description": "Hikaru, Umi et Fuu sont de retour pour une nouvelle adaptation de la série culte Magic Knight Rayearth !\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
@@ -7418,7 +7418,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/sqfxKwR0mYva1LJlkMqIMNb2W36.jpg",
       "description": "Alors que la guerre fait rage aux confins du Royaume de Highland, Riliu et son meilleur ami Jowy aspirent à retrouver la quiétude des temps passés. Mais lorsqu’une attaque les sépare et les contraint à traverser le territoire ennemi, ils découvrent que le conflit pourrait être le fruit d’une machination soigneusement orchestrée. Déterminés à faire éclater la vérité, les deux soldats entreprennent…\n\nDisponibilité France : Anime Digital Network Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.7",
+      "imdbRating": "8.2",
       "links": [
         {
           "name": "TMDB",
@@ -7496,7 +7496,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/wpNi39uaat5A1VhaVpdcQlKuMB5.jpg",
       "description": "Fia a toujours rêvé de devenir une grande chevalière, même si elle ne manie pas très bien l'épée. Mais tandis qu'elle est à l'article de la mort, un combat réveille en elle des souvenirs de sa vie antérieure : celle de la sainte légendaire qui avait vaincu le roi des démons. Ses pouvoirs lui reviennent, mais ses anciens ennemis refont également surface.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.7",
       "links": [
         {
           "name": "TMDB",
@@ -8815,32 +8815,6 @@
       }
     },
     {
-      "id": "tmdb:tv:290193",
-      "type": "series",
-      "name": "Comme un rat",
-      "poster": "https://image.tmdb.org/t/p/w500/7J2jPfh45mOyXTiycPpfoiYQAfv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bYtQiIibQzvMeXvLMKVcZ5DlT31.jpg",
-      "description": "Un écrivain reclus découvre à son réveil que son identité a été volée. Il doit alors s'allier avec un usurier impitoyable pour traquer le Rat, l'inconnu qui a saccagé sa vie.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/290193"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/290193-deuljwi/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:290193",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:300267",
       "type": "series",
       "name": "The World's Strongest Rearguard",
@@ -8863,6 +8837,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:300267",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:290193",
+      "type": "series",
+      "name": "Comme un rat",
+      "poster": "https://image.tmdb.org/t/p/w500/7J2jPfh45mOyXTiycPpfoiYQAfv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bYtQiIibQzvMeXvLMKVcZ5DlT31.jpg",
+      "description": "Un écrivain reclus découvre à son réveil que son identité a été volée. Il doit alors s'allier avec un usurier impitoyable pour traquer le Rat, l'inconnu qui a saccagé sa vie.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/290193"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/290193-deuljwi/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:290193",
         "hasScheduledVideos": true
       }
     },
@@ -9201,6 +9201,30 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:287231",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:342270",
+      "type": "series",
+      "name": "데블스플랜 B",
+      "poster": "https://image.tmdb.org/t/p/w500/uKmUjxTaiNSMsIZBsGymWGhYHza.jpg",
+      "description": "Disponibilité France : Netflix.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/342270"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/342270-b/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:342270",
         "hasScheduledVideos": true
       }
     },
@@ -9646,6 +9670,32 @@
       }
     },
     {
+      "id": "tmdb:tv:306567",
+      "type": "series",
+      "name": "Recap",
+      "poster": "https://image.tmdb.org/t/p/w500/5TGqM00DZDIid21m4d8DvaG5Wg2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5GiUyfZqNuXoaLv2HrqRjSQbO64.jpg",
+      "description": "Dans un monde où personne ne se souvient de son passé, Morley, sa femme Eleanor et leur fils adolescent Kingsley dépendent des vidéos récapitulatives qu’ils enregistrent chaque soir pour se remémorer qui ils sont et comment survivre. Lorsque ces messages commencent à révéler des incohérences troublantes, la famille décide de quitter la sécurité de sa ferme isolée pour s’aventurer dans les bois qui l’entourent en quête de réponses.\n\nDisponibilité France : Cine+ OCS Amazon Channel .\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/306567"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/306567-recap/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:306567",
+        "hasScheduledVideos": true
+      }
+    },
+    {
       "id": "tmdb:tv:312493",
       "type": "series",
       "name": "Viral Hit",
@@ -10036,6 +10086,31 @@
       }
     },
     {
+      "id": "tmdb:tv:300923",
+      "type": "series",
+      "name": "Nourrices",
+      "poster": "https://image.tmdb.org/t/p/w500/vE9ZOCi4EHk4oihqaCa225N1AvG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bIZOuY10NVRM08Zr4CoKxm9EdcB.jpg",
+      "description": "Paris, 1889. Pour offrir un avenir meilleur à son bébé, Rose quitte son Morvan natal et devient nourrice au service d’une grande famille bourgeoise. Mais derrière l’élégance des salons, elle découvre une ville aussi fascinante que dangereuse. Lorsqu’une collègue disparaît sans laisser de trace, Rose se retrouve entraînée malgré elle dans un monde de secrets et de menaces, où chaque pas peut la faire basculer. Pour survivre, elle s’allie à Odette, une sage-femme audacieuse prête à braver les interdits. Ensemble, dans une atmosphère de plus en plus oppressante, elles devront affronter les puissants de la capitale… avant que le piège ne se referme sur elles.\n\nDisponibilité France : France TV Amazon Channel, Molotov TV, SFR Play.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/300923"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/300923-nourrices/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:300923",
+        "hasScheduledVideos": true
+      }
+    },
+    {
       "id": "tmdb:tv:286360",
       "type": "series",
       "name": "Le Garçon du dernier rang",
@@ -10292,32 +10367,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:269161",
-        "hasScheduledVideos": true
-      }
-    },
-    {
-      "id": "tmdb:tv:292533",
-      "type": "series",
-      "name": "Fúria",
-      "poster": "https://image.tmdb.org/t/p/w500/yF0bOKQ36UZJFsqxof47Q12GJw2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kZ77s94jLBliHXDXXPegi6ZbbtN.jpg",
-      "description": "Un homme amnésique trouve refuge auprès d'un coach de MMA et monte sur le ring, tiraillé entre l'espoir d'un nouvel avenir et un passé dangereux qui ne cesse de le rattraper.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/292533"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/292533-furia/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:292533",
         "hasScheduledVideos": true
       }
     },
@@ -10612,7 +10661,7 @@
       "type": "series",
       "name": "Traqués",
       "poster": "https://image.tmdb.org/t/p/w500/joypYnl91D4H75Y265PbHZuYdbu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oSQBBqpXfPG6iEijYpPHrAzlkcc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oitb5QFxxhjYzb0KK4zoooO0LSX.jpg",
       "description": "Franck et ses amis passent leurs weekends à chasser ensemble. Ils se retrouvent un jour face à un groupe de chasseurs qui les prend pour cible sans raisons apparentes. L’un d’entre eux est touché. Franck et ses amis répliquent puis réussissent à s’échapper de justesse. Ils décident de garder l'incident secret, et Franck tente de reprendre une vie normale aux côtés de sa femme Krystel. Mais très vite, le groupe se sent observé, et pire, traqué par ces hommes qui semblent prêts à tout pour se venger...\n\nDisponibilité France : Apple TV.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "7.6",
@@ -10708,6 +10757,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:309798",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:292533",
+      "type": "series",
+      "name": "Fúria",
+      "poster": "https://image.tmdb.org/t/p/w500/yF0bOKQ36UZJFsqxof47Q12GJw2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kZ77s94jLBliHXDXXPegi6ZbbtN.jpg",
+      "description": "Un homme amnésique trouve refuge auprès d'un coach de MMA et monte sur le ring, tiraillé entre l'espoir d'un nouvel avenir et un passé dangereux qui ne cesse de le rattraper.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/292533"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/292533-furia/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:292533",
         "hasScheduledVideos": true
       }
     },
@@ -11075,32 +11150,6 @@
       }
     },
     {
-      "id": "tmdb:tv:331796",
-      "type": "series",
-      "name": "Maman a toujours raison ?",
-      "poster": "https://image.tmdb.org/t/p/w500/ohJueiAc8cpxwYAY3njS5NCiMu5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/NlcTfpNZbjTE1mHWwsw6f6GIa.jpg",
-      "description": "Dans ce nouveau format de téléréalité, neuf mères parient en secret sur les choix que feront leurs enfants adultes, mettant ainsi à l'épreuve leurs liens familiaux.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/331796"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/331796-sua-mae-te-conhece/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:331796",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:204137",
       "type": "series",
       "name": "The Doomies",
@@ -11123,6 +11172,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:204137",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:331796",
+      "type": "series",
+      "name": "Maman a toujours raison ?",
+      "poster": "https://image.tmdb.org/t/p/w500/ohJueiAc8cpxwYAY3njS5NCiMu5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/NlcTfpNZbjTE1mHWwsw6f6GIa.jpg",
+      "description": "Dans ce nouveau format de téléréalité, neuf mères parient en secret sur les choix que feront leurs enfants adultes, mettant ainsi à l'épreuve leurs liens familiaux.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/331796"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/331796-sua-mae-te-conhece/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:331796",
         "hasScheduledVideos": true
       }
     },
@@ -11887,7 +11962,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/wzbO83x1CJqhoKYciDNa3aC37qT.jpg",
       "description": "Un échange de maisons de rêve entre la Sicile et Stockholm tourne mal quand deux couples fortunés sont soudain prêts à tout pour se protéger. Et pour protéger leurs secrets.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "4.9",
+      "imdbRating": "5",
       "links": [
         {
           "name": "TMDB",
@@ -12582,32 +12657,6 @@
       }
     },
     {
-      "id": "tmdb:tv:322427",
-      "type": "series",
-      "name": "The American Experiment : Une nation à l'épreuve du temps",
-      "poster": "https://image.tmdb.org/t/p/w500/tBLJ7Te2NqXQyGCpR4MSqtfsP10.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fFIWAFUj8TlKafcPUSJlX75dQcM.jpg",
-      "description": "La vie. La liberté. La poursuite du bonheur. Cette série documentaire ambitieuse retrace comment les idéaux des pères fondateurs des États-Unis ont donné naissance à une nation.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/322427"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/322427-the-american-experiment/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:322427",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:299255",
       "type": "series",
       "name": "Surveillant !",
@@ -12786,6 +12835,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:327814",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:322427",
+      "type": "series",
+      "name": "The American Experiment : Une nation à l'épreuve du temps",
+      "poster": "https://image.tmdb.org/t/p/w500/tBLJ7Te2NqXQyGCpR4MSqtfsP10.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fFIWAFUj8TlKafcPUSJlX75dQcM.jpg",
+      "description": "La vie. La liberté. La poursuite du bonheur. Cette série documentaire ambitieuse retrace comment les idéaux des pères fondateurs des États-Unis ont donné naissance à une nation.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/322427"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/322427-the-american-experiment/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:322427",
         "hasScheduledVideos": true
       }
     },

@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1393929",
+    "type": "movie",
+    "name": "Hallowarrior",
+    "poster": "https://image.tmdb.org/t/p/w500/kwbCAGU3yV06GLq9FZd6MVltWGo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AhDipoeCX5rGckm4r7nLHR46VVZ.jpg",
+    "description": "Disponibilité Canada : AMC+, Shudder, Shudder Amazon Channel, Shudder Apple TV channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "6",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1393929"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1393929-hallowarrior/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1393929",
+      "hasScheduledVideos": false
+    }
+  }
+}

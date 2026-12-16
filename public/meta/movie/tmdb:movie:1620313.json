@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1620313",
+    "type": "movie",
+    "name": "黒牢城",
+    "poster": "https://image.tmdb.org/t/p/w500/zfENg5RmiKjIMJmohNrbXe8PHSA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dk1EJbIBFKByf1ZyoAIm0GNRnl4.jpg",
+    "description": "Disponibilité Canada : Criterion Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "7.5",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1620313"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1620313-hei-lao-cheng/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1620313",
+      "hasScheduledVideos": false
+    }
+  }
+}
