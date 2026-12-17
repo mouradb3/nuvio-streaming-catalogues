@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1538718",
+    "type": "movie",
+    "name": "La création de Disneyland",
+    "poster": "https://image.tmdb.org/t/p/w500/oAFLpglVnIGwawb9ErmqhF0g2Dr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lUUzdpdlQiYno9rFrQ4EJOACQy5.jpg",
+    "description": "Des images d'archives rares révèlent les efforts et la passion qui ont donné vie à Disneyland.\n\nDisponibilité France : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "7.1",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1538718"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1538718-disneyland-handcrafted/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1538718",
+      "hasScheduledVideos": false
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1771940",
+    "type": "movie",
+    "name": "Yes, Christmas",
+    "poster": "https://image.tmdb.org/t/p/w500/jTtz6NpakVptYIiQmZcSy5EkeB1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ayx2bMPhbsUs6dh4rzeSenOA6Pw.jpg",
+    "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1771940"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1771940-yes-christmas/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1771940",
+      "hasScheduledVideos": false
+    }
+  }
+}

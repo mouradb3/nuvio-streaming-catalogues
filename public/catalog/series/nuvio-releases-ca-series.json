@@ -759,7 +759,7 @@
       "type": "series",
       "name": "Paskong Pinoy",
       "poster": "https://image.tmdb.org/t/p/w500/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ywHXePiLGUXcUgRDHxiHaaXQLDN.jpg",
       "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "7.5",
@@ -814,7 +814,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
       "description": "Cora, une fugitive devenue Blade Runner, s'associe à Olwen, un réplicant mourant, pour traquer un fugitif dans un Los Angeles renaissant. Ensemble, ils découvrent une vérité menaçant de détruire leur ville fragile.\n\nDisponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.4",
+      "imdbRating": "6.5",
       "links": [
         {
           "name": "TMDB",
@@ -1534,32 +1534,6 @@
       }
     },
     {
-      "id": "tmdb:tv:328010",
-      "type": "series",
-      "name": "デモンズ・クレスト",
-      "poster": "https://image.tmdb.org/t/p/w500/kimx6VeIKhNQH0sqyT2OXfWUO07.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
-      "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/328010"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/328010-demonzu-kuresuto/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:328010",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:297491",
       "type": "series",
       "name": "Palacio",
@@ -1582,6 +1556,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:297491",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:328010",
+      "type": "series",
+      "name": "デモンズ・クレスト",
+      "poster": "https://image.tmdb.org/t/p/w500/kimx6VeIKhNQH0sqyT2OXfWUO07.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
+      "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/328010"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/328010-demonzu-kuresuto/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:328010",
         "hasScheduledVideos": true
       }
     },
@@ -1638,32 +1638,6 @@
       }
     },
     {
-      "id": "tmdb:tv:258989",
-      "type": "series",
-      "name": "Le plus grand",
-      "poster": "https://image.tmdb.org/t/p/w500/unuy4VgPhpKX3CRrGLUIs23W7Ns.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/baMHKUmvzRFp34hZ21TYPLw2HG4.jpg",
-      "description": "Tout juste médaillé d'or aux Jeux olympiques de 1960, le boxeur Muhammad Ali (alors connu sous le nom de Cassius Clay) vise le titre des poids lourds. Confronté à une renommée soudaine, au doute de soi, à des conflits familiaux et à une Amérique en pleine effervescence, ce prodige découvre que son plus grand adversaire se trouve dans une société qui n'est pas prête à le voir devenir lui-même.\n\nDisponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/258989"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/258989-the-greatest/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:258989",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:252886",
       "type": "series",
       "name": "Scarlet Heart Ullavee ปาฏิหาริย์ข้ามกาลเวลา",
@@ -1686,6 +1660,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:252886",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:258989",
+      "type": "series",
+      "name": "Le plus grand",
+      "poster": "https://image.tmdb.org/t/p/w500/unuy4VgPhpKX3CRrGLUIs23W7Ns.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/baMHKUmvzRFp34hZ21TYPLw2HG4.jpg",
+      "description": "Tout juste médaillé d'or aux Jeux olympiques de 1960, le boxeur Muhammad Ali (alors connu sous le nom de Cassius Clay) vise le titre des poids lourds. Confronté à une renommée soudaine, au doute de soi, à des conflits familiaux et à une Amérique en pleine effervescence, ce prodige découvre que son plus grand adversaire se trouve dans une société qui n'est pas prête à le voir devenir lui-même.\n\nDisponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/258989"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/258989-the-greatest/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:258989",
         "hasScheduledVideos": true
       }
     },
@@ -2009,7 +2009,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/tXSbEP4vGLOBpJtFg2Vsmm6aStx.jpg",
       "description": "Disponibilité Canada : Rakuten Viki.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7",
+      "imdbRating": "7.4",
       "links": [
         {
           "name": "TMDB",
@@ -2937,32 +2937,6 @@
       }
     },
     {
-      "id": "tmdb:tv:284833",
-      "type": "series",
-      "name": "Avatar: Seven Havens",
-      "poster": "https://image.tmdb.org/t/p/w500/yfUFI7fIDcdA01Ej5Rwfv2OEH8O.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
-      "description": "Disponibilité Canada : Paramount Plus, Paramount Plus Apple TV channel, Paramount Plus Basic with Ads, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/284833"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/284833-avatar-seven-havens/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:284833",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:293610",
       "type": "series",
       "name": "닥터X: 하얀 마피아의 시대",
@@ -2985,6 +2959,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:293610",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:284833",
+      "type": "series",
+      "name": "Avatar: Seven Havens",
+      "poster": "https://image.tmdb.org/t/p/w500/yfUFI7fIDcdA01Ej5Rwfv2OEH8O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
+      "description": "Disponibilité Canada : Paramount Plus, Paramount Plus Apple TV channel, Paramount Plus Basic with Ads, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/284833"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/284833-avatar-seven-havens/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:284833",
         "hasScheduledVideos": true
       }
     },
@@ -3126,7 +3126,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/cn0feYcDvVzVjUDoXa1O8sRgzz.jpg",
       "description": "Lorsqu'une mystérieuse créature marine terrorise une petite ville de Terre-Neuve, un pêcheur endurci et sa famille luttent pour protéger leur communauté tissée serré.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "7",
       "links": [
         {
           "name": "TMDB",
@@ -3412,7 +3412,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
       "description": "Disponibilité Canada : Paramount Plus, Paramount Plus Apple TV channel, Paramount Plus Basic with Ads, Paramount Plus Premium, Paramount+ Amazon Channel, StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.3",
+      "imdbRating": "6.4",
       "links": [
         {
           "name": "TMDB",
@@ -3587,32 +3587,6 @@
       }
     },
     {
-      "id": "tmdb:tv:316694",
-      "type": "series",
-      "name": "転生ゴブリンだけど質問ある？",
-      "poster": "https://image.tmdb.org/t/p/w500/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
-      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.1",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/316694"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/316694-zhuan-sheng-goburindakedo-zhi-wen-aru/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:316694",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:305313",
       "type": "series",
       "name": "ロメリア戦記",
@@ -3639,28 +3613,28 @@
       }
     },
     {
-      "id": "tmdb:tv:329096",
+      "id": "tmdb:tv:316694",
       "type": "series",
-      "name": "彼方から",
-      "poster": "https://image.tmdb.org/t/p/w500/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg",
+      "name": "転生ゴブリンだけど質問ある？",
+      "poster": "https://image.tmdb.org/t/p/w500/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
       "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "9.1",
       "links": [
         {
           "name": "TMDB",
           "category": "source",
-          "url": "https://www.themoviedb.org/tv/329096"
+          "url": "https://www.themoviedb.org/tv/316694"
         },
         {
           "name": "JustWatch",
           "category": "watch",
-          "url": "https://www.themoviedb.org/tv/329096-bi-fang-kara/watch?locale=CA"
+          "url": "https://www.themoviedb.org/tv/316694-zhuan-sheng-goburindakedo-zhi-wen-aru/watch?locale=CA"
         }
       ],
       "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:329096",
+        "defaultVideoId": "tmdb:tv:316694",
         "hasScheduledVideos": true
       }
     },
@@ -3687,6 +3661,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:307106",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:329096",
+      "type": "series",
+      "name": "彼方から",
+      "poster": "https://image.tmdb.org/t/p/w500/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg",
+      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/329096"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/329096-bi-fang-kara/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:329096",
         "hasScheduledVideos": true
       }
     },
@@ -3769,32 +3769,6 @@
       }
     },
     {
-      "id": "tmdb:tv:231801",
-      "type": "series",
-      "name": "GET JIRO",
-      "poster": "https://image.tmdb.org/t/p/w500/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
-      "description": "Disponibilité Canada : StackTV Amazon Channel, Viveo Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/231801"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/231801-get-jiro/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:231801",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:283692",
       "type": "series",
       "name": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
@@ -3817,6 +3791,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:283692",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:231801",
+      "type": "series",
+      "name": "GET JIRO",
+      "poster": "https://image.tmdb.org/t/p/w500/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
+      "description": "Disponibilité Canada : StackTV Amazon Channel, Viveo Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/231801"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/231801-get-jiro/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:231801",
         "hasScheduledVideos": true
       }
     },
@@ -3873,32 +3873,6 @@
       }
     },
     {
-      "id": "tmdb:tv:285899",
-      "type": "series",
-      "name": "転生した大聖女は、聖女であることをひた隠す",
-      "poster": "https://image.tmdb.org/t/p/w500/4WfTtcDLBycYQzryGYwZRpyxBvZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wpNi39uaat5A1VhaVpdcQlKuMB5.jpg",
-      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/285899"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/285899-zhuan-sheng-shita-da-sheng-nu-ha-sheng-nu-dearukotoohita-yin-su/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:285899",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:301139",
       "type": "series",
       "name": "#ゾンビさがしてます",
@@ -3921,6 +3895,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:301139",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:285899",
+      "type": "series",
+      "name": "転生した大聖女は、聖女であることをひた隠す",
+      "poster": "https://image.tmdb.org/t/p/w500/4WfTtcDLBycYQzryGYwZRpyxBvZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wpNi39uaat5A1VhaVpdcQlKuMB5.jpg",
+      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/285899"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/285899-zhuan-sheng-shita-da-sheng-nu-ha-sheng-nu-dearukotoohita-yin-su/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:285899",
         "hasScheduledVideos": true
       }
     },
@@ -4809,32 +4809,6 @@
       }
     },
     {
-      "id": "tmdb:tv:295263",
-      "type": "series",
-      "name": "ที่รักสารวัตรเธียร์",
-      "poster": "https://image.tmdb.org/t/p/w500/AaHbTMnO7XpNNLNMPBc5KAOaoOg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/obYKFv7HONlwNJPT6dt8CWx5Y7R.jpg",
-      "description": "Disponibilité Canada : Tencent Video.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/295263"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/295263-thiraksarwatrethiyr/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:295263",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:314939",
       "type": "series",
       "name": "너 말고 다른 연애",
@@ -4857,6 +4831,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:314939",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:295263",
+      "type": "series",
+      "name": "ที่รักสารวัตรเธียร์",
+      "poster": "https://image.tmdb.org/t/p/w500/AaHbTMnO7XpNNLNMPBc5KAOaoOg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/obYKFv7HONlwNJPT6dt8CWx5Y7R.jpg",
+      "description": "Disponibilité Canada : Tencent Video.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/295263"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/295263-thiraksarwatrethiyr/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:295263",
         "hasScheduledVideos": true
       }
     },
@@ -5541,7 +5541,7 @@
       "type": "series",
       "name": "Sterling Point",
       "poster": "https://image.tmdb.org/t/p/w500/mhqEXKwIv5wIlG1eih5OQB25vi8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4qh7f5Rbg1wXUIeRNR0PdEaIvhu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hefI7YLI8SrMaXx5Omssoq3Sh3Z.jpg",
       "description": "Après avoir appris qu'elle avait hérité d'une île isolée au Canada de la part d'un grand-père dont elle était éloignée et qu'elle n'avait jamais eu le droit de rencontrer, Annie Jacobson, âgée de 17 ans, décide de mener l'enquête. Elle découvre alors un monde entier de secrets enfouis et une histoire familiale complexe qu'elle n'était pas censée dévoiler.\n\nDisponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "8",
@@ -6291,32 +6291,6 @@
       }
     },
     {
-      "id": "tmdb:tv:286709",
-      "type": "series",
-      "name": "The Westies",
-      "poster": "https://image.tmdb.org/t/p/w500/6nNxw6SsbEtSpktVEGdoYDqPH7C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tT2MwxaST3Fx1Dg4u9v82sDrIu.jpg",
-      "description": "Disponibilité Canada : Paramount Plus, Paramount Plus Apple TV channel, Paramount Plus Basic with Ads, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/286709"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/286709-the-westies/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:286709",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:312266",
       "type": "series",
       "name": "花織さんは転生しても喧嘩がしたい",
@@ -6339,6 +6313,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:312266",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:286709",
+      "type": "series",
+      "name": "The Westies",
+      "poster": "https://image.tmdb.org/t/p/w500/6nNxw6SsbEtSpktVEGdoYDqPH7C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tT2MwxaST3Fx1Dg4u9v82sDrIu.jpg",
+      "description": "Disponibilité Canada : Paramount Plus, Paramount Plus Apple TV channel, Paramount Plus Basic with Ads, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/286709"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/286709-the-westies/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:286709",
         "hasScheduledVideos": true
       }
     },
@@ -6733,32 +6733,6 @@
       }
     },
     {
-      "id": "tmdb:tv:320406",
-      "type": "series",
-      "name": "가족관계증명서",
-      "poster": "https://image.tmdb.org/t/p/w500/qVK5lrPrRswoe542XEnufx8BH2j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xBFkSHJAco6XCwYZ3YRZc81pn22.jpg",
-      "description": "Disponibilité Canada : Rakuten Viki.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "10",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/320406"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/320406-gajoggwangyejeungmyeongseo/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:320406",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:309974",
       "type": "series",
       "name": "透明な夜に駆ける君と、目に見えない恋をした。",
@@ -6781,6 +6755,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:309974",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:320406",
+      "type": "series",
+      "name": "가족관계증명서",
+      "poster": "https://image.tmdb.org/t/p/w500/qVK5lrPrRswoe542XEnufx8BH2j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xBFkSHJAco6XCwYZ3YRZc81pn22.jpg",
+      "description": "Disponibilité Canada : Rakuten Viki.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "10",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/320406"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/320406-gajoggwangyejeungmyeongseo/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:320406",
         "hasScheduledVideos": true
       }
     },
@@ -7019,32 +7019,6 @@
       }
     },
     {
-      "id": "tmdb:tv:308403",
-      "type": "series",
-      "name": "鉄鍋のジャン！",
-      "poster": "https://image.tmdb.org/t/p/w500/du37GaThbc824q4wjfdSRtjEuJA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/egAGdTC9aR8YJG4dU1OTPf950UP.jpg",
-      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/308403"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/308403-zhi-guo-nojiyan/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:308403",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:287075",
       "type": "series",
       "name": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
@@ -7067,6 +7041,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:287075",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:308403",
+      "type": "series",
+      "name": "鉄鍋のジャン！",
+      "poster": "https://image.tmdb.org/t/p/w500/du37GaThbc824q4wjfdSRtjEuJA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/egAGdTC9aR8YJG4dU1OTPf950UP.jpg",
+      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/308403"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/308403-zhi-guo-nojiyan/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:308403",
         "hasScheduledVideos": true
       }
     },
@@ -7104,7 +7104,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/93G5xLkTan3fdkUzQVvCcf8IAMx.jpg",
       "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "imdbRating": "6.4",
       "links": [
         {
           "name": "TMDB",
@@ -8292,32 +8292,6 @@
       }
     },
     {
-      "id": "tmdb:tv:315702",
-      "type": "series",
-      "name": "ミッドナイトタクシー",
-      "poster": "https://image.tmdb.org/t/p/w500/3hGPd0j6w2VK1DdUo0LM2QM3OwW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1p6sUtA9JGdYVTDBPDJzODKeEmc.jpg",
-      "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/315702"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/315702-mitdonaitotakushi/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:315702",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:287009",
       "type": "series",
       "name": "닥터 섬보이",
@@ -8340,6 +8314,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:287009",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:315702",
+      "type": "series",
+      "name": "ミッドナイトタクシー",
+      "poster": "https://image.tmdb.org/t/p/w500/3hGPd0j6w2VK1DdUo0LM2QM3OwW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1p6sUtA9JGdYVTDBPDJzODKeEmc.jpg",
+      "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/315702"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/315702-mitdonaitotakushi/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:315702",
         "hasScheduledVideos": true
       }
     },
@@ -8611,7 +8611,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/iftYIh1OjJb99EOTHIrDcx59zWb.jpg",
       "description": "Dans une communauté de retraités aux apparences idylliques, une bande de héros improbables doit empêcher une menace surnaturelle de voler le peu de temps qui leur reste.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "links": [
         {
           "name": "TMDB",
@@ -8843,7 +8843,7 @@
       "name": "Regular Show: The Lost Tapes",
       "poster": "https://image.tmdb.org/t/p/w500/gZuwOtqQRPvLOhLV21qfaC3tIxS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
-      "description": "Disponibilité Canada : fuboTV, StackTV Amazon Channel, TELETOON+ Amazon Channel, Viveo Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "description": "Disponibilité Canada : StackTV Amazon Channel, TELETOON+ Amazon Channel, Viveo Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "9.6",
       "links": [
@@ -8947,7 +8947,7 @@
       "name": "M.I.A.",
       "poster": "https://image.tmdb.org/t/p/w500/9EJOS3Px9ASawruHCKVeYGlAsol.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wqjhAWmqHrIIn4PdchGCuEgPksw.jpg",
-      "description": "Disponibilité Canada : Club Illico, fuboTV, StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "description": "Disponibilité Canada : Club Illico, StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "8.3",
       "links": [
@@ -9072,32 +9072,6 @@
       }
     },
     {
-      "id": "tmdb:tv:311858",
-      "type": "series",
-      "name": "Prisoner",
-      "poster": "https://image.tmdb.org/t/p/w500/ihsjLndu3FrhDFGjdYY0bbhuD9R.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uozEhY3g882QqgNg5AjR2cXAVRC.jpg",
-      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.9",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/311858"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/311858-prisoner/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:311858",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:223386",
       "type": "series",
       "name": "L'homme en feu",
@@ -9120,6 +9094,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:223386",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:311858",
+      "type": "series",
+      "name": "Prisoner",
+      "poster": "https://image.tmdb.org/t/p/w500/ihsjLndu3FrhDFGjdYY0bbhuD9R.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uozEhY3g882QqgNg5AjR2cXAVRC.jpg",
+      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/311858"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/311858-prisoner/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:311858",
         "hasScheduledVideos": true
       }
     },
@@ -9365,7 +9365,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/5BzfcAW5ZI2m7QypeJBbYNjBuR0.jpg",
       "description": "Une appli étrange promet d'exaucer des souhaits... puis lance un compte à rebours vers la mort. Lorsqu'un groupe d'ados est ciblé, il doit briser la chaîne mortelle pour survivre.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "8",
+      "imdbRating": "7.9",
       "links": [
         {
           "name": "TMDB",
@@ -9826,32 +9826,6 @@
       }
     },
     {
-      "id": "tmdb:tv:295357",
-      "type": "series",
-      "name": "北斗の拳 -FIST OF THE NORTH STAR-",
-      "poster": "https://image.tmdb.org/t/p/w500/fATbOEh4CYUm2i7gSD7kZx7cjfL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mVH9xKyA0ETdejTrCLKQI0mGJay.jpg",
-      "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/295357"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/295357-fist-of-the-north-star/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:295357",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:283905",
       "type": "series",
       "name": "上伊那ぼたん、酔へる姿は百合の花",
@@ -9874,6 +9848,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:283905",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:295357",
+      "type": "series",
+      "name": "北斗の拳 -FIST OF THE NORTH STAR-",
+      "poster": "https://image.tmdb.org/t/p/w500/fATbOEh4CYUm2i7gSD7kZx7cjfL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mVH9xKyA0ETdejTrCLKQI0mGJay.jpg",
+      "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/295357"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/295357-fist-of-the-north-star/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:295357",
         "hasScheduledVideos": true
       }
     },
@@ -9930,32 +9930,6 @@
       }
     },
     {
-      "id": "tmdb:tv:306121",
-      "type": "series",
-      "name": "神の雫",
-      "poster": "https://image.tmdb.org/t/p/w500/eJngpqzGzppVkR5XoM9uuPFOukn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dWhXUMlQuSoASikDLbUfKyPtGeB.jpg",
-      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/306121"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/306121-shen-no-na/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:306121",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:291403",
       "type": "series",
       "name": "淡島百景",
@@ -9978,6 +9952,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:291403",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:306121",
+      "type": "series",
+      "name": "神の雫",
+      "poster": "https://image.tmdb.org/t/p/w500/eJngpqzGzppVkR5XoM9uuPFOukn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dWhXUMlQuSoASikDLbUfKyPtGeB.jpg",
+      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/306121"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/306121-shen-no-na/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:306121",
         "hasScheduledVideos": true
       }
     },
@@ -10112,6 +10112,32 @@
       }
     },
     {
+      "id": "tmdb:tv:306790",
+      "type": "series",
+      "name": "ただいま、おじゃまされます！",
+      "poster": "https://image.tmdb.org/t/p/w500/ipc7ChnTAVAQWJm01UJFq3sjiOL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ytpYtFoZ7nZGvNHySLYufTFpZB9.jpg",
+      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/306790"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/306790-tadaima-ojiyamasaremasu/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:306790",
+        "hasScheduledVideos": true
+      }
+    },
+    {
       "id": "tmdb:tv:278894",
       "type": "series",
       "name": "冰湖重生",
@@ -10145,7 +10171,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/7837uc8fhaREbOVnqIwXrFu335o.jpg",
       "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.7",
+      "imdbRating": "7.8",
       "links": [
         {
           "name": "TMDB",
@@ -10160,58 +10186,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:309163",
-        "hasScheduledVideos": true
-      }
-    },
-    {
-      "id": "tmdb:tv:306790",
-      "type": "series",
-      "name": "ただいま、おじゃまされます！",
-      "poster": "https://image.tmdb.org/t/p/w500/ipc7ChnTAVAQWJm01UJFq3sjiOL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ytpYtFoZ7nZGvNHySLYufTFpZB9.jpg",
-      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/306790"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/306790-tadaima-ojiyamasaremasu/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:306790",
-        "hasScheduledVideos": true
-      }
-    },
-    {
-      "id": "tmdb:tv:312522",
-      "type": "series",
-      "name": "女神『異世界転生何になりたいですか』俺『勇者の肋骨で』",
-      "poster": "https://image.tmdb.org/t/p/w500/zXGD7HbBtqdTpfSbi5Dq2Qo6tCN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zheGPQDo6pOM4Dg1sE6GB246Usp.jpg",
-      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/312522"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/312522-nu-shen-yi-shi-jie-zhuan-sheng-he-ninaritaidesuka-an-yong-zhe-no-lei-gu-de/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:312522",
         "hasScheduledVideos": true
       }
     },
@@ -10238,6 +10212,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:305567",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:312522",
+      "type": "series",
+      "name": "女神『異世界転生何になりたいですか』俺『勇者の肋骨で』",
+      "poster": "https://image.tmdb.org/t/p/w500/zXGD7HbBtqdTpfSbi5Dq2Qo6tCN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zheGPQDo6pOM4Dg1sE6GB246Usp.jpg",
+      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/312522"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/312522-nu-shen-yi-shi-jie-zhuan-sheng-he-ninaritaidesuka-an-yong-zhe-no-lei-gu-de/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:312522",
         "hasScheduledVideos": true
       }
     },
@@ -10762,32 +10762,6 @@
       }
     },
     {
-      "id": "tmdb:tv:296232",
-      "type": "series",
-      "name": "スノウボールアース",
-      "poster": "https://image.tmdb.org/t/p/w500/61E9aXjYUGPfrO5CW2cTutu0jX3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5Jhaxj3sBDGB5oLj9snBz2bdqBG.jpg",
-      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel, Disney Plus, Netflix, Netflix Standard with Ads, Rakuten Viki.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/296232"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/296232-sunouboruasu/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:296232",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:303870",
       "type": "series",
       "name": "霧尾ファンクラブ",
@@ -10810,6 +10784,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:303870",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:296232",
+      "type": "series",
+      "name": "スノウボールアース",
+      "poster": "https://image.tmdb.org/t/p/w500/61E9aXjYUGPfrO5CW2cTutu0jX3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5Jhaxj3sBDGB5oLj9snBz2bdqBG.jpg",
+      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel, Disney Plus, Netflix, Netflix Standard with Ads, Rakuten Viki.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/296232"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/296232-sunouboruasu/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:296232",
         "hasScheduledVideos": true
       }
     },
@@ -11152,32 +11152,6 @@
       }
     },
     {
-      "id": "tmdb:tv:292474",
-      "type": "series",
-      "name": "Fuite radioactive",
-      "poster": "https://image.tmdb.org/t/p/w500/h9xizalvWg38e7LVcREMu0X180N.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3v2JfPAr1dP23hGTkG44dRYGri6.jpg",
-      "description": "Des physiciens et des médecins font tout pour vite contenir une catastrophe radiologique et sauver des milliers de vies dans cette série dramatique inspirée d'événements réels.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/292474"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/292474-emergencia-radioativa/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:292474",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:270857",
       "type": "series",
       "name": "隐身的名字",
@@ -11200,6 +11174,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:270857",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:292474",
+      "type": "series",
+      "name": "Fuite radioactive",
+      "poster": "https://image.tmdb.org/t/p/w500/h9xizalvWg38e7LVcREMu0X180N.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3v2JfPAr1dP23hGTkG44dRYGri6.jpg",
+      "description": "Des physiciens et des médecins font tout pour vite contenir une catastrophe radiologique et sauver des milliers de vies dans cette série dramatique inspirée d'événements réels.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/292474"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/292474-emergencia-radioativa/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:292474",
         "hasScheduledVideos": true
       }
     },
@@ -12224,7 +12224,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/lkmGrZXASDPwXyWf4p8GG83dw5N.jpg",
       "description": "Trois amies de longue date entreprennent une quête chaotique pour résoudre le mystère de la mort suspecte de leur copine tout en gardant leur propre secret bien dissimulé.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7",
+      "imdbRating": "7.1",
       "links": [
         {
           "name": "TMDB",
@@ -12560,7 +12560,7 @@
       "name": "Under Salt Marsh",
       "poster": "https://image.tmdb.org/t/p/w500/LKxD2fz5fQCJlOutslb7cyXBwb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eV31zFSUF534xmpBEkHINkmsSnG.jpg",
-      "description": "Disponibilité Canada : fuboTV, StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "6.6",
       "links": [
@@ -13028,7 +13028,7 @@
       "name": "PONIES",
       "poster": "https://image.tmdb.org/t/p/w500/5SFjDV42IMWpZDAcu3fT9LUpFHY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/Ak7AdQpvmZpSe9WYBd5KrgjSsSX.jpg",
-      "description": "En 1977 à Moscou, deux PONIES (personnes sans intérêt, selon le jargon des services de renseignement) travaillent incognito comme secrétaires à l'ambassade américaine. Du moins, jusqu'à ce que leurs maris meurent dans des circonstances mystérieuses en Union soviétique et qu'elles soient propulsées au sein de la CIA. Bea Grant, brillante, surdiplômée et parlant couramment russe, est la fille d'immigrants russes et tente de donner un sens à une vie qui a pris un tournant inattendu. Twila Hasbeck, une jeune femme de province au tempérament de feu, est franche, audacieuse et plus intrépide qu'il n'y paraît. Réunies par le deuil et les circonstances, les deux femmes se lancent à la découverte du vaste complot pour lequel leurs maris ont été assassinés.\n\nDisponibilité Canada : Club Illico, fuboTV, StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "description": "En 1977 à Moscou, deux PONIES (personnes sans intérêt, selon le jargon des services de renseignement) travaillent incognito comme secrétaires à l'ambassade américaine. Du moins, jusqu'à ce que leurs maris meurent dans des circonstances mystérieuses en Union soviétique et qu'elles soient propulsées au sein de la CIA. Bea Grant, brillante, surdiplômée et parlant couramment russe, est la fille d'immigrants russes et tente de donner un sens à une vie qui a pris un tournant inattendu. Twila Hasbeck, une jeune femme de province au tempérament de feu, est franche, audacieuse et plus intrépide qu'il n'y paraît. Réunies par le deuil et les circonstances, les deux femmes se lancent à la découverte du vaste complot pour lequel leurs maris ont été assassinés.\n\nDisponibilité Canada : Club Illico, StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "6.7",
       "links": [
@@ -13205,32 +13205,6 @@
       }
     },
     {
-      "id": "tmdb:tv:284432",
-      "type": "series",
-      "name": "勇者のクズ",
-      "poster": "https://image.tmdb.org/t/p/w500/zUdByBz1zWn4Prgw5nkVmgfFzfI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1hS9huDDGeirdy1Regli71wo9ot.jpg",
-      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/284432"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/284432-yong-zhe-nokuzu/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:284432",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:295483",
       "type": "series",
       "name": "悪役令嬢は隣国の王太子に溺愛される",
@@ -13253,6 +13227,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:295483",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:284432",
+      "type": "series",
+      "name": "勇者のクズ",
+      "poster": "https://image.tmdb.org/t/p/w500/zUdByBz1zWn4Prgw5nkVmgfFzfI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1hS9huDDGeirdy1Regli71wo9ot.jpg",
+      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/284432"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/284432-yong-zhe-nokuzu/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:284432",
         "hasScheduledVideos": true
       }
     },
@@ -13413,32 +13413,6 @@
       }
     },
     {
-      "id": "tmdb:tv:271609",
-      "type": "series",
-      "name": "DARK MOON　-黒の月: 月の祭壇-",
-      "poster": "https://image.tmdb.org/t/p/w500/qgy4z9HsdotSpVUy44ZMUt7J9tL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iKalNKa27eSiNgqGvDn55Q8fNjI.jpg",
-      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/271609"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/271609-dark-moon/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:271609",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:285291",
       "type": "series",
       "name": "転生したらドラゴンの卵だった～最強以外目指さねぇ～",
@@ -13461,6 +13435,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:285291",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:271609",
+      "type": "series",
+      "name": "DARK MOON　-黒の月: 月の祭壇-",
+      "poster": "https://image.tmdb.org/t/p/w500/qgy4z9HsdotSpVUy44ZMUt7J9tL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iKalNKa27eSiNgqGvDn55Q8fNjI.jpg",
+      "description": "Disponibilité Canada : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/271609"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/271609-dark-moon/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:271609",
         "hasScheduledVideos": true
       }
     },
@@ -13750,32 +13750,6 @@
       }
     },
     {
-      "id": "tmdb:tv:255064",
-      "type": "series",
-      "name": "DARWIN'S INCIDENT",
-      "poster": "https://image.tmdb.org/t/p/w500/zoiybpuhbeLlaGQGSoF4z9DY6aR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3pxPbuDzuZaWRdheGptiDTM9jFz.jpg",
-      "description": "Charlie est unique, mi-humain, mi-chimpanzé. Son intellect et ses prouesses physiques sont hors norme. C'est pourquoi l'Alliance de Libération des Animaux, un groupe terroriste, veut le rallier à sa cause. Ils sont prêts à tout pour le recruter. Mais Charlie est déterminé à ne pas se laisser faire pour le bien de ses proches.\n\nDisponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/255064"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/255064-dauin-shi-bian/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:255064",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:294280",
       "type": "series",
       "name": "魔王の娘は優しすぎる!!",
@@ -13798,6 +13772,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:294280",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:255064",
+      "type": "series",
+      "name": "DARWIN'S INCIDENT",
+      "poster": "https://image.tmdb.org/t/p/w500/zoiybpuhbeLlaGQGSoF4z9DY6aR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3pxPbuDzuZaWRdheGptiDTM9jFz.jpg",
+      "description": "Charlie est unique, mi-humain, mi-chimpanzé. Son intellect et ses prouesses physiques sont hors norme. C'est pourquoi l'Alliance de Libération des Animaux, un groupe terroriste, veut le rallier à sa cause. Ils sont prêts à tout pour le recruter. Mais Charlie est déterminé à ne pas se laisser faire pour le bien de ses proches.\n\nDisponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/255064"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/255064-dauin-shi-bian/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:255064",
         "hasScheduledVideos": true
       }
     },
@@ -13980,6 +13980,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:280948",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:310070",
+      "type": "series",
+      "name": "Defying destiny",
+      "poster": "https://image.tmdb.org/t/p/w500/xAlKGOGXx0uaZsNgrCSVUqwQmV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7OJAu7ZdpZ6Lcfz6GM6UYjKcffX.jpg",
+      "description": "Voici l'histoire de María, une dirigeante dont le visage deviendra l'icône de la lutte des classes pour accorder un statut légal aux travailleuses domestiques qui, pendant des années, ont travaillé sans droits du travail dans son pays.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/310070"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/310070-maria-la-caprichosa/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:310070",
         "hasScheduledVideos": true
       }
     },
@@ -14379,7 +14405,7 @@
       "name": "The Copenhagen Test",
       "poster": "https://image.tmdb.org/t/p/w500/8H2rtReyIAjfhOh4bZPr4wXjraH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mRVPTh5JpzvXNtgNXppKROOdrzd.jpg",
-      "description": "Disponibilité Canada : fuboTV, StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2025",
       "imdbRating": "6.5",
       "links": [
