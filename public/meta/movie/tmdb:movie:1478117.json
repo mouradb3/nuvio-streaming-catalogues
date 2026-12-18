@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1478117",
+    "type": "movie",
+    "name": "Pickleball Pete",
+    "poster": "https://image.tmdb.org/t/p/w500/sB61RzPSbRMfcvQmGbP4TsQFAgJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/t8qZvNsmSKl26FrC1UmJRMHCqU4.jpg",
+    "description": "Disponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "6",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1478117"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1478117-pickleball-pete/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1478117",
+      "hasScheduledVideos": false
+    }
+  }
+}

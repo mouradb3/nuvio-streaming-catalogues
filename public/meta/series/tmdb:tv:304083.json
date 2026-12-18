@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:tv:304083",
+    "type": "series",
+    "name": "此刻的生活",
+    "poster": "https://image.tmdb.org/t/p/w500/fAbq9BIAipy7NrxX6nPJS0zGNbI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
+    "description": "Disponibilité Canada : Tencent Video.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "6.7",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/304083"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/304083-ci-ke-de-sheng-huo/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:304083",
+      "hasScheduledVideos": true
+    }
+  }
+}
