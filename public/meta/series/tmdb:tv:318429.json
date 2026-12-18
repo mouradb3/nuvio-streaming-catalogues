@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:tv:318429",
+    "type": "series",
+    "name": "Henry David Thoreau",
+    "poster": "https://image.tmdb.org/t/p/w500/aiBd2gOcqXTGDFDz4mc5OPjhFEp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/k5xpxo0s6PjJA948JIahv2Zc3AD.jpg",
+    "description": "Disponibilité Canada : PBS Documentaries Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "6.3",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/318429"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/318429-henry-david-thoreau/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:318429",
+      "hasScheduledVideos": true
+    }
+  }
+}
