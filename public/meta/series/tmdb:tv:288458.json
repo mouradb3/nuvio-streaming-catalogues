@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:tv:288458",
+    "type": "series",
+    "name": "Ben-Hur: A Série",
+    "poster": "https://image.tmdb.org/t/p/w500/kZtYlwXBbTYuC177PeAQXKOyCBz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5iqx0X7zqi6zbF6J4xfacfNZmkE.jpg",
+    "description": "Disponibilité France : Univer Video.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "5",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/288458"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/288458-ben-hur-a-serie/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:288458",
+      "hasScheduledVideos": true
+    }
+  }
+}
