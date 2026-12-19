@@ -313,32 +313,6 @@
       }
     },
     {
-      "id": "tmdb:tv:306567",
-      "type": "series",
-      "name": "Recap",
-      "poster": "https://image.tmdb.org/t/p/w500/5TGqM00DZDIid21m4d8DvaG5Wg2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5GiUyfZqNuXoaLv2HrqRjSQbO64.jpg",
-      "description": "Dans un monde où personne ne se souvient de son passé, Morley, sa femme Eleanor et leur fils adolescent Kingsley dépendent des vidéos récapitulatives qu’ils enregistrent chaque soir pour se remémorer qui ils sont et comment survivre. Lorsque ces messages commencent à révéler des incohérences troublantes, la famille décide de quitter la sécurité de sa ferme isolée pour s’aventurer dans les bois qui l’entourent en quête de réponses.\n\nDisponibilité France : Cine+ OCS Amazon Channel .\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/306567"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/306567-recap/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:306567",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:341792",
       "type": "series",
       "name": "L'Elite : Army Rangers",
@@ -361,6 +335,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:341792",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:306567",
+      "type": "series",
+      "name": "Recap",
+      "poster": "https://image.tmdb.org/t/p/w500/5TGqM00DZDIid21m4d8DvaG5Wg2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5GiUyfZqNuXoaLv2HrqRjSQbO64.jpg",
+      "description": "Dans un monde où personne ne se souvient de son passé, Morley, sa femme Eleanor et leur fils adolescent Kingsley dépendent des vidéos récapitulatives qu’ils enregistrent chaque soir pour se remémorer qui ils sont et comment survivre. Lorsque ces messages commencent à révéler des incohérences troublantes, la famille décide de quitter la sécurité de sa ferme isolée pour s’aventurer dans les bois qui l’entourent en quête de réponses.\n\nDisponibilité France : Cine+ OCS Amazon Channel .\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/306567"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/306567-recap/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:306567",
         "hasScheduledVideos": true
       }
     },
@@ -883,32 +883,6 @@
       }
     },
     {
-      "id": "tmdb:tv:338930",
-      "type": "series",
-      "name": "Toujours sur la brèche",
-      "poster": "https://image.tmdb.org/t/p/w500/lGOtqZchpjsJNM0SkUfyUSud4y4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
-      "description": "Une équipe de soignants dévoués jongle entre problèmes personnels, pressions politiques et arrivée d'une recrue imprévisible dans un service d'urgences débordé à Oslo.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/338930"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/338930-legevakta/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:338930",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:302837",
       "type": "series",
       "name": "L'Enlèvement de Toos van der Valk",
@@ -931,6 +905,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:302837",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:338930",
+      "type": "series",
+      "name": "Toujours sur la brèche",
+      "poster": "https://image.tmdb.org/t/p/w500/lGOtqZchpjsJNM0SkUfyUSud4y4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
+      "description": "Une équipe de soignants dévoués jongle entre problèmes personnels, pressions politiques et arrivée d'une recrue imprévisible dans un service d'urgences débordé à Oslo.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/338930"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/338930-legevakta/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:338930",
         "hasScheduledVideos": true
       }
     },
@@ -1143,32 +1143,6 @@
       }
     },
     {
-      "id": "tmdb:tv:340280",
-      "type": "series",
-      "name": "Gordon",
-      "poster": "https://image.tmdb.org/t/p/w500/xZc768ZmCQ4JBDmZzGgoz25Kz9p.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sSTv1oOdqCwS4txvPyqnx9M8qqY.jpg",
-      "description": "Aníbal Gordon passe de petit délinquant à criminel condamné pour meurtre en Argentine dans les années 70. Une série dramatique adaptée du livre de Marcelo Larraquy.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/340280"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/340280-gordon/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:340280",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:332839",
       "type": "series",
       "name": "La loi de la bête",
@@ -1191,6 +1165,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:332839",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:340280",
+      "type": "series",
+      "name": "Gordon",
+      "poster": "https://image.tmdb.org/t/p/w500/xZc768ZmCQ4JBDmZzGgoz25Kz9p.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sSTv1oOdqCwS4txvPyqnx9M8qqY.jpg",
+      "description": "Aníbal Gordon passe de petit délinquant à criminel condamné pour meurtre en Argentine dans les années 70. Une série dramatique adaptée du livre de Marcelo Larraquy.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/340280"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/340280-gordon/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:340280",
         "hasScheduledVideos": true
       }
     },
@@ -3688,32 +3688,6 @@
       }
     },
     {
-      "id": "tmdb:tv:329096",
-      "type": "series",
-      "name": "From far away",
-      "poster": "https://image.tmdb.org/t/p/w500/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg",
-      "description": "Noriko est une lycéenne comme les autres, jusqu’à ce qu’une explosion l’entraîne dans un monde de magie où personne ne parle sa langue. Complètement perdue, Noriko est secourue par Izark, un épéiste mis au ban de la société, déterminé à tuer « l’Éveil » : un personnage prophétisé qui contrôlerait le Démon du Ciel. Alors qu’Izark et Noriko se rapprochent, il se rend compte qu’elle pourrait bien être celle qu’il traque.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/329096"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/329096-bi-fang-kara/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:329096",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:305313",
       "type": "series",
       "name": "Romelia War Chronicle",
@@ -3736,6 +3710,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:305313",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:329096",
+      "type": "series",
+      "name": "From far away",
+      "poster": "https://image.tmdb.org/t/p/w500/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg",
+      "description": "Noriko est une lycéenne comme les autres, jusqu’à ce qu’une explosion l’entraîne dans un monde de magie où personne ne parle sa langue. Complètement perdue, Noriko est secourue par Izark, un épéiste mis au ban de la société, déterminé à tuer « l’Éveil » : un personnage prophétisé qui contrôlerait le Démon du Ciel. Alors qu’Izark et Noriko se rapprochent, il se rend compte qu’elle pourrait bien être celle qu’il traque.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/329096"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/329096-bi-fang-kara/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:329096",
         "hasScheduledVideos": true
       }
     },
@@ -3844,32 +3844,6 @@
       }
     },
     {
-      "id": "tmdb:tv:333622",
-      "type": "series",
-      "name": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
-      "poster": "https://image.tmdb.org/t/p/w500/3IxYsKJGSlxy6GDnFBIx7UJc5nP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4ncuq4Qo0NrSZBnxM3PABeROyVT.jpg",
-      "description": "Lent fait partie du groupe « Skypiercers ». Grâce à son don unique, il peut prêter une importante quantité de magie à ses partenaires. Cependant, il est viré du jour au lendemain du groupe par ses compagnons, tous devenus puissants grâce à son talent, ne le jugeant désormais plus utile au groupe.\n\nFurieux, Lent est bien décidé à récupérer jusqu'à la dernière goutte de magie qu'il a prêté à ses anciens compagnons, avec les intérêts, grâce au pouvoir caché de son don.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/333622"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/333622-dai-shita-mo-li-ha-ribo-fan-i-de-qiang-zhi-zheng-shou/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:333622",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:283692",
       "type": "series",
       "name": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
@@ -3944,6 +3918,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:330505",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:333622",
+      "type": "series",
+      "name": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
+      "poster": "https://image.tmdb.org/t/p/w500/3IxYsKJGSlxy6GDnFBIx7UJc5nP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4ncuq4Qo0NrSZBnxM3PABeROyVT.jpg",
+      "description": "Lent fait partie du groupe « Skypiercers ». Grâce à son don unique, il peut prêter une importante quantité de magie à ses partenaires. Cependant, il est viré du jour au lendemain du groupe par ses compagnons, tous devenus puissants grâce à son talent, ne le jugeant désormais plus utile au groupe.\n\nFurieux, Lent est bien décidé à récupérer jusqu'à la dernière goutte de magie qu'il a prêté à ses anciens compagnons, avec les intérêts, grâce au pouvoir caché de son don.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/333622"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/333622-dai-shita-mo-li-ha-ribo-fan-i-de-qiang-zhi-zheng-shou/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:333622",
         "hasScheduledVideos": true
       }
     },
@@ -6704,32 +6704,6 @@
       }
     },
     {
-      "id": "tmdb:tv:255358",
-      "type": "series",
-      "name": "THE GHOST IN THE SHELL",
-      "poster": "https://image.tmdb.org/t/p/w500/n0YA8GrukYlUnskWZzDjGIh24BY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2aZc3aNtycEDYkYbcuu6Q2QQ9bD.jpg",
-      "description": "2029, un Japon du futur proche. Le cyborg Motoko Kusanagi envisage une unité de lutte contre les menaces émergentes. Daisuke Aramaki recrute son équipe et forme la Section 9 de la Sécurité publique, alias l'« Unité spéciale ». Un complot se dessine et un hacker émerge : le « Marionnettiste ». Que réserve l'avenir à Kusanagi ? Que veut ce hacker ? Une nouvelle ère d'action cyberpunk commence !\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/255358"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/255358-the-ghost-in-the-shell/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:255358",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:117120",
       "type": "series",
       "name": "Young Ladies Don't Play Fighting Games",
@@ -6752,6 +6726,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:117120",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:255358",
+      "type": "series",
+      "name": "THE GHOST IN THE SHELL",
+      "poster": "https://image.tmdb.org/t/p/w500/n0YA8GrukYlUnskWZzDjGIh24BY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2aZc3aNtycEDYkYbcuu6Q2QQ9bD.jpg",
+      "description": "2029, un Japon du futur proche. Le cyborg Motoko Kusanagi envisage une unité de lutte contre les menaces émergentes. Daisuke Aramaki recrute son équipe et forme la Section 9 de la Sécurité publique, alias l'« Unité spéciale ». Un complot se dessine et un hacker émerge : le « Marionnettiste ». Que réserve l'avenir à Kusanagi ? Que veut ce hacker ? Une nouvelle ère d'action cyberpunk commence !\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/255358"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/255358-the-ghost-in-the-shell/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:255358",
         "hasScheduledVideos": true
       }
     },
@@ -7068,32 +7068,6 @@
       }
     },
     {
-      "id": "tmdb:tv:312849",
-      "type": "series",
-      "name": "Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School",
-      "poster": "https://image.tmdb.org/t/p/w500/A45lOrx7PJRjWrwlTAg09cUosQJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5GF3fifAe3uElhci6TI09VHBMHA.jpg",
-      "description": "Hinako Konohana est la jeune fille parfaite : gracieuse, élégante et irréprochable… du moins, c’est ce que tout le monde croit. En fait, elle est tellement bonne à rien qu'elle est incapable de faire les choses les plus élémentaires ! Quand l'étudiant Itsuki Tomonari devient son assistant personnel, il se retrouve à s'occuper d'elle sans relâche pour préserver son image...\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/312849"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/312849-cai-nu-noo-shi-hua-gao-ling-no-hua-darakena-ming-men-xiao-de-xue-yuan-yi-noo-niang-yang-sheng-huo-neng-li-jie-wu-o-yin-nagarao-shi-hua-surukotoninarimashita/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:312849",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:300267",
       "type": "series",
       "name": "The World's Strongest Rearguard",
@@ -7116,6 +7090,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:300267",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:312849",
+      "type": "series",
+      "name": "Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School",
+      "poster": "https://image.tmdb.org/t/p/w500/A45lOrx7PJRjWrwlTAg09cUosQJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5GF3fifAe3uElhci6TI09VHBMHA.jpg",
+      "description": "Hinako Konohana est la jeune fille parfaite : gracieuse, élégante et irréprochable… du moins, c’est ce que tout le monde croit. En fait, elle est tellement bonne à rien qu'elle est incapable de faire les choses les plus élémentaires ! Quand l'étudiant Itsuki Tomonari devient son assistant personnel, il se retrouve à s'occuper d'elle sans relâche pour préserver son image...\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/312849"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/312849-cai-nu-noo-shi-hua-gao-ling-no-hua-darakena-ming-men-xiao-de-xue-yuan-yi-noo-niang-yang-sheng-huo-neng-li-jie-wu-o-yin-nagarao-shi-hua-surukotoninarimashita/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:312849",
         "hasScheduledVideos": true
       }
     },
@@ -7224,32 +7224,6 @@
       }
     },
     {
-      "id": "tmdb:tv:284029",
-      "type": "series",
-      "name": "Cats and Dragon",
-      "poster": "https://image.tmdb.org/t/p/w500/2h2PGVNmVJLs8ZIEizthZHU09Yy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
-      "description": "Dans une forêt paisible, un dragon cracheur de feu, élevé par une mère chat, grandit en rejetant les humains mais en chérissant les félins qui l'ont accueilli. Surnommé « Oncle Plume », il veille sur les chats aux dix couleurs, chacun suivant son propre chemin : un aventurier aux côtés d'un prince, un gardien d'herbe à chat, un maître de magie…\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/284029"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/284029-mao-to-long/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:284029",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:300954",
       "type": "series",
       "name": "The Husband",
@@ -7298,6 +7272,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:319990",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:284029",
+      "type": "series",
+      "name": "Cats and Dragon",
+      "poster": "https://image.tmdb.org/t/p/w500/2h2PGVNmVJLs8ZIEizthZHU09Yy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
+      "description": "Dans une forêt paisible, un dragon cracheur de feu, élevé par une mère chat, grandit en rejetant les humains mais en chérissant les félins qui l'ont accueilli. Surnommé « Oncle Plume », il veille sur les chats aux dix couleurs, chacun suivant son propre chemin : un aventurier aux côtés d'un prince, un gardien d'herbe à chat, un maître de magie…\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/284029"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/284029-mao-to-long/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:284029",
         "hasScheduledVideos": true
       }
     },
@@ -9588,32 +9588,6 @@
       }
     },
     {
-      "id": "tmdb:tv:283905",
-      "type": "series",
-      "name": "Botan Kamiina Fully Blossoms When Drunk",
-      "poster": "https://image.tmdb.org/t/p/w500/se1dHUNQMRwUt75xRqkQRmXJicg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/krbKWrBEOjPdUmp1CGRgRVnLsrs.jpg",
-      "description": "Étudiante de première année à l'université de Chichibu, Botan Kamiina se lie d’amitié avec Ibuki Tonami, une élève de troisième année qui aime boire un verre, mais jamais en public…\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/283905"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/283905-shang-yi-na-botan-zui-heru-zi-ha-bai-he-no-hua/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:283905",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:295357",
       "type": "series",
       "name": "Fist of the North Star: HOKUTO NO KEN",
@@ -9636,6 +9610,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:295357",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:283905",
+      "type": "series",
+      "name": "Botan Kamiina Fully Blossoms When Drunk",
+      "poster": "https://image.tmdb.org/t/p/w500/se1dHUNQMRwUt75xRqkQRmXJicg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/krbKWrBEOjPdUmp1CGRgRVnLsrs.jpg",
+      "description": "Étudiante de première année à l'université de Chichibu, Botan Kamiina se lie d’amitié avec Ibuki Tonami, une élève de troisième année qui aime boire un verre, mais jamais en public…\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/283905"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/283905-shang-yi-na-botan-zui-heru-zi-ha-bai-he-no-hua/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:283905",
         "hasScheduledVideos": true
       }
     },
@@ -10394,32 +10394,6 @@
       }
     },
     {
-      "id": "tmdb:tv:299134",
-      "type": "series",
-      "name": "The Food Diary of Miss Maid",
-      "poster": "https://image.tmdb.org/t/p/w500/3HYUZAeE1WrA9ATGv6GjeyL6mOO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z53MYSiEOGvQ3tcD51I3Sb35Frx.jpg",
-      "description": "Que peut bien faire une jeune servante lorsqu’elle se retrouve coincée au Japon pour un an ? Manger, bien sûr ! Suivez Suzume Tachibana, apprentie servante, prête à goûter toutes sortes de spécialités japonaises : des douceurs comme le taiyaki et le pain melon aux en-cas salés comme le takoyaki et les onigiri !\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/299134"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/299134-meidosanha-shi-berudake/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:299134",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:305329",
       "type": "series",
       "name": "NEEDY GIRL OVERDOSE",
@@ -10442,6 +10416,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:305329",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:299134",
+      "type": "series",
+      "name": "The Food Diary of Miss Maid",
+      "poster": "https://image.tmdb.org/t/p/w500/3HYUZAeE1WrA9ATGv6GjeyL6mOO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z53MYSiEOGvQ3tcD51I3Sb35Frx.jpg",
+      "description": "Que peut bien faire une jeune servante lorsqu’elle se retrouve coincée au Japon pour un an ? Manger, bien sûr ! Suivez Suzume Tachibana, apprentie servante, prête à goûter toutes sortes de spécialités japonaises : des douceurs comme le taiyaki et le pain melon aux en-cas salés comme le takoyaki et les onigiri !\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/299134"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/299134-meidosanha-shi-berudake/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:299134",
         "hasScheduledVideos": true
       }
     },
@@ -10654,6 +10654,32 @@
       }
     },
     {
+      "id": "tmdb:tv:304820",
+      "type": "series",
+      "name": "Always a Catch!",
+      "poster": "https://image.tmdb.org/t/p/w500/o5Gw2Wcd8saEpzQgzpUBwiqJ3WG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yczDaFhOEmNe0omdvGpYLu050dg.jpg",
+      "description": "Maria « Mimi » Annovazzi, jeune prodige des arts martiaux, n’est plus l’héritière de sa noble famille. Elle part étudier dans un pays voisin afin de trouver un mari. Mais à peine arrivée, le prince du royaume annonce la rupture de ses fiançailles avec elle, alors que Maria en ignorait l’existence même !\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/304820"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/304820-tao-gashita-yu-ha-da-kikattaga-diao-riageta-yu-ga-da-kisugita-jian/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:304820",
+        "hasScheduledVideos": true
+      }
+    },
+    {
       "id": "tmdb:tv:274622",
       "type": "series",
       "name": "Go For It, Nakamura-kun!!",
@@ -10702,32 +10728,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:303405",
-        "hasScheduledVideos": true
-      }
-    },
-    {
-      "id": "tmdb:tv:304820",
-      "type": "series",
-      "name": "Always a Catch!",
-      "poster": "https://image.tmdb.org/t/p/w500/o5Gw2Wcd8saEpzQgzpUBwiqJ3WG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yczDaFhOEmNe0omdvGpYLu050dg.jpg",
-      "description": "Maria « Mimi » Annovazzi, jeune prodige des arts martiaux, n’est plus l’héritière de sa noble famille. Elle part étudier dans un pays voisin afin de trouver un mari. Mais à peine arrivée, le prince du royaume annonce la rupture de ses fiançailles avec elle, alors que Maria en ignorait l’existence même !\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/304820"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/304820-tao-gashita-yu-ha-da-kikattaga-diao-riageta-yu-ga-da-kisugita-jian/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:304820",
         "hasScheduledVideos": true
       }
     },
@@ -11668,32 +11668,6 @@
       }
     },
     {
-      "id": "tmdb:tv:273977",
-      "type": "series",
-      "name": "The Art of Sarah",
-      "poster": "https://image.tmdb.org/t/p/w500/3bYSwRqLy2qfx5gqVJdOhibxeML.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uLYp6qxGNzDlDtBOAlDbfcf4QgO.jpg",
-      "description": "Un corps retrouvé au beau milieu de la ville. Une marque de luxe en pleine ascension. Un détective examine chaque détail du récit confus d'une femme. Que s'est-il vraiment passé  ?\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/273977"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/273977-leidi-dua/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:273977",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:310239",
       "type": "series",
       "name": "Le Musée de l'innocence",
@@ -11716,6 +11690,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:310239",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:273977",
+      "type": "series",
+      "name": "The Art of Sarah",
+      "poster": "https://image.tmdb.org/t/p/w500/3bYSwRqLy2qfx5gqVJdOhibxeML.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uLYp6qxGNzDlDtBOAlDbfcf4QgO.jpg",
+      "description": "Un corps retrouvé au beau milieu de la ville. Une marque de luxe en pleine ascension. Un détective examine chaque détail du récit confus d'une femme. Que s'est-il vraiment passé  ?\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/273977"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/273977-leidi-dua/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:273977",
         "hasScheduledVideos": true
       }
     },
@@ -12110,6 +12110,31 @@
       }
     },
     {
+      "id": "tmdb:tv:318422",
+      "type": "series",
+      "name": "Skip Intro",
+      "poster": "https://image.tmdb.org/t/p/w500/aH0GRZw0UU0pCcKKWO3JIzIdYVx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vuR4C2hW18tus6AqwaB4FmeQXBs.jpg",
+      "description": "À travers des conversations intimes avec des acteurs, des réalisateurs et bien d'autres, ce podcast dévoile les coulisses des succès incontournables de Netflix.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/318422"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/318422-skip-intro/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:318422",
+        "hasScheduledVideos": true
+      }
+    },
+    {
       "id": "tmdb:tv:311104",
       "type": "series",
       "name": "Tricheurs",
@@ -12132,31 +12157,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:311104",
-        "hasScheduledVideos": true
-      }
-    },
-    {
-      "id": "tmdb:tv:318422",
-      "type": "series",
-      "name": "Skip Intro",
-      "poster": "https://image.tmdb.org/t/p/w500/aH0GRZw0UU0pCcKKWO3JIzIdYVx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vuR4C2hW18tus6AqwaB4FmeQXBs.jpg",
-      "description": "À travers des conversations intimes avec des acteurs, des réalisateurs et bien d'autres, ce podcast dévoile les coulisses des succès incontournables de Netflix.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/318422"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/318422-skip-intro/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:318422",
         "hasScheduledVideos": true
       }
     },
@@ -12915,32 +12915,6 @@
       }
     },
     {
-      "id": "tmdb:tv:286291",
-      "type": "series",
-      "name": "Dead Account",
-      "poster": "https://image.tmdb.org/t/p/w500/3KxyECISY5arB72ADxUuY4DUwJL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xmFJgz5NyKoiMsdti4tRbbGyPOQ.jpg",
-      "description": "Les fantômes ne hantent plus les maisons abandonnées, mais les écrans des smartphones. Et si le vôtre était déjà possédé ?\n\nSôji Enishiro, 15 ans, est un streameur à la réputation sulfureuse. Sous le pseudonyme d’Aoringo, il embrase les réseaux avec des vidéos provocatrices et des duels musclés, devenant l’influenceur le plus détesté du web. Mais derrière son image de bad boy, Sôji cache un secret : tout cet argent gagné dans la controverse sert à financer les soins d’Akari, sa petite sœur gravement malade.\n\nLoin des projecteurs, c’est un grand frère aimant et un passionné de pâtisserie, prêt à endosser le rôle du paria tant qu’Akari peut sourire. Mais lorsque la tragédie frappe et que son monde s’effondre, Sôji voit sa propre réalité basculer. À présent, il n’est plus seulement question d’argent ou de buzz : un combat bien plus sombre s’annonce, et les fantômes du net n’ont qu’à bien se tenir.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.1",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/286291"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/286291-detdoakaunto/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:286291",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:288589",
       "type": "series",
       "name": "Easygoing Territory Defense by the Optimistic Lord",
@@ -13019,6 +12993,32 @@
       }
     },
     {
+      "id": "tmdb:tv:286291",
+      "type": "series",
+      "name": "Dead Account",
+      "poster": "https://image.tmdb.org/t/p/w500/3KxyECISY5arB72ADxUuY4DUwJL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xmFJgz5NyKoiMsdti4tRbbGyPOQ.jpg",
+      "description": "Les fantômes ne hantent plus les maisons abandonnées, mais les écrans des smartphones. Et si le vôtre était déjà possédé ?\n\nSôji Enishiro, 15 ans, est un streameur à la réputation sulfureuse. Sous le pseudonyme d’Aoringo, il embrase les réseaux avec des vidéos provocatrices et des duels musclés, devenant l’influenceur le plus détesté du web. Mais derrière son image de bad boy, Sôji cache un secret : tout cet argent gagné dans la controverse sert à financer les soins d’Akari, sa petite sœur gravement malade.\n\nLoin des projecteurs, c’est un grand frère aimant et un passionné de pâtisserie, prêt à endosser le rôle du paria tant qu’Akari peut sourire. Mais lorsque la tragédie frappe et que son monde s’effondre, Sôji voit sa propre réalité basculer. À présent, il n’est plus seulement question d’argent ou de buzz : un combat bien plus sombre s’annonce, et les fantômes du net n’ont qu’à bien se tenir.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/286291"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/286291-detdoakaunto/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:286291",
+        "hasScheduledVideos": true
+      }
+    },
+    {
       "id": "tmdb:tv:291414",
       "type": "series",
       "name": "Does it Count if You Lose Your Virginity to an Android",
@@ -13041,32 +13041,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:291414",
-        "hasScheduledVideos": true
-      }
-    },
-    {
-      "id": "tmdb:tv:308142",
-      "type": "series",
-      "name": "High School! Kimengumi",
-      "poster": "https://image.tmdb.org/t/p/w500/2eMYBdwu9mC9LfPoXbBUiTXLrcg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/obIzS1ZCJsDPOkzZjdQSw2tIKTo.jpg",
-      "description": "Rei Ichidou, Gou Reietsu, Kiyoshi Shusse, Jin Daima et Dai Monohoshi sont cinq garçons espiègles qui fréquentent le collège Ichiou. Chacun doté d'une personnalité excentrique et d'un talent certain pour semer le chaos, ils se sont forgé une réputation sous le nom infâme de « Kimen-gumi ».\n\nUn jour, Yui Kawa, une nouvelle élève transférée, et son amie Chie Uru rencontrent le groupe et se retrouvent rapidement entraînées dans leurs frasques. Autour d'eux gravitent d'autres cliques hautes en couleur : les beaux garçons « Iro Otoko-gumi » menés par Shou Kireide, les délinquants « Ban-gumi » menés par You Nihiruda, les athlètes « Ude-gumi » menés par Kai Undou et les filles coriaces « Onna-gumi » menées par Jako Amano.\n\nAu fil du temps et à l'arrivée du printemps, la vie quotidienne de ces élèves excentriques se dévoile dans une histoire scolaire vivante et comique.\n\nDisponibilité France : Animation Digital Network, Anime Digital Network Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/308142"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/308142-haisukuru-qi-mian-zu/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:308142",
         "hasScheduledVideos": true
       }
     },
@@ -13145,6 +13119,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:284444",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:308142",
+      "type": "series",
+      "name": "High School! Kimengumi",
+      "poster": "https://image.tmdb.org/t/p/w500/2eMYBdwu9mC9LfPoXbBUiTXLrcg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/obIzS1ZCJsDPOkzZjdQSw2tIKTo.jpg",
+      "description": "Rei Ichidou, Gou Reietsu, Kiyoshi Shusse, Jin Daima et Dai Monohoshi sont cinq garçons espiègles qui fréquentent le collège Ichiou. Chacun doté d'une personnalité excentrique et d'un talent certain pour semer le chaos, ils se sont forgé une réputation sous le nom infâme de « Kimen-gumi ».\n\nUn jour, Yui Kawa, une nouvelle élève transférée, et son amie Chie Uru rencontrent le groupe et se retrouvent rapidement entraînées dans leurs frasques. Autour d'eux gravitent d'autres cliques hautes en couleur : les beaux garçons « Iro Otoko-gumi » menés par Shou Kireide, les délinquants « Ban-gumi » menés par You Nihiruda, les athlètes « Ude-gumi » menés par Kai Undou et les filles coriaces « Onna-gumi » menées par Jako Amano.\n\nAu fil du temps et à l'arrivée du printemps, la vie quotidienne de ces élèves excentriques se dévoile dans une histoire scolaire vivante et comique.\n\nDisponibilité France : Animation Digital Network, Anime Digital Network Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/308142"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/308142-haisukuru-qi-mian-zu/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:308142",
         "hasScheduledVideos": true
       }
     },
