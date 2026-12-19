@@ -1,6 +1,58 @@
 {
   "metas": [
     {
+      "id": "tmdb:movie:1619544",
+      "type": "movie",
+      "name": "Affreux Anniversaire",
+      "poster": "https://image.tmdb.org/t/p/w500/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+      "description": "Un mari tente de sauver son mariage en organisant une fête d'anniversaire spéciale pour sa femme. Mais ce qui commence comme une soirée parfaite sombre bientôt dans le chaos lorsque l'arrivée d'un médium brise l'ambiance festive, et les invités se retrouvent empêtrés dans leurs plus profonds mensonges, dans une maison qui semble avoir une vie propre.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1619544"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1619544-felicidades/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1619544",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1092934",
+      "type": "movie",
+      "name": "Il ministero dell’amore",
+      "poster": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
+      "description": "Disponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "10",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1092934"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1092934-il-ministero-dell-amore/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1092934",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1559982",
       "type": "movie",
       "name": "Le Sucre de la vie",
@@ -8,7 +60,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
       "description": "La vie d'une propriétaire de boulangerie de Chicago prend un tournant extraordinaire lorsqu'une mystérieuse révélation l'entraîne dans un voyage de rédemption, l'obligeant à affronter son passé et à saisir de nouvelles possibilités...\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.9",
+      "imdbRating": "7.7",
       "links": [
         {
           "name": "TMDB",
@@ -60,7 +112,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
       "description": "Le tempérament de Marco a brisé son mariage et sa carrière. Condamné à entraîner des joueurs en situation de handicap, il doit repenser sa vie et apprécier ce qui compte vraiment.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7",
+      "imdbRating": "6.9",
       "links": [
         {
           "name": "TMDB",
@@ -127,6 +179,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1547927",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1822888",
+      "type": "movie",
+      "name": "The Chosen : Les Rois mages",
+      "poster": "https://image.tmdb.org/t/p/w500/E2klv2WemLCUgh1soz5GLRpZ7P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1QCc2KhQqv3VVUNC6HYCTN0LwG3.jpg",
+      "description": "Une lumière éclatante, défiant toute explication, surplombe la petite ville de Bethléem et stupéfie jusqu’aux contrées les plus lointaines. Pour trois rois, ce phénomène accomplit une prophétie annonçant la naissance d’un nouveau souverain. Craignant un changement de régime, voire la mort, ils entreprennent un périple périlleux pour rendre hommage au roi nouveau-né. Mais, à leur arrivée, une découverte bouleversante transforme à jamais leur existence et le monde entier.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1822888"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1822888-the-chosen-the-three-kings/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1822888",
         "hasScheduledVideos": false
       }
     },
@@ -214,7 +292,7 @@
       "name": "Another Disaster Holiday",
       "poster": "https://image.tmdb.org/t/p/w500/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
-      "description": "Quand ses enfants adoptent le nouveau compagnon de son ex, Joseph, père abonné à la poisse, profite du voyage prénatal de sa femme pour s'incruster dans leurs vacances.\n\nDisponibilité France : Netflix.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "description": "Quand ses enfants adoptent le nouveau compagnon de son ex, Joseph, père abonné à la poisse, profite du voyage prénatal de sa femme pour s'incruster dans leurs vacances.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "8.5",
       "links": [
@@ -268,7 +346,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/lWVnUBYG7nIb84gxa3tSeP8CghA.jpg",
       "description": "Le temps d'une nuit, Julia, infirmière, veille sur une vieille dame atteinte de démence. Mais d'heure en heure, l'étrange laisse place à l'inexplicable, et une présence maléfique semble se manifester dans la maison. Julia n'a plus qu'un objectif : survivre.\n\nDisponibilité France : Shadowz Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "4.8",
+      "imdbRating": "4",
       "links": [
         {
           "name": "TMDB",
@@ -283,32 +361,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1432706",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1773195",
-      "type": "movie",
-      "name": "Un strike pour Noël",
-      "poster": "https://image.tmdb.org/t/p/w500/84oHAWdRbaprfAJXcJUUh3s6u2O.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/maXw6aS1ot5SpBFwJIt7HjV9xdp.jpg",
-      "description": "Audrey Bell est une restauratrice éphémère globe-trotteuse qui rentre chez elle pour Thanksgiving en apprenant que le bowling adoré de son défunt grand-père, Wonderlanes, sera vendu. Audrey accepte de rester pour une dernière saison des fêtes à Wonderlanes et décide de relancer son emblématique tournoi de bowling pour jeunes Winter Wonderlanes. Pour faire de la publicité pour l'événement, elle s'associe à contrecœur à Jason Miller , un journaliste local, et à son petit ami de lycée...\n\nDisponibilité France : Netflix, Netflix Standard with Ads, TF1+.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.5",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1773195"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1773195-winter-wonderlanes/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1773195",
         "hasScheduledVideos": false
       }
     },
@@ -335,6 +387,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1866031",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1773195",
+      "type": "movie",
+      "name": "Un strike pour Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/84oHAWdRbaprfAJXcJUUh3s6u2O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/maXw6aS1ot5SpBFwJIt7HjV9xdp.jpg",
+      "description": "Audrey Bell est une restauratrice éphémère globe-trotteuse qui rentre chez elle pour Thanksgiving en apprenant que le bowling adoré de son défunt grand-père, Wonderlanes, sera vendu. Audrey accepte de rester pour une dernière saison des fêtes à Wonderlanes et décide de relancer son emblématique tournoi de bowling pour jeunes Winter Wonderlanes. Pour faire de la publicité pour l'événement, elle s'associe à contrecœur à Jason Miller , un journaliste local, et à son petit ami de lycée...\n\nDisponibilité France : Netflix, Netflix Standard with Ads, TF1+.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.5",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1773195"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1773195-winter-wonderlanes/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1773195",
         "hasScheduledVideos": false
       }
     },
@@ -813,7 +891,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
       "description": "Alors que le choléra menace de ravager Paris en 1830, un tailleur de pierres bossu que l’on prend pour un monstre pourrait être la clé du remède et devient la cible de la police. Prêt à tout pour protéger Agnès, une danseuse libre dont il est épris, il se retrouve au cœur du chaos révolutionnaire.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.6",
+      "imdbRating": "6.7",
       "links": [
         {
           "name": "TMDB",
@@ -839,7 +917,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
       "description": "Une courageuse petite biche nommée Tornade s'échappe d'un cirque ambulant, vient en aide au traîneau du père Noël et finit par rejoindre son attelage. Ainsi commence l'histoire des rennes du père Noël.\n\nDisponibilité France : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.4",
+      "imdbRating": "6.8",
       "links": [
         {
           "name": "TMDB",
@@ -936,32 +1014,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1841173",
-      "type": "movie",
-      "name": "Marcos : Un autre monde est possible",
-      "poster": "https://image.tmdb.org/t/p/w500/bdTGMsNvvpgHhNBpVNAc6pOfFLQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg",
-      "description": "En 1994, un homme masqué, le sous-commandant Marcos, devient le visage du soulèvement zapatiste. Ce documentaire explore la résistance des zapatistes, toujours vivace aujourd'hui.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.7",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1841173"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1841173-marcos-otro-mundo-es-posible/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1841173",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1824693",
       "type": "movie",
       "name": "Bobby Lee: Finally",
@@ -984,6 +1036,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1824693",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1841173",
+      "type": "movie",
+      "name": "Marcos : Un autre monde est possible",
+      "poster": "https://image.tmdb.org/t/p/w500/bdTGMsNvvpgHhNBpVNAc6pOfFLQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg",
+      "description": "En 1994, un homme masqué, le sous-commandant Marcos, devient le visage du soulèvement zapatiste. Ce documentaire explore la résistance des zapatistes, toujours vivace aujourd'hui.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1841173"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1841173-marcos-otro-mundo-es-posible/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1841173",
         "hasScheduledVideos": false
       }
     },
@@ -1192,6 +1270,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1764131",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1611767",
+      "type": "movie",
+      "name": "Noël à la page",
+      "poster": "https://image.tmdb.org/t/p/w500/8KKRRkvbIFrvwFzvg8026PquZWv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "description": "Coincés par une tempête de neige durant les fêtes de fin d'année, Ryan Mitchell et Hannah Hendricks, deux éditeurs que tout oppose, doivent se rendre en voiture à New York, où chacun espère sauver sa carrière. Après un parcours semé d'embuches et de détours dans des petites villes, l'esprit des fêtes transforme leur rivalité farouche en une chose inattendue.\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1611767"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1611767-clashing-through-the-snow/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1611767",
         "hasScheduledVideos": false
       }
     },
@@ -1643,7 +1747,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
       "description": "L'histoire de Mariaje et Nicasio, la mère et le grand-père de l'un des enfants décédés dans une explosion de gaz en octobre 1980, dans une ville du Pays basque. La tragédie a secoué la communauté locale ainsi que toute la nation espagnole, marquant la vie des habitants à jamais. Au fil d'un périple émotionnel imprévisible, Mariaje et Nicasio découvrent peu à peu, chacun à sa manière, comment surmonter cette perte.\n\nDisponibilité France : Netflix.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "links": [
         {
           "name": "TMDB",
@@ -1892,32 +1996,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1664682",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1611767",
-      "type": "movie",
-      "name": "Noël à la page",
-      "poster": "https://image.tmdb.org/t/p/w500/8KKRRkvbIFrvwFzvg8026PquZWv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-      "description": "Coincés par une tempête de neige durant les fêtes de fin d'année, Ryan Mitchell et Hannah Hendricks, deux éditeurs que tout oppose, doivent se rendre en voiture à New York, où chacun espère sauver sa carrière. Après un parcours semé d'embuches et de détours dans des petites villes, l'esprit des fêtes transforme leur rivalité farouche en une chose inattendue.\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1611767"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1611767-clashing-through-the-snow/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1611767",
         "hasScheduledVideos": false
       }
     },
@@ -2495,7 +2573,7 @@
     {
       "id": "tmdb:movie:1393326",
       "type": "movie",
-      "name": "Ghost in the Cell",
+      "name": "Hantu dalam Sel",
       "poster": "https://image.tmdb.org/t/p/w500/gF6Ijrq5bixh4qemCuroRwXtbBc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tK3QdOOrX4qEkmSlvrmc8cK7iOU.jpg",
       "description": "Dans une prison de haute sécurité, l'arrivée d'un nouveau détenu entraîne une série de meurtres barbares. Enfermés dans leurs cellules, les prisonniers doivent s'unir pour démasquer un fantôme surnaturel s'ils ne veulent pas être les victimes de la prochaine mise en scene macabre.\n\nDisponibilité France : Molotov TV, Shadowz Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
@@ -2526,7 +2604,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/aDc3Kd0nvII9feQjV0464jIO0ra.jpg",
       "description": "Dans une réinterprétation de \"Casse-Noisette\", Barbie traverse des contrées enchantées pour sauver Ken des griffes du Roi des Rats et découvrir la magie qui est en elle.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "2.7",
+      "imdbRating": "3.1",
       "links": [
         {
           "name": "TMDB",
@@ -3065,6 +3143,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1772673",
+      "type": "movie",
+      "name": "Kaszpirowski",
+      "poster": "https://image.tmdb.org/t/p/w500/2lS3pYFjS2eF7KrPT8dDIou1P0Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wCflOMmkSd8MKJbga8ZpfoEOAWw.jpg",
+      "description": "Disponibilité France : HBO Max, HBO Max Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1772673"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1772673-kaszpirowski/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1772673",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1512493",
       "type": "movie",
       "name": "LEGO Friends: Heartlake the Musical",
@@ -3175,7 +3279,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
       "description": "Mi-ok et son époux Ho-seok, récemment licencié, mènent une vie tranquille avec leur jeune fils Cheol, jusqu'à leur rencontre, lors de funérailles, avec un couple dont le style de vie aisé est parfaitement opposé au leur : Ye-ji, une documentariste qui s'intéresse au parcours d'ouvriers licenciés, et son mari Sang-woo. Après avoir accepté de participer au tournage, Mi-ok se rapproche de Ye-ji et ressent un trouble grandissant pour le mystérieux Sang-woo. Tandis que leurs mondes entrent en collision, des tensions émergent dans leur quotidien.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.3",
       "links": [
         {
           "name": "TMDB",
@@ -3246,6 +3350,32 @@
       }
     },
     {
+      "id": "tmdb:movie:940009",
+      "type": "movie",
+      "name": "Ray Gunn",
+      "poster": "https://image.tmdb.org/t/p/w500/6nk2JzxSHj8AsecBcL9wfQHObsX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+      "description": "À Metropia, une ville tentaculaire dans un futur alternatif vu depuis l'année 1939, le détective privé Raymond Gunn est entraîné dans une affaire impliquant des aliens, des meurtriers et une star des médias nommée Venus Nova.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/940009"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:940009",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1381078",
       "type": "movie",
       "name": "L'Amour de ta vie",
@@ -3298,32 +3428,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1776531",
-      "type": "movie",
-      "name": "Le phénomène des clowns effrayants",
-      "poster": "https://image.tmdb.org/t/p/w500/pZ15WSO7UzzJ297SLBMvxHNQDC1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/51M331d6lEMidnZlAEbTKox5ih4.jpg",
-      "description": "En 2016, des enfants de Caroline du Sud ont repéré des clowns dans les bois. Les rapports se sont répandus à travers l'Amérique, provoquant des blocages et des enquêtes. À l'aide de contenus d'archives et d'interviews, il examine comment la peur et les réseaux sociaux ont transformé un étrange mythe en hystérie.\n\nDisponibilité France : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "3.8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1776531"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1776531-clown-panic/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1776531",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1790935",
       "type": "movie",
       "name": "Instadocs: L'IA s'emballe",
@@ -3346,6 +3450,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1790935",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1776531",
+      "type": "movie",
+      "name": "Le phénomène des clowns effrayants",
+      "poster": "https://image.tmdb.org/t/p/w500/pZ15WSO7UzzJ297SLBMvxHNQDC1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/51M331d6lEMidnZlAEbTKox5ih4.jpg",
+      "description": "En 2016, des enfants de Caroline du Sud ont repéré des clowns dans les bois. Les rapports se sont répandus à travers l'Amérique, provoquant des blocages et des enquêtes. À l'aide de contenus d'archives et d'interviews, il examine comment la peur et les réseaux sociaux ont transformé un étrange mythe en hystérie.\n\nDisponibilité France : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "3.8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1776531"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1776531-clown-panic/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1776531",
         "hasScheduledVideos": false
       }
     },
@@ -3580,6 +3710,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1232569",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1383731",
+      "type": "movie",
+      "name": "Protector",
+      "poster": "https://image.tmdb.org/t/p/w500/icOZpnGuH9YrEaW3wrw5GJaXGih.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
+      "description": "Nikki, une ex-héroïne de guerre, se réveille dans une usine désaffectée et découvre que sa fille a été kidnappée. Pour la sauver, Nikki infiltre la pègre locale, attirant l'attention de la police et de l'armée. Dans cette course effrénée, Nikki doit trouver la force de redevenir l'héroïne dont sa fille a cruellement besoin.\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1383731"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1383731-protector/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1383731",
         "hasScheduledVideos": false
       }
     },
@@ -3955,7 +4111,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/7ip5KR4eGFojBlEWKlw4cGxQCim.jpg",
       "description": "Le capitaine Jordan Wright et son unité des forces spéciales américaines assistent au mariage de leur camarade Alberto dans une petite ville d'Amérique du Sud. Lorsque celui-ci est brutalement assassiné, ils jurent de protéger la population et de le venger. Assiégés par un cartel impitoyable, ils livrent un ultime combat pour défendre les leurs.\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads, Cine+ OCS Amazon Channel .\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "5.9",
+      "imdbRating": "5.8",
       "links": [
         {
           "name": "TMDB",
@@ -4176,6 +4332,31 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1810533",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1729010",
+      "type": "movie",
+      "name": "Le pacte des innocentes",
+      "poster": "https://image.tmdb.org/t/p/w500/7SS3Hspxj19h0e3pRrbgv6Vqj2s.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/Y30JqkSUjaCXDRfXqFy1hPSBFb.jpg",
+      "description": "Ellie, Jessica, Kendall et Lily sont quatre lycéennes inséparables. Lorsque la mère d'Ellie annonce leur déménagement, la jeune fille prévoit de s'enfuir avec son petit ami Caleb après une fête. Mais la soirée tourne mal lorsqu'elle apprend que Caleb l'aurait trompée. Quelques heures plus tard, Ellie disparaît sans laisser de trace. Tandis que des photos compromettantes de Jessica circulent dans le lycée, les soupçons se multiplient. Déterminée à retrouver sa fille, Tina, la mère d'Ellie, mène l'enquête avec le lieutenant Patel. Très vite, secrets, jalousies et trahisons menacent de faire éclater le groupe d'amies.\n\nDisponibilité France : Netflix, Netflix Standard with Ads, TF1+.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1729010"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1729010-the-night-everything-changed/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1729010",
         "hasScheduledVideos": false
       }
     },
@@ -4551,7 +4732,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/q5IF3IHgKC4cQqQCp0VjllNkJp6.jpg",
       "description": "Face au syndrome du nid vide, deux amies inséparables suivent leurs filles ados au Portugal et y trouvent l'amour, la fête et un tout nouveau sens à leur amitié.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.9",
+      "imdbRating": "6.8",
       "links": [
         {
           "name": "TMDB",
@@ -4592,6 +4773,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1506560",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1600338",
+      "type": "movie",
+      "name": "Almost Us",
+      "poster": "https://image.tmdb.org/t/p/w500/gQurSKUKrCFHa90ydVJRtSMyjLB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hvRkyD3qMS982jSP5GhfGzHPFKa.jpg",
+      "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "10",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1600338"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1600338-almost-us/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1600338",
         "hasScheduledVideos": false
       }
     },
@@ -4674,6 +4881,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1730388",
+      "type": "movie",
+      "name": "Saving Cherry",
+      "poster": "https://image.tmdb.org/t/p/w500/k4aWME5kKV3jwUBVj53Zi01zfLs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vNwGYqYqI7GKO218QL9yqQpqTKG.jpg",
+      "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "3.8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1730388"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1730388-saving-cherry/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1730388",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1752159",
       "type": "movie",
       "name": "Turning Point : Génération 11 septembre",
@@ -4700,28 +4933,28 @@
       }
     },
     {
-      "id": "tmdb:movie:1730388",
+      "id": "tmdb:movie:1752154",
       "type": "movie",
-      "name": "Saving Cherry",
-      "poster": "https://image.tmdb.org/t/p/w500/k4aWME5kKV3jwUBVj53Zi01zfLs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vNwGYqYqI7GKO218QL9yqQpqTKG.jpg",
-      "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "name": "9/11: United We Stand -- 25 Years Later",
+      "poster": "https://image.tmdb.org/t/p/w500/2D7gAc7lpMTVAckI55tK5rYjUGo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xO49rCWgTAsxxO9RdKDTs2BSaxv.jpg",
+      "description": "Disponibilité France : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "3.8",
+      "imdbRating": "4.6",
       "links": [
         {
           "name": "TMDB",
           "category": "source",
-          "url": "https://www.themoviedb.org/movie/1730388"
+          "url": "https://www.themoviedb.org/movie/1752154"
         },
         {
           "name": "JustWatch",
           "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1730388-saving-cherry/watch?locale=FR"
+          "url": "https://www.themoviedb.org/movie/1752154-9-11-united-we-stand-25-years-later/watch?locale=FR"
         }
       ],
       "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1730388",
+        "defaultVideoId": "tmdb:movie:1752154",
         "hasScheduledVideos": false
       }
     },
@@ -4863,7 +5096,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg",
       "description": "Quand une avalanche contrôlée tourne mal, Martia, géologue, son ex-mari et leur fille se retrouvent prisonniers d'une télécabine, privés de tout contact avec l'extérieur.\n\nDisponibilité France : Netflix.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "5.6",
+      "imdbRating": "5.5",
       "links": [
         {
           "name": "TMDB",
@@ -4878,32 +5111,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1481529",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1631807",
-      "type": "movie",
-      "name": "La Femme secrète",
-      "poster": "https://image.tmdb.org/t/p/w500/bFOEhBpfJvRDBF0g0ZyQGXL60eH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ziOpmyZufqM7IusfThzBr1E9wqa.jpg",
-      "description": "Louise Andersen mène une vie paisible au côté de son partenaire Joachim sur l'île norvégienne de Hidra où elle tient un petit café. Mais un jour d'été, leur tranquillité est bouleversée lorsqu'un inconnu affirme qu'elle n'est pas Louise, mais Helene Söderberg, une femme disparue au Danemark trois ans auparavant. La jeune femme découvre alors qu'elle est mariée et qu'elle a un fils. Déterminée à percer le mystère de son passé, Louise quitte Joachim et la vie qu'elle connaît pour retrouver sa famille et comprendre ce qui s'est réellement passé la nuit de sa disparition. À mesure qu'elle plonge dans sa quête sous l'identité d'Helene, elle met au jour une vérité bouleversante qui fait voler son monde en éclats.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1631807"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1631807-den-hemmelige-kvinde/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1631807",
         "hasScheduledVideos": false
       }
     },
@@ -4930,6 +5137,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1478484",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1631807",
+      "type": "movie",
+      "name": "La Femme secrète",
+      "poster": "https://image.tmdb.org/t/p/w500/bFOEhBpfJvRDBF0g0ZyQGXL60eH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ziOpmyZufqM7IusfThzBr1E9wqa.jpg",
+      "description": "Louise Andersen mène une vie paisible au côté de son partenaire Joachim sur l'île norvégienne de Hidra où elle tient un petit café. Mais un jour d'été, leur tranquillité est bouleversée lorsqu'un inconnu affirme qu'elle n'est pas Louise, mais Helene Söderberg, une femme disparue au Danemark trois ans auparavant. La jeune femme découvre alors qu'elle est mariée et qu'elle a un fils. Déterminée à percer le mystère de son passé, Louise quitte Joachim et la vie qu'elle connaît pour retrouver sa famille et comprendre ce qui s'est réellement passé la nuit de sa disparition. À mesure qu'elle plonge dans sa quête sous l'identité d'Helene, elle met au jour une vérité bouleversante qui fait voler son monde en éclats.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1631807"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1631807-den-hemmelige-kvinde/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1631807",
         "hasScheduledVideos": false
       }
     },
@@ -4982,6 +5215,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1471168",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1575207",
+      "type": "movie",
+      "name": "Dilan ITB 1997",
+      "poster": "https://image.tmdb.org/t/p/w500/petyKATP9csA38xHWyyJqW1x7Vz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r9XPwN4o9uZOEmw46fg6d9OIJQ5.jpg",
+      "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1575207"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1575207-dilan-itb-1997/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1575207",
         "hasScheduledVideos": false
       }
     },
@@ -5479,6 +5738,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1536008",
+      "type": "movie",
+      "name": "คำสารภาพของหมอผี",
+      "poster": "https://image.tmdb.org/t/p/w500/eTcA1UKFhpKIyELXv4hOIUi8rX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pj9hWVWT7nZATGx6vomZRJIaI5E.jpg",
+      "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.1",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1536008"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1536008-khamsarphaphkhonghmophi/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1536008",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1659441",
       "type": "movie",
       "name": "Savage Prey",
@@ -5501,6 +5786,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1659441",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1284041",
+      "type": "movie",
+      "name": "Le Dernier Refuge",
+      "poster": "https://image.tmdb.org/t/p/w500/loDdQQZm3mPG9FFQpD2bdC0I2wy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1RhfevWmWCVHtEqxWBEjPOC5KG1.jpg",
+      "description": "Des forces inexplicables enferment une famille de quatre personnes à l'intérieur de leur maison indéfiniment. Alors que les luxes modernes et les nécessités vitales commencent à manquer, la famille doit apprendre à être ingénieuse pour survivre et déjouer celui - ou ce qui - les maintient prisonniers…\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1284041"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1284041-the-last-house/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1284041",
         "hasScheduledVideos": false
       }
     },
@@ -5579,32 +5890,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1323244",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1284041",
-      "type": "movie",
-      "name": "Le Dernier Refuge",
-      "poster": "https://image.tmdb.org/t/p/w500/loDdQQZm3mPG9FFQpD2bdC0I2wy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1RhfevWmWCVHtEqxWBEjPOC5KG1.jpg",
-      "description": "Des forces inexplicables enferment une famille de quatre personnes à l'intérieur de leur maison indéfiniment. Alors que les luxes modernes et les nécessités vitales commencent à manquer, la famille doit apprendre à être ingénieuse pour survivre et déjouer celui - ou ce qui - les maintient prisonniers…\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1284041"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1284041-the-last-house/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1284041",
         "hasScheduledVideos": false
       }
     },
@@ -6025,6 +6310,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1728954",
+      "type": "movie",
+      "name": "Mon grand-père Charles Manson",
+      "poster": "https://image.tmdb.org/t/p/w500/mIIcUNjuMvF3TLqb5JPSPKwYPcA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vFLe1fespB5YMi9ZYg1XHxerWpW.jpg",
+      "description": "Suit la quête de Sophia pour identifier son grand-père inconnu, qui révèle qu'il s'agit de Charles Manson. Sa découverte la propulse dans le monde souterrain des membres de la famille Manson alors qu'elle retrace sa vie.\n\nDisponibilité France : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1728954"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1728954-my-grandfather-charles-manson/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1728954",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1630409",
       "type": "movie",
       "name": "The Debt Collector",
@@ -6359,32 +6670,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1710008",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1633263",
-      "type": "movie",
-      "name": "Wonderful Nightmare",
-      "poster": "https://image.tmdb.org/t/p/w500/5plgPtzwuIHUKMN044igzRkbd90.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/43xC9erNcSoBBfZRokKgm5xb9Ek.jpg",
-      "description": "Quand une avocate implacable meurt à la suite d'une erreur du paradis, elle est forcée de vivre dans la peau de l'épouse d'un inconnu pendant un mois pour retrouver sa vie d'avant.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1633263"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1633263-wonderful-nightmare/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1633263",
         "hasScheduledVideos": false
       }
     },
@@ -6908,31 +7193,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1713524",
-      "type": "movie",
-      "name": "Toy Story: 30 Years and Beyond - A Special Edition of 20/20",
-      "poster": "https://image.tmdb.org/t/p/w500/wMy1LOPWDSQzgWsxATDxLxDAKte.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AoDS0YXdlZ1hrkwRj538SO5Wa7J.jpg",
-      "description": "Disponibilité France : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1713524"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1713524-toy-story-30-years-and-beyond-a-special-edition-of-20-20/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1713524",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1501018",
       "type": "movie",
       "name": "Une Famille De Bâtards",
@@ -6985,28 +7245,27 @@
       }
     },
     {
-      "id": "tmdb:movie:1574961",
+      "id": "tmdb:movie:1713524",
       "type": "movie",
-      "name": "Warkop DKI: ViRaLiN dOoOoNg..!!",
-      "poster": "https://image.tmdb.org/t/p/w500/w9B66TqXL0WGw2roQOk3ohxJQWM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dyBfej8BJJe2XHWGnYCmHNA9uyi.jpg",
-      "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "name": "Toy Story: 30 Years and Beyond - A Special Edition of 20/20",
+      "poster": "https://image.tmdb.org/t/p/w500/wMy1LOPWDSQzgWsxATDxLxDAKte.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AoDS0YXdlZ1hrkwRj538SO5Wa7J.jpg",
+      "description": "Disponibilité France : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "5.3",
       "links": [
         {
           "name": "TMDB",
           "category": "source",
-          "url": "https://www.themoviedb.org/movie/1574961"
+          "url": "https://www.themoviedb.org/movie/1713524"
         },
         {
           "name": "JustWatch",
           "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1574961-warkop-dki-viralin-doooong/watch?locale=FR"
+          "url": "https://www.themoviedb.org/movie/1713524-toy-story-30-years-and-beyond-a-special-edition-of-20-20/watch?locale=FR"
         }
       ],
       "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1574961",
+        "defaultVideoId": "tmdb:movie:1713524",
         "hasScheduledVideos": false
       }
     },
@@ -7033,6 +7292,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1419036",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1574961",
+      "type": "movie",
+      "name": "Warkop DKI: ViRaLiN dOoOoNg..!!",
+      "poster": "https://image.tmdb.org/t/p/w500/w9B66TqXL0WGw2roQOk3ohxJQWM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dyBfej8BJJe2XHWGnYCmHNA9uyi.jpg",
+      "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1574961"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1574961-warkop-dki-viralin-doooong/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1574961",
         "hasScheduledVideos": false
       }
     },
@@ -7296,6 +7581,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1245859",
+      "type": "movie",
+      "name": "Savage House",
+      "poster": "https://image.tmdb.org/t/p/w500/eeZk9aehDJuKxWQE1ckhkFMp7FP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9ZzJxEg9zyyGIZx3eplHojYsZ5k.jpg",
+      "description": "Dans l’Angleterre du 18e siècle, Savage House suit Sir Chauncey Savage, un arriviste sans scrupules, motivé par ses dettes et son audace. Lorsqu’on l’invite à accueillir le duc et la duchesse du Devonshire, Chauncey et son épouse, Lady Savage, lancent des enchères pour les impressionner. Les préparatifs virent aux duels, à la décadence et au bain de sang, une satire sombre et comique des classes, du spectacle et de l’art de paraître important.\n\nDisponibilité France : Paramount Plus, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1245859"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1245859-savage-house/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1245859",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1358005",
       "type": "movie",
       "name": "Office Romance",
@@ -7344,32 +7655,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1158642",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1245859",
-      "type": "movie",
-      "name": "Savage House",
-      "poster": "https://image.tmdb.org/t/p/w500/eeZk9aehDJuKxWQE1ckhkFMp7FP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9ZzJxEg9zyyGIZx3eplHojYsZ5k.jpg",
-      "description": "Dans l’Angleterre du 18e siècle, Savage House suit Sir Chauncey Savage, un arriviste sans scrupules, motivé par ses dettes et son audace. Lorsqu’on l’invite à accueillir le duc et la duchesse du Devonshire, Chauncey et son épouse, Lady Savage, lancent des enchères pour les impressionner. Les préparatifs virent aux duels, à la décadence et au bain de sang, une satire sombre et comique des classes, du spectacle et de l’art de paraître important.\n\nDisponibilité France : Paramount Plus, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1245859"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1245859-savage-house/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1245859",
         "hasScheduledVideos": false
       }
     },
@@ -7452,32 +7737,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1370814",
-      "type": "movie",
-      "name": "The Plague",
-      "poster": "https://image.tmdb.org/t/p/w500/agW0Xi07cpuhGiguRx9FeJvMkAA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kHyN3PejjlYWYz1Eah3jS64oV0g.jpg",
-      "description": "États-Unis, 2003. À son arrivée dans une nouvelle ville en compagnie de sa mère et de l'homme avec qui elle a refait sa vie, Ben, 13 ans, est inscrit à un camp de water-polo. Discret et insécure, il cherche l'approbation de Jake, qui semble être le meneur parmi les joueurs. Celui-ci le met en garde contre Eli, un marginal réputé pestiféré en raison de sa maladie de peau. Quand Ben, par compassion pour Eli, lui frictionne le dos dans le vestiaire, Jake le prend pour cible, faisant de sa vie un enfer.\n\nDisponibilité France : Cine+ OCS Amazon Channel .\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1370814"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1370814-the-plague/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1370814",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1382832",
       "type": "movie",
       "name": "Hungry",
@@ -7500,6 +7759,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1382832",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1370814",
+      "type": "movie",
+      "name": "The Plague",
+      "poster": "https://image.tmdb.org/t/p/w500/agW0Xi07cpuhGiguRx9FeJvMkAA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kHyN3PejjlYWYz1Eah3jS64oV0g.jpg",
+      "description": "États-Unis, 2003. À son arrivée dans une nouvelle ville en compagnie de sa mère et de l'homme avec qui elle a refait sa vie, Ben, 13 ans, est inscrit à un camp de water-polo. Discret et insécure, il cherche l'approbation de Jake, qui semble être le meneur parmi les joueurs. Celui-ci le met en garde contre Eli, un marginal réputé pestiféré en raison de sa maladie de peau. Quand Ben, par compassion pour Eli, lui frictionne le dos dans le vestiaire, Jake le prend pour cible, faisant de sa vie un enfer.\n\nDisponibilité France : Cine+ OCS Amazon Channel .\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1370814"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1370814-the-plague/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1370814",
         "hasScheduledVideos": false
       }
     },
@@ -7552,6 +7837,30 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1517206",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1704612",
+      "type": "movie",
+      "name": "La scripte",
+      "poster": "https://image.tmdb.org/t/p/w500/w8z3O4VP3aMN1PmnjNipeBoZzDs.jpg",
+      "description": "Figure du cinéma français, Sylvette Baudrot, la scripte de Jacques Tati, Alfred Hitchcock, et Costa Gavras, se remémore ses soixante années de plateau.\n\nDisponibilité France : Cine+ OCS Amazon Channel .\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1704612"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1704612-la-scripte/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1704612",
         "hasScheduledVideos": false
       }
     },
@@ -7630,32 +7939,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1677574",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:972232",
-      "type": "movie",
-      "name": "K-Pops!",
-      "poster": "https://image.tmdb.org/t/p/w500/72KQHN1xUO6gWHLRRPyJcCQXlve.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rroo5ANTOLr1JY1JArmpJNQfsEV.jpg",
-      "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/972232"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/972232-k-pops/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:972232",
         "hasScheduledVideos": false
       }
     },
@@ -7868,32 +8151,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1314829",
-      "type": "movie",
-      "name": "Monkey’s Magic Merry Go Round",
-      "poster": "https://image.tmdb.org/t/p/w500/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w4ssqWwSiSumZve63L1gtXd3bC5.jpg",
-      "description": "Un animateur d'une émission de télévision pour enfants, frappé d’amnésie, tente de reconstituer son passé trouble. Mais lorsque ses marionnettes se retournent contre lui, ses souvenirs refont surface sous une forme de plus en plus inquiétante.\n\nDisponibilité France : Molotov TV, Shadowz Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1314829"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1314829-monkey-s-magic-merry-go-round/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1314829",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1478117",
       "type": "movie",
       "name": "Pickleball Pete",
@@ -7916,6 +8173,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1478117",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1314829",
+      "type": "movie",
+      "name": "Monkey’s Magic Merry Go Round",
+      "poster": "https://image.tmdb.org/t/p/w500/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w4ssqWwSiSumZve63L1gtXd3bC5.jpg",
+      "description": "Un animateur d'une émission de télévision pour enfants, frappé d’amnésie, tente de reconstituer son passé trouble. Mais lorsque ses marionnettes se retournent contre lui, ses souvenirs refont surface sous une forme de plus en plus inquiétante.\n\nDisponibilité France : Molotov TV, Shadowz Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1314829"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1314829-monkey-s-magic-merry-go-round/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1314829",
         "hasScheduledVideos": false
       }
     },
@@ -8284,6 +8567,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1679036",
+      "type": "movie",
+      "name": "Groundswell",
+      "poster": "https://image.tmdb.org/t/p/w500/q075M8wJIqc428cD1hmW5fgTYm5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4l6tCJG9Z7VWHEbIgFZVg1yXpSu.jpg",
+      "description": "Disponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1679036"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1679036-groundswell/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1679036",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1678844",
       "type": "movie",
       "name": "Le Bus : Les Bleus en grève",
@@ -8492,32 +8801,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1339210",
-      "type": "movie",
-      "name": "Affection",
-      "poster": "https://image.tmdb.org/t/p/w500/3b3wC8JFjURlMsFj9gqbv0SyTJs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/a7VEgrESjAnoAUgonPEDXkzol2f.jpg",
-      "description": "Ellie ne cesse de perdre la mémoire, jusqu'à oublier sa propre famille. Mais à chaque fois qu'elle revient à elle, des bribes d'une autre vie, inconnue et troublante, l'accompagnent.\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads, Shadowz Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1339210"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1339210-affection/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1339210",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1317448",
       "type": "movie",
       "name": "Amour, Chianti et Tutti Quanti",
@@ -8540,6 +8823,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1317448",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1339210",
+      "type": "movie",
+      "name": "Affection",
+      "poster": "https://image.tmdb.org/t/p/w500/3b3wC8JFjURlMsFj9gqbv0SyTJs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a7VEgrESjAnoAUgonPEDXkzol2f.jpg",
+      "description": "Ellie ne cesse de perdre la mémoire, jusqu'à oublier sa propre famille. Mais à chaque fois qu'elle revient à elle, des bribes d'une autre vie, inconnue et troublante, l'accompagnent.\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads, Shadowz Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1339210"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1339210-affection/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1339210",
         "hasScheduledVideos": false
       }
     },
@@ -8707,7 +9016,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/aS282t7mVVmfykD3SrDHaOS5Q9m.jpg",
       "description": "Et si on vous racontait l’invention du siècle ?  Un couple, une vérité qui explose. Fanny et Tom sont mariés et heureux depuis 20 ans. Mais un jour un secret éclate : Fanny n’a jamais eu d’orgasme. Tom, ingénieur, décide alors de relever un défi audacieux : créer l’objet qui révolutionnera le plaisir féminin.  Ensemble, ils se lancent dans cette quête aussi déjantée qu’émouvante qui va transformer leur couple. Jusqu’où iront-ils ?  Loin très loin\n\nDisponibilité France : Cine+ OCS Amazon Channel , Molotov TV.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "imdbRating": "6.4",
       "links": [
         {
           "name": "TMDB",
@@ -8722,32 +9031,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1516724",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1600338",
-      "type": "movie",
-      "name": "Almost Us",
-      "poster": "https://image.tmdb.org/t/p/w500/gQurSKUKrCFHa90ydVJRtSMyjLB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hvRkyD3qMS982jSP5GhfGzHPFKa.jpg",
-      "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "10",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1600338"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1600338-almost-us/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1600338",
         "hasScheduledVideos": false
       }
     },
@@ -9298,32 +9581,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1659087",
-      "type": "movie",
-      "name": "180",
-      "poster": "https://image.tmdb.org/t/p/w500/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iQSXJs6RbTumcwxMjCedDoK99rx.jpg",
-      "description": "Lorsqu'une altercation entre conducteurs laisse son fils entre la vie et la mort, un père sombre dans une spirale destructrice nourrie par le désespoir et la vengeance.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1659087"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1659087-180/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1659087",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1623125",
       "type": "movie",
       "name": "Une histoire de gorilles avec David Attenborough",
@@ -9346,6 +9603,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1623125",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1659087",
+      "type": "movie",
+      "name": "180",
+      "poster": "https://image.tmdb.org/t/p/w500/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iQSXJs6RbTumcwxMjCedDoK99rx.jpg",
+      "description": "Lorsqu'une altercation entre conducteurs laisse son fils entre la vie et la mort, un père sombre dans une spirale destructrice nourrie par le désespoir et la vengeance.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1659087"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1659087-180/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1659087",
         "hasScheduledVideos": false
       }
     },
@@ -9454,32 +9737,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1426451",
-      "type": "movie",
-      "name": "Risa y la cabina del viento",
-      "poster": "https://image.tmdb.org/t/p/w500/spXydlcZIHs2u8cKuyimNwTXtqJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sWaTZpotExFAYzW9OgOLLBT5s82.jpg",
-      "description": "L’histoire suit une fille nommée Lila qui, après la mort de son père, découvre qu’elle a la capacité de communiquer avec lui depuis l’au-delà. En explorant cette connexion surnaturelle, elle fait face à des défis émotionnels et des secrets de famille qui mettront sa foi à l’épreuve en ce qu’elle croyait possible.\n\nDisponibilité France : MUBI, MUBI Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1426451"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1426451-risa-y-la-cabina-del-viento/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1426451",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1656632",
       "type": "movie",
       "name": "Jerry West: The Logo",
@@ -9502,6 +9759,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1656632",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1426451",
+      "type": "movie",
+      "name": "Risa y la cabina del viento",
+      "poster": "https://image.tmdb.org/t/p/w500/spXydlcZIHs2u8cKuyimNwTXtqJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sWaTZpotExFAYzW9OgOLLBT5s82.jpg",
+      "description": "L’histoire suit une fille nommée Lila qui, après la mort de son père, découvre qu’elle a la capacité de communiquer avec lui depuis l’au-delà. En explorant cette connexion surnaturelle, elle fait face à des défis émotionnels et des secrets de famille qui mettront sa foi à l’épreuve en ce qu’elle croyait possible.\n\nDisponibilité France : MUBI, MUBI Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1426451"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1426451-risa-y-la-cabina-del-viento/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1426451",
         "hasScheduledVideos": false
       }
     },
@@ -9918,6 +10201,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1662432",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1633263",
+      "type": "movie",
+      "name": "Wonderful Nightmare",
+      "poster": "https://image.tmdb.org/t/p/w500/5plgPtzwuIHUKMN044igzRkbd90.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/43xC9erNcSoBBfZRokKgm5xb9Ek.jpg",
+      "description": "Quand une avocate implacable meurt à la suite d'une erreur du paradis, elle est forcée de vivre dans la peau de l'épouse d'un inconnu pendant un mois pour retrouver sa vie d'avant.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1633263"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1633263-wonderful-nightmare/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1633263",
         "hasScheduledVideos": false
       }
     },
@@ -10708,7 +11017,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/8zyQbsmMlXfLkcctjNz5YZZwpkw.jpg",
       "description": "Un groupe d'explorateurs urbains pénètre dans un hôtel abandonné pour y chercher sensations fortes et trésor caché, mais se retrouve confronté à des rivaux dangereux et à une présence surnaturelle menaçante.\n\nDisponibilité France : Paramount Plus, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.1",
+      "imdbRating": "6.2",
       "links": [
         {
           "name": "TMDB",
@@ -10812,7 +11121,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/x1xLzh1w9wn9lq5KCzlrxIQWzS0.jpg",
       "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "imdbRating": "6.3",
       "links": [
         {
           "name": "TMDB",
@@ -11635,6 +11944,32 @@
       }
     },
     {
+      "id": "tmdb:movie:972232",
+      "type": "movie",
+      "name": "K-Pops!",
+      "poster": "https://image.tmdb.org/t/p/w500/72KQHN1xUO6gWHLRRPyJcCQXlve.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rroo5ANTOLr1JY1JArmpJNQfsEV.jpg",
+      "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/972232"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/972232-k-pops/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:972232",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1515791",
       "type": "movie",
       "name": "Violeta Rauch",
@@ -11738,32 +12073,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1327688",
-      "type": "movie",
-      "name": "One Mile: Chapter One",
-      "poster": "https://image.tmdb.org/t/p/w500/gCWZe1paNWaz2mwsggiovEXQnD8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xBORKTaQJTq3l7EdnTTnrZnYzYa.jpg",
-      "description": "Un ancien membre des forces spéciales disparaît des radars lorsque sa fille est enlevée par une communauté violente. Seul et en infériorité numérique, il est contraint d’utiliser toutes ses compétences pour les traquer, les démanteler un par un et ramener sa fille à la maison.\n\nDisponibilité France : Paramount Plus, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1327688"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1327688-one-mile-chapter-one/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1327688",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1307373",
       "type": "movie",
       "name": "En sursis",
@@ -11790,6 +12099,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1327688",
+      "type": "movie",
+      "name": "One Mile: Chapter One",
+      "poster": "https://image.tmdb.org/t/p/w500/gCWZe1paNWaz2mwsggiovEXQnD8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xBORKTaQJTq3l7EdnTTnrZnYzYa.jpg",
+      "description": "Un ancien membre des forces spéciales disparaît des radars lorsque sa fille est enlevée par une communauté violente. Seul et en infériorité numérique, il est contraint d’utiliser toutes ses compétences pour les traquer, les démanteler un par un et ramener sa fille à la maison.\n\nDisponibilité France : Paramount Plus, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1327688"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1327688-one-mile-chapter-one/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1327688",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1268609",
       "type": "movie",
       "name": "Pavane",
@@ -11812,58 +12147,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1268609",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1428862",
-      "type": "movie",
-      "name": "Coupe-feu",
-      "poster": "https://image.tmdb.org/t/p/w500/oR4dsvz6edpDXFGBUo6VTvi2IRu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/thgemkoLauZxcqe6KX8wxqEc70z.jpg",
-      "description": "Tandis que sa famille fait le vide dans sa maison d'été, la petite Lide disparaît dans la forêt. Quand un incendie se déclare, sa mère se précipite pour la sauver des flammes.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1428862"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1428862-cortafuego/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1428862",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1383731",
-      "type": "movie",
-      "name": "Protector",
-      "poster": "https://image.tmdb.org/t/p/w500/icOZpnGuH9YrEaW3wrw5GJaXGih.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
-      "description": "Nikki, une ex-héroïne de guerre, se réveille dans une usine désaffectée et découvre que sa fille a été kidnappée. Pour la sauver, Nikki infiltre la pègre locale, attirant l'attention de la police et de l'armée. Dans cette course effrénée, Nikki doit trouver la force de redevenir l'héroïne dont sa fille a cruellement besoin.\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1383731"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1383731-protector/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1383731",
         "hasScheduledVideos": false
       }
     },
@@ -11946,6 +12229,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1428862",
+      "type": "movie",
+      "name": "Coupe-feu",
+      "poster": "https://image.tmdb.org/t/p/w500/oR4dsvz6edpDXFGBUo6VTvi2IRu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/thgemkoLauZxcqe6KX8wxqEc70z.jpg",
+      "description": "Tandis que sa famille fait le vide dans sa maison d'été, la petite Lide disparaît dans la forêt. Quand un incendie se déclare, sa mère se précipite pour la sauver des flammes.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1428862"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1428862-cortafuego/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1428862",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1260643",
       "type": "movie",
       "name": "Paul McCartney déploie ses ailes",
@@ -11998,6 +12307,32 @@
       }
     },
     {
+      "id": "tmdb:movie:1390382",
+      "type": "movie",
+      "name": "Coutures",
+      "poster": "https://image.tmdb.org/t/p/w500/zN2hnZzj3DjJH2CzB76kDo1zYFu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9GBiwvuJahvlfEQtuGhpS384Ei5.jpg",
+      "description": "À Paris, dans le tumulte de la Fashion Week, Maxine, une réalisatrice américaine apprend une nouvelle qui va bouleverser sa vie. Elle croise alors le chemin d’Ada, une jeune mannequin Sud‐Soudanaise ayant quitté son pays, et Angèle, une maquilleuse française aspirant à une autre vie. Entre ces trois femmes aux horizons pourtant si différents se tisse une solidarité insoupçonnée. Sous le vernis glamour se révèle une forme de révolte silencieuse : celle de femmes qui recousent, chacune à sa manière, les fils de leur propre histoire.\n\nDisponibilité France : Canal+.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1390382"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1390382-coutures/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1390382",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:696393",
       "type": "movie",
       "name": "Cold Storage",
@@ -12046,32 +12381,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1365378",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1390382",
-      "type": "movie",
-      "name": "Coutures",
-      "poster": "https://image.tmdb.org/t/p/w500/zN2hnZzj3DjJH2CzB76kDo1zYFu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9GBiwvuJahvlfEQtuGhpS384Ei5.jpg",
-      "description": "À Paris, dans le tumulte de la Fashion Week, Maxine, une réalisatrice américaine apprend une nouvelle qui va bouleverser sa vie. Elle croise alors le chemin d’Ada, une jeune mannequin Sud‐Soudanaise ayant quitté son pays, et Angèle, une maquilleuse française aspirant à une autre vie. Entre ces trois femmes aux horizons pourtant si différents se tisse une solidarité insoupçonnée. Sous le vernis glamour se révèle une forme de révolte silencieuse : celle de femmes qui recousent, chacune à sa manière, les fils de leur propre histoire.\n\nDisponibilité France : Canal+.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1390382"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1390382-coutures/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1390382",
         "hasScheduledVideos": false
       }
     },
@@ -12677,7 +12986,7 @@
       "id": "tmdb:movie:1272405",
       "type": "movie",
       "name": "功夫",
-      "poster": "https://image.tmdb.org/t/p/w500/4SbesKB3Hb7t1jDhoVQir4TK8PB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ePp3zpFrhqR2qJFG0A5kShtBl8J.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
       "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
@@ -13090,6 +13399,31 @@
       }
     },
     {
+      "id": "tmdb:movie:1625989",
+      "type": "movie",
+      "name": "Gueule cassée",
+      "poster": "https://image.tmdb.org/t/p/w500/az7ZkXGob8k8C9qMN8KJkZxmt3Z.jpg",
+      "description": "Dans la salle de bain turquoise qu'il partage avec sa soeur, un ado s'enferme et boit les paroles d'un influenceur masculiniste complètement hystérique.\n\nDisponibilité France : Molotov TV.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1625989"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1625989-gueule-cassee/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1625989",
+        "hasScheduledVideos": false
+      }
+    },
+    {
       "id": "tmdb:movie:1370123",
       "type": "movie",
       "name": "Aída the movie",
@@ -13460,7 +13794,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/j4NdsFyYxPYAZl7ZYTD9wq1Tis2.jpg",
       "description": "Un adolescent enquêtant sur de mystérieux meurtres dans sa petite ville découvre une collection de cassettes VHS qui pourraient révéler l'identité d'un célèbre tueur en série. Mais peut-être est-il déjà trop tard ?\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "5.1",
+      "imdbRating": "5.2",
       "links": [
         {
           "name": "TMDB",
@@ -14025,32 +14359,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1461294",
-      "type": "movie",
-      "name": "Red Bird",
-      "poster": "https://image.tmdb.org/t/p/w500/xVfOeNePnomLqHWUZ7FqJGzCkLm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vTbjQERoHzi2imzCZBLh3lxgtQP.jpg",
-      "description": "Déterminé à venger son père, Max s’engage dans une traque implacable avec l’aide de son fidèle ami Sam. Mais au fur et à mesure de son enquête, la quête de vengeance se transforme en une plongée vertigineuse dans un enchevêtrement de secrets et de manipulations.\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.4",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1461294"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1461294-red-bird/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1461294",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1599078",
       "type": "movie",
       "name": "Marcello Hernández: American Boy",
@@ -14073,6 +14381,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1599078",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1461294",
+      "type": "movie",
+      "name": "Red Bird",
+      "poster": "https://image.tmdb.org/t/p/w500/xVfOeNePnomLqHWUZ7FqJGzCkLm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vTbjQERoHzi2imzCZBLh3lxgtQP.jpg",
+      "description": "Déterminé à venger son père, Max s’engage dans une traque implacable avec l’aide de son fidèle ami Sam. Mais au fur et à mesure de son enquête, la quête de vengeance se transforme en une plongée vertigineuse dans un enchevêtrement de secrets et de manipulations.\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.4",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1461294"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1461294-red-bird/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1461294",
         "hasScheduledVideos": false
       }
     },
@@ -14363,32 +14697,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1472638",
-      "type": "movie",
-      "name": "Buen Camino",
-      "poster": "https://image.tmdb.org/t/p/w500/9wpeQoaIJxsqULF6OvslFW1gDCT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7Whk4F7xQYF5eUwJp50Oa8GvpVd.jpg",
-      "description": "Checco, riche héritier gâté, doit abandonner son train de vie luxueux pour retrouver sa fille adolescente. À contrecœur, il se lance sur le chemin de Compostelle, où il rencontre de nouveaux défis à chaque étape. Ce voyage devient une occasion inattendue de vraiment apprendre à se connaître, lui et sa fille, et de découvrir des valeurs importantes.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2025",
-      "imdbRating": "6.3",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1472638"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1472638-buen-camino/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1472638",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1510795",
       "type": "movie",
       "name": "Shake, Rattle & Roll: Les origines du mal",
@@ -14411,6 +14719,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1510795",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1472638",
+      "type": "movie",
+      "name": "Buen Camino",
+      "poster": "https://image.tmdb.org/t/p/w500/9wpeQoaIJxsqULF6OvslFW1gDCT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Whk4F7xQYF5eUwJp50Oa8GvpVd.jpg",
+      "description": "Checco, riche héritier gâté, doit abandonner son train de vie luxueux pour retrouver sa fille adolescente. À contrecœur, il se lance sur le chemin de Compostelle, où il rencontre de nouveaux défis à chaque étape. Ce voyage devient une occasion inattendue de vraiment apprendre à se connaître, lui et sa fille, et de découvrir des valeurs importantes.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2025",
+      "imdbRating": "6.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1472638"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1472638-buen-camino/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1472638",
         "hasScheduledVideos": false
       }
     },

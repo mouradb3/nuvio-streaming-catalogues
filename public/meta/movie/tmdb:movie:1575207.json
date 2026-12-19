@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1575207",
+    "type": "movie",
+    "name": "Dilan ITB 1997",
+    "poster": "https://image.tmdb.org/t/p/w500/petyKATP9csA38xHWyyJqW1x7Vz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/r9XPwN4o9uZOEmw46fg6d9OIJQ5.jpg",
+    "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "5.6",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1575207"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1575207-dilan-itb-1997/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1575207",
+      "hasScheduledVideos": false
+    }
+  }
+}
