@@ -268,7 +268,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
       "description": "Après le meurtre de leur fille, Patsy et John Ramsey affrontent le deuil et l'opinion publique, tandis qu'une enquête mal menée s'enlise entre tensions et frénésie médiatique.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "7.4",
       "links": [
         {
           "name": "TMDB",
@@ -551,7 +551,7 @@
       "name": "Les Brises de décembre",
       "poster": "https://image.tmdb.org/t/p/w500/jU0LAlnkbqEdbHrtSxj7lrh47pX.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
-      "description": "Quatre femmes de la haute société colombienne unies par une profonde amitié défient les règles et découvrent que le désir peut façonner le destin.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "description": "Côté caraïbe de la Colombie, 1958. Dans une école catholique pour filles, les rêves et les désirs de quatre amies se heurtent aux limites que la société entend leur imposer.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
       "imdbRating": "9",
       "links": [
@@ -1280,7 +1280,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/wf8UcYFLgo6QYi49O13lMMaZrod.jpg",
       "description": "Après une rupture dévastatrice, Valentina décide de fréquenter un homme de chaque signe du zodiaque – mais l'univers a d'autres plans.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.3",
+      "imdbRating": "6.8",
       "links": [
         {
           "name": "TMDB",
@@ -3038,32 +3038,6 @@
       }
     },
     {
-      "id": "tmdb:tv:293607",
-      "type": "series",
-      "name": "100 jours en espionne",
-      "poster": "https://image.tmdb.org/t/p/w500/ox52xrCfPq9iHWX1YX8DC03vBqz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
-      "description": "En quête de liberté, la meilleure pickpocket de Séoul infiltre le gouvernement colonial japonais pour lui dérober des secrets, mais tombe amoureuse du fils de sa cible.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.9",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/293607"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/293607-100ilui-geojismal/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:293607",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:295420",
       "type": "series",
       "name": "The Vermilion Mask",
@@ -3071,7 +3045,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/d63e5W3rWWuMIDcrUgmZTauMbna.jpg",
       "description": "Apprenti fabricant de masques, Peru aurait dû connaître les dangers liés à ces artefacts. Possédé par le Masque du Dieu Guerrier, il tue involontairement ses amis et son maître, le légendaire Gaston Roux. Rongé par la culpabilité, Peru jure de détruire tous les masques créés par son maître avant qu’une nouvelle tragédie ne se produise.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "8",
+      "imdbRating": "8.2",
       "links": [
         {
           "name": "TMDB",
@@ -3138,6 +3112,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:307903",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:293607",
+      "type": "series",
+      "name": "100 jours en espionne",
+      "poster": "https://image.tmdb.org/t/p/w500/ox52xrCfPq9iHWX1YX8DC03vBqz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+      "description": "En quête de liberté, la meilleure pickpocket de Séoul infiltre le gouvernement colonial japonais pour lui dérober des secrets, mais tombe amoureuse du fils de sa cible.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.9",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/293607"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/293607-100ilui-geojismal/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:293607",
         "hasScheduledVideos": true
       }
     },
@@ -10167,7 +10167,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/Ag6VnSAb1g02YWHYxYFKRUiBtnc.jpg",
       "description": "Lorsque Nao Kanzaki reçoit un colis contenant 100 millions de yens, elle apprend qu’elle a été sélectionnée pour participer au LIAR GAME. Dans ce tournoi, les mensonges et la trahison règnent en maîtres. Naïve et honnête, Nao se tourne vers Shinichi Akiyama, un brillant ancien escroc, pour survivre à ce jeu terrifiant.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.3",
       "links": [
         {
           "name": "TMDB",
@@ -13331,32 +13331,6 @@
       }
     },
     {
-      "id": "tmdb:tv:274141",
-      "type": "series",
-      "name": "A Gentle Noble's Vacation Recommendation",
-      "poster": "https://image.tmdb.org/t/p/w500/v0jFsByv3sX4aDpqgpoC7hjtqB8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wTNcq9alDaNx2O65dsXz7HGeDSh.jpg",
-      "description": "Lizel est un jeune homme reconnu comme le premier ministre d'une grande nation dans un monde fantastique.\n\nUn jour, alors qu'il parlait avec son subordonné, il cligne soudainement des yeux et se retrouve transporté dans un autre monde. Malgré la tournure des événements, Lizel reste calme et utilise son intelligence et ses talents d'orateur pour gagner le cœur des gens. Et, ne sachant pas s'il pourra retourner dans son monde d'origine, il décide de considérer cette expérience comme des vacances.\n\nAvec Gil comme partenaire, un aventurier expérimenté qui ne flatte, ni n'obéit à personne, Lizel devient lui-même un aventurier et commence à profiter pleinement de sa nouvelle vie dans un autre monde.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/tv/274141"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/tv/274141-wen-yaka-gui-zu-no-xiu-xia-nosusume/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:tv:274141",
-        "hasScheduledVideos": true
-      }
-    },
-    {
       "id": "tmdb:tv:283891",
       "type": "series",
       "name": "The Holy Grail of Eris",
@@ -13405,6 +13379,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:296523",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:274141",
+      "type": "series",
+      "name": "A Gentle Noble's Vacation Recommendation",
+      "poster": "https://image.tmdb.org/t/p/w500/v0jFsByv3sX4aDpqgpoC7hjtqB8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wTNcq9alDaNx2O65dsXz7HGeDSh.jpg",
+      "description": "Lizel est un jeune homme reconnu comme le premier ministre d'une grande nation dans un monde fantastique.\n\nUn jour, alors qu'il parlait avec son subordonné, il cligne soudainement des yeux et se retrouve transporté dans un autre monde. Malgré la tournure des événements, Lizel reste calme et utilise son intelligence et ses talents d'orateur pour gagner le cœur des gens. Et, ne sachant pas s'il pourra retourner dans son monde d'origine, il décide de considérer cette expérience comme des vacances.\n\nAvec Gil comme partenaire, un aventurier expérimenté qui ne flatte, ni n'obéit à personne, Lizel devient lui-même un aventurier et commence à profiter pleinement de sa nouvelle vie dans un autre monde.\n\nDisponibilité France : Crunchyroll, Crunchyroll Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/274141"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/274141-wen-yaka-gui-zu-no-xiu-xia-nosusume/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:274141",
         "hasScheduledVideos": true
       }
     },
