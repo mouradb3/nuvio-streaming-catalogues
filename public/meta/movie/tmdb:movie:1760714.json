@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1760714",
+    "type": "movie",
+    "name": "Os Crentes",
+    "poster": "https://image.tmdb.org/t/p/w500/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
+    "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "8.3",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1760714"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1760714-os-crentes/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1760714",
+      "hasScheduledVideos": false
+    }
+  }
+}

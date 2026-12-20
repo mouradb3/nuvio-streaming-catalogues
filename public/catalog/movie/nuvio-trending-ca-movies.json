@@ -580,7 +580,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
       "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7",
+      "imdbRating": "6.9",
       "links": [
         {
           "name": "TMDB",
@@ -710,7 +710,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
       "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.6",
+      "imdbRating": "6.5",
       "links": [
         {
           "name": "TMDB",
@@ -1412,7 +1412,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
       "description": "Disponibilité Canada : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "imdbRating": "6.4",
       "links": [
         {
           "name": "TMDB",
@@ -1617,10 +1617,10 @@
       "type": "movie",
       "name": "The Chosen : Les Rois mages",
       "poster": "https://image.tmdb.org/t/p/w500/E2klv2WemLCUgh1soz5GLRpZ7P.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1QCc2KhQqv3VVUNC6HYCTN0LwG3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
       "description": "Une lumière éclatante et impossible au-dessus de la minuscule ville de Bethléem étonne même les terres lointaines. Mais pour trois rois, elle accomplit une prophétie annonçant la naissance d'un nouveau souverain. Terrifiés à l'idée d'un changement de régime, voire de la mort, ils entreprennent un voyage à haut risque pour rendre hommage au nouveau-né. Mais à leur arrivée, leur découverte stupéfiante change leur vie, et le monde entier, à jamais.\n\nDisponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "5.8",
+      "imdbRating": "6.2",
       "links": [
         {
           "name": "TMDB",
@@ -2701,6 +2701,31 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1866031",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1773270",
+      "type": "movie",
+      "name": "Hearts All Aglow",
+      "poster": "https://image.tmdb.org/t/p/w500/x7Yw3QH2StMv9K8wIzxuIGhH1V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2kSwFhrVAQxgcY0T6ouZReTxh5P.jpg",
+      "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1773270"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1773270-hearts-all-aglow/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1773270",
         "hasScheduledVideos": false
       }
     },
@@ -3819,6 +3844,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1367642",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1760714",
+      "type": "movie",
+      "name": "Os Crentes",
+      "poster": "https://image.tmdb.org/t/p/w500/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
+      "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1760714"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1760714-os-crentes/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1760714",
         "hasScheduledVideos": false
       }
     },
@@ -5070,32 +5121,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1243741",
-      "type": "movie",
-      "name": "Ballistic",
-      "poster": "https://image.tmdb.org/t/p/w500/mTcXNQHnabavseapSfcAKhTnC3V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hC11CgiCUdpCwG1I6dSY18nJXrP.jpg",
-      "description": "Disponibilité Canada : Paramount Plus, Paramount Plus Basic with Ads, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2025",
-      "imdbRating": "5.8",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1243741"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1243741-ballistic/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1243741",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1480387",
       "type": "movie",
       "name": "undertone",
@@ -5226,32 +5251,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1307373",
-      "type": "movie",
-      "name": "Wasteman",
-      "poster": "https://image.tmdb.org/t/p/w500/AeU2EsYPJgXW9pQyjK5mE3lCZe8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qLp9td9ZfOe7G6wHhrepKtIH5Qe.jpg",
-      "description": "Disponibilité Canada : MUBI, MUBI Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1307373"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1307373-wasteman/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1307373",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1773275",
       "type": "movie",
       "name": "Noelle Nomads",
@@ -5274,32 +5273,6 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1773275",
-        "hasScheduledVideos": false
-      }
-    },
-    {
-      "id": "tmdb:movie:1291659",
-      "type": "movie",
-      "name": "Le Mage du Kremlin",
-      "poster": "https://image.tmdb.org/t/p/w500/efxlwMqMiZzDF2DABswC5VWptRC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bDBVzSp24aesVWJBBmWxDcoOSRw.jpg",
-      "description": "Russie, au début des années 1990, au lendemain de l'effondrement de l'URSS. Dans un nouveau monde qui promet la liberté et flirte avec le chaos, un jeune artiste devenu producteur de télévision, Vadim Baranov, devient de manière inattendue le spin doctor d'un membre prometteur du FSB (ex-KGB), Vladimir Poutine\n\nDisponibilité Canada : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2025",
-      "imdbRating": "6.4",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1291659"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1291659-le-mage-du-kremlin/watch?locale=CA"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1291659",
         "hasScheduledVideos": false
       }
     },
@@ -7625,7 +7598,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
       "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "6.4",
       "links": [
         {
           "name": "TMDB",
@@ -8431,7 +8404,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/ore6QFjyTtm0BBMdkAQDi084X8W.jpg",
       "description": "Disponibilité Canada : Shudder, Shudder Amazon Channel, Shudder Apple TV channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "5",
+      "imdbRating": "5.3",
       "links": [
         {
           "name": "TMDB",
@@ -9861,7 +9834,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/zzZEIjchkmolknh1oNQ9Cqv1lyY.jpg",
       "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "7",
       "links": [
         {
           "name": "TMDB",
@@ -12354,7 +12327,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/12taZMt9wPo54WgSKUYdFBKKurt.jpg",
       "description": "Disponibilité Canada : StackTV Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6",
+      "imdbRating": "5.6",
       "links": [
         {
           "name": "TMDB",
