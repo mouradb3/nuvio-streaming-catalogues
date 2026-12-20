@@ -3803,7 +3803,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/xQ3lWnRtFlrizPajc6R74IAy27V.jpg",
       "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.6",
       "links": [
         {
           "name": "TMDB",
@@ -8865,6 +8865,32 @@
       }
     },
     {
+      "id": "tmdb:tv:306567",
+      "type": "series",
+      "name": "Recap",
+      "poster": "https://image.tmdb.org/t/p/w500/5TGqM00DZDIid21m4d8DvaG5Wg2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5GiUyfZqNuXoaLv2HrqRjSQbO64.jpg",
+      "description": "Disponibilité Canada : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "3",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/306567"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/306567-recap/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:306567",
+        "hasScheduledVideos": true
+      }
+    },
+    {
       "id": "tmdb:tv:286709",
       "type": "series",
       "name": "The Westies",
@@ -10082,6 +10108,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:tv:285291",
+        "hasScheduledVideos": true
+      }
+    },
+    {
+      "id": "tmdb:tv:306936",
+      "type": "series",
+      "name": "จุนใจไอดาว",
+      "poster": "https://image.tmdb.org/t/p/w500/uYkp6LvjRLbwTGEiUiOFTk9g5UQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yXkRoVxzXRl23nZcLABWfiAlTye.jpg",
+      "description": "Disponibilité Canada : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "7",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/tv/306936"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/tv/306936-chunaichaiodaw/watch?locale=CA"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:tv:306936",
         "hasScheduledVideos": true
       }
     },
