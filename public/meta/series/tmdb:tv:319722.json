@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tmdb:tv:319722",
+    "type": "series",
+    "name": "Honor Thy Mother",
+    "poster": "https://image.tmdb.org/t/p/w500/rAdn0E8u53QQZrBbgKEwyO2mhCs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/45QKBrrIO5WcYhdF8SKtJiu7Ig7.jpg",
+    "description": "Disponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/319722"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/319722-honor-thy-mother/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:319722",
+      "hasScheduledVideos": true
+    }
+  }
+}

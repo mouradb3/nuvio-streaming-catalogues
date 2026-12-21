@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1703103",
+    "type": "movie",
+    "name": "Addicted to Change",
+    "poster": "https://image.tmdb.org/t/p/w500/7Eewbbdv7MRsV87jlRWvwp1EFFE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ts3Q7z59RdDZpqsE7dvtgWszKkj.jpg",
+    "description": "Disponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1703103"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1703103-addicted-to-change/watch?locale=FR"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1703103",
+      "hasScheduledVideos": false
+    }
+  }
+}
