@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1753614",
+    "type": "movie",
+    "name": "Tribeca 25",
+    "poster": "https://image.tmdb.org/t/p/w500/5P47hA9u2EvznfDts4ZdFTK4oQt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/Ao3j6UGri7f82XKsyNqRZXaA8Ep.jpg",
+    "description": "Disponibilité Canada : Crave, Crave Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "7",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1753614"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1753614-tribeca-25/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1753614",
+      "hasScheduledVideos": false
+    }
+  }
+}
