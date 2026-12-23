@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:tv:312826",
+    "type": "series",
+    "name": "보검 매직컬",
+    "poster": "https://image.tmdb.org/t/p/w500/ccBj5dmZW02PnSfHfWA6dzbRoq6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/52Cd1W7mrwlQNsCVCV5pabGmtoS.jpg",
+    "description": "Disponibilité Canada : Rakuten Viki.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "8.8",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/312826"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/312826-bogeom-maejigkeol/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:312826",
+      "hasScheduledVideos": true
+    }
+  }
+}
