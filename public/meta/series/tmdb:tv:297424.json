@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:tv:297424",
+    "type": "series",
+    "name": "우주를 줄게",
+    "poster": "https://image.tmdb.org/t/p/w500/vrIZeRKCm4BRWbnRdbUUABeuQsr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bHv9tTPd0dxpV2OD3WeDoZOFzPQ.jpg",
+    "description": "Disponibilité Canada : Rakuten Viki.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "8",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/297424"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/297424-ujuleul-julge/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:297424",
+      "hasScheduledVideos": true
+    }
+  }
+}

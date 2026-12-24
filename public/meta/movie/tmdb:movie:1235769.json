@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1235769",
+    "type": "movie",
+    "name": "경주기행",
+    "poster": "https://image.tmdb.org/t/p/w500/2dAd2APyFUyJ6qEv9VFHdHQtQI6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AnsHGXWGBZBppDuYzLarXOOeL1u.jpg",
+    "description": "Disponibilité Canada : Rakuten Viki.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "7.4",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1235769"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1235769-gyeongjugihaeng/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1235769",
+      "hasScheduledVideos": false
+    }
+  }
+}
