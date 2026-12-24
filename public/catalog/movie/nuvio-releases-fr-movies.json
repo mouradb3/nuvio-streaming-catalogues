@@ -131,32 +131,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1852796",
-      "type": "movie",
-      "name": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
-      "poster": "https://image.tmdb.org/t/p/w500/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8zJ7pMb4puV9ocJlrG0Y1yBD4y4.jpg",
-      "description": "Disponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1852796"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1852796-love-scam-aur-dhokha-the-sukesh-chandrashekhar-story/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1852796",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1559982",
       "type": "movie",
       "name": "Le Sucre de la vie",
@@ -346,7 +320,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
       "description": "Une lumière éclatante, défiant toute explication, surplombe la petite ville de Bethléem et stupéfie jusqu’aux contrées les plus lointaines. Pour trois rois, ce phénomène accomplit une prophétie annonçant la naissance d’un nouveau souverain. Craignant un changement de régime, voire la mort, ils entreprennent un périple périlleux pour rendre hommage au roi nouveau-né. Mais, à leur arrivée, une découverte bouleversante transforme à jamais leur existence et le monde entier.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.4",
       "links": [
         {
           "name": "TMDB",
@@ -943,7 +917,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/m3x3TS4Oe2Q6lw9Fgyg4fY7ueex.jpg",
       "description": "Peter et ses amis s'affrontent pour devenir le Père Noël officiel de Quahog. Lorsque Peter perd la compétition, il décide de créer un spectacle mémorable au lieu de l'accepter avec maturité.\n\nDisponibilité France : Disney Plus.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "7.7",
+      "imdbRating": "8",
       "links": [
         {
           "name": "TMDB",
@@ -3272,32 +3246,6 @@
       }
     },
     {
-      "id": "tmdb:movie:1561726",
-      "type": "movie",
-      "name": "Masterplan",
-      "poster": "https://image.tmdb.org/t/p/w500/a13BTR3jJWr2ARoLvTC3f5gQhfw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
-      "description": "Quand un voleur légendaire jette son dévolu sur La Joconde, il recrute deux jeunes inconnus pour l'aider (Chiara, une experte italienne du cybercrime et Jay, un spécialiste français des explosifs) avant de leur révéler qu'il est leur père. Au milieu de retrouvailles chaotiques, cette nouvelle famille devra apprendre à collaborer et éviter de s'entretuer si elle veut réussir le casse du siècle.\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "links": [
-        {
-          "name": "TMDB",
-          "category": "source",
-          "url": "https://www.themoviedb.org/movie/1561726"
-        },
-        {
-          "name": "JustWatch",
-          "category": "watch",
-          "url": "https://www.themoviedb.org/movie/1561726-masterplan/watch?locale=FR"
-        }
-      ],
-      "behaviorHints": {
-        "defaultVideoId": "tmdb:movie:1561726",
-        "hasScheduledVideos": false
-      }
-    },
-    {
       "id": "tmdb:movie:1487852",
       "type": "movie",
       "name": "La Marche du jaguar",
@@ -3320,6 +3268,32 @@
       ],
       "behaviorHints": {
         "defaultVideoId": "tmdb:movie:1487852",
+        "hasScheduledVideos": false
+      }
+    },
+    {
+      "id": "tmdb:movie:1561726",
+      "type": "movie",
+      "name": "Masterplan",
+      "poster": "https://image.tmdb.org/t/p/w500/a13BTR3jJWr2ARoLvTC3f5gQhfw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
+      "description": "Quand un voleur légendaire jette son dévolu sur La Joconde, il recrute deux jeunes inconnus pour l'aider (Chiara, une experte italienne du cybercrime et Jay, un spécialiste français des explosifs) avant de leur révéler qu'il est leur père. Au milieu de retrouvailles chaotiques, cette nouvelle famille devra apprendre à collaborer et éviter de s'entretuer si elle veut réussir le casse du siècle.\n\nDisponibilité France : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "links": [
+        {
+          "name": "TMDB",
+          "category": "source",
+          "url": "https://www.themoviedb.org/movie/1561726"
+        },
+        {
+          "name": "JustWatch",
+          "category": "watch",
+          "url": "https://www.themoviedb.org/movie/1561726-masterplan/watch?locale=FR"
+        }
+      ],
+      "behaviorHints": {
+        "defaultVideoId": "tmdb:movie:1561726",
         "hasScheduledVideos": false
       }
     },
@@ -3720,7 +3694,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/cBdvNr1kLHeuXlNjlnnJFscPA42.jpg",
       "description": "L'édition 2026 de Money in the Bank (commercialisé sous le nom de Money in the Bank: New Orleans) est un Premium Live Event de catch (lutte professionnelle) produit par la World Wrestling Entertainment, une fédération de catch américaine qui est télédiffusée et visible en paiement à la séance sur Netflix. L'événement aura lieu le 10 octobre 2026 au Smoothie King Center à la Nouvelle-Orléans (Louisiane). Il s'agit de la 17e édition de Money in the Bank.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "5.3",
+      "imdbRating": "5.4",
       "links": [
         {
           "name": "TMDB",
@@ -10858,7 +10832,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/jJ9FyTTjBUA2I4flVXK9tVprDal.jpg",
       "description": "À Tanger, Mehdi voit sa relation avec Selma bouleversée lorsqu’il rencontre Marie, une riche française dont les parents ont acheté une luxueuse villa dans la kasbah. Attiré par sa vie mondaine, il délaisse Selma, feignant d’ignorer que ses choix le rattraperont.\n\nDisponibilité France : Cine+ OCS Amazon Channel , Molotov TV, SFR Play.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "5.4",
+      "imdbRating": "5.9",
       "links": [
         {
           "name": "TMDB",
@@ -12935,7 +12909,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/yfVKbukGYadDHbHIZCqSovyAtDC.jpg",
       "description": "Persuadé d’incarner le héros tourmenté d’un thriller psychologique, Kyôtarô Ichikawa s’imagine qu’Anna Yamada, l’idole incontestée de sa classe, est destinée à devenir sa proie. Toutefois, derrière ce fantasme macabre se dissimule un collégien chétif et réservé, qui croise régulièrement la jeune fille à la bibliothèque. À force d’échanges et de rencontres, les masques tombent et une complicité, aussi surprenante que touchante, commence à éclore entre ces deux adolescents que tout semblait opposer.\n\nDisponibilité France : Animation Digital Network, Anime Digital Network Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "8",
+      "imdbRating": "7.9",
       "links": [
         {
           "name": "TMDB",
@@ -13403,7 +13377,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
       "description": "Le destin réunit un vieil expert en arts martiaux quasi invincible et deux débutants franchement minables. Le maître envoie des serpents venimeux et de l'énergie mystique vers les deux jeunes hommes, qui deviennent soudainement hyper puissants. Le trio entreprend de faire régner la justice et de protéger la veuve et l'orphelin. Or, la vie antérieure du maître, il y a plus de 500 ans, le hante toujours. Quelque chose de sinistre se prépare, menaçant d'éveiller son côté sombre, de fracturer son lien avec ses disciples, et d'entraîner trahison et chaos.\n\nDisponibilité France : Netflix, Netflix Standard with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.7",
       "links": [
         {
           "name": "TMDB",
@@ -13611,7 +13585,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/g01fDs0AeLU50yCy92jsxCCkEHN.jpg",
       "description": "Quand son amant est tué par le fantôme Mag Mag, Sanae cherche justice, mais découvre bientôt la véritable personne à qui elle doit sa vengeance.\n\nDisponibilité France : Shadowz Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.7",
       "links": [
         {
           "name": "TMDB",
