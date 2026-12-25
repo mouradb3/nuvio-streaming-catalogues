@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:tv:311025",
+    "type": "series",
+    "name": "炽热吸引",
+    "poster": "https://image.tmdb.org/t/p/w500/dYQ7Wjw09P7IDi12RzToUUIvDJr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8jRoZr0vcPPIpB4GN5lfuwek8Go.jpg",
+    "description": "Disponibilité Canada : Rakuten Viki.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "7.9",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/311025"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/311025-chi-re-xi-yin/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:311025",
+      "hasScheduledVideos": true
+    }
+  }
+}

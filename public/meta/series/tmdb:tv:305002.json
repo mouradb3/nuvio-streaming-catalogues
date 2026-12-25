@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:tv:305002",
+    "type": "series",
+    "name": "テミスの不確かな法廷",
+    "poster": "https://image.tmdb.org/t/p/w500/zsNWKkwiX9MYsfgCXQQccOsYMAa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bYIBtplNjntdVVxny0xfvF1ip9y.jpg",
+    "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "6",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/305002"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/305002-temisuno-bu-que-kana-fa-ting/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:305002",
+      "hasScheduledVideos": true
+    }
+  }
+}

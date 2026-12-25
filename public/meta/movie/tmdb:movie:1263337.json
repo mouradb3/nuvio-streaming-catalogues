@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1263337",
+    "type": "movie",
+    "name": "Au Cœur de la Bête",
+    "poster": "https://image.tmdb.org/t/p/w500/fFruf8qH9oS3etjFrfWK3NuUJBR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+    "description": "Disponibilité Canada : Club Illico, Paramount Plus, Paramount Plus Basic with Ads, Paramount Plus Premium, Paramount+ Amazon Channel.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "7.9",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1263337"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1263337-heart-of-the-beast/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1263337",
+      "hasScheduledVideos": false
+    }
+  }
+}
