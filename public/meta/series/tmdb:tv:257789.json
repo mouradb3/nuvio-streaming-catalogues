@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:tv:257789",
+    "type": "series",
+    "name": "轻年",
+    "poster": "https://image.tmdb.org/t/p/w500/qKAEETQekVthPO6JgJ0T6aalQK2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/owpHW3RR1sblt74An0YhjQCD3q5.jpg",
+    "description": "Disponibilité Canada : Tencent Video.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2025",
+    "imdbRating": "6.3",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/tv/257789"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/tv/257789-qing-nian/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:tv:257789",
+      "hasScheduledVideos": true
+    }
+  }
+}

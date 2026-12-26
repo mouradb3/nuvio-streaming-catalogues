@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tmdb:movie:1341138",
+    "type": "movie",
+    "name": "Spa Weekend",
+    "poster": "https://image.tmdb.org/t/p/w500/wW2M5FnQrjTZPrIpOKqYpitAGdj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg",
+    "description": "Disponibilité Canada : Amazon Prime Video, Amazon Prime Video with Ads.\n\nDonnées de disponibilité fournies par JustWatch via TMDB.",
+    "releaseInfo": "2026",
+    "imdbRating": "6.4",
+    "links": [
+      {
+        "name": "TMDB",
+        "category": "source",
+        "url": "https://www.themoviedb.org/movie/1341138"
+      },
+      {
+        "name": "JustWatch",
+        "category": "watch",
+        "url": "https://www.themoviedb.org/movie/1341138-spa-weekend/watch?locale=CA"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tmdb:movie:1341138",
+      "hasScheduledVideos": false
+    }
+  }
+}
